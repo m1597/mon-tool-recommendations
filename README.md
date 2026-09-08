@@ -4,6 +4,8 @@
 
 [下载图文 PDF](output/pdf/MON-Tool-Recommendations.pdf)
 
+[安卓软件推荐](ANDROID-APPS.md) | [下载安卓软件图文 PDF](output/pdf/MON-Android-App-Recommendations.pdf)
+
 [浏览器扩展推荐](BROWSER-EXTENSIONS.md) | [下载浏览器扩展图文 PDF](output/pdf/MON-Browser-Extension-Recommendations.pdf)
 
 > 配图截取自对应软件的官方网站或官方 GitHub 页面，仅用于展示软件界面与产品特点。

@@ -225,53 +225,7 @@ def build_pdf():
         subject="常用软件工具的功能、优点、官网与开源仓库推荐",
     )
 
-    story = [
-        Spacer(1, 5.0 * cm),
-        Paragraph("MON 常用工具推荐", styles["CoverTitleCN"]),
-        Paragraph(
-            f"{tool_count} 款日常软件的图文指南<br/>功能、优点、官方网站与开源仓库",
-            styles["CoverSubtitleCN"],
-        ),
-        Spacer(1, 1.0 * cm),
-    ]
-
-    overview = Table(
-        [
-            [
-                Paragraph(f"<b>{tool_count}</b><br/>款工具", styles["BodyCN"]),
-                Paragraph("<b>无分类</b><br/>顺序浏览", styles["BodyCN"]),
-                Paragraph("<b>图文</b><br/>界面展示", styles["BodyCN"]),
-            ]
-        ],
-        colWidths=[4.3 * cm] * 3,
-        rowHeights=[1.6 * cm],
-    )
-    overview.setStyle(
-        TableStyle(
-            [
-                ("BACKGROUND", (0, 0), (-1, -1), colors.HexColor("#EEF3FF")),
-                ("TEXTCOLOR", (0, 0), (-1, -1), NAVY),
-                ("ALIGN", (0, 0), (-1, -1), "CENTER"),
-                ("VALIGN", (0, 0), (-1, -1), "MIDDLE"),
-                ("BOX", (0, 0), (-1, -1), 0.7, colors.HexColor("#B8CAFA")),
-                ("INNERGRID", (0, 0), (-1, -1), 0.7, colors.HexColor("#B8CAFA")),
-                ("LEFTPADDING", (0, 0), (-1, -1), 8),
-                ("RIGHTPADDING", (0, 0), (-1, -1), 8),
-            ]
-        )
-    )
-    story.extend(
-        [
-            overview,
-            Spacer(1, 1.0 * cm),
-            Paragraph(
-                "配图来自对应软件的官方网站或官方 GitHub 页面。<br/>请在法律、服务条款与内容授权允许的范围内使用相关工具。",
-                styles["CoverSubtitleCN"],
-            ),
-            PageBreak(),
-            Paragraph("工具索引", styles["ContentsTitleCN"]),
-        ]
-    )
+    story = [Paragraph("工具索引", styles["ContentsTitleCN"])]
 
     index_rows = []
     midpoint = (len(tools) + 1) // 2
@@ -331,7 +285,7 @@ def build_pdf():
             field_text = f"<b>{escape(label)}</b> {markdown_inline(value)}"
             story.append(Paragraph("• " + field_text, styles["BulletCN"]))
 
-    doc.build(story, onFirstPage=first_page, onLaterPages=page_chrome)
+    doc.build(story, onFirstPage=page_chrome, onLaterPages=page_chrome)
     print(OUTPUT)
 
 

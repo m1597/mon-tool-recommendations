@@ -22,7 +22,7 @@ expected_tools = [
 ]
 
 reader = PdfReader(str(pdf_path))
-expected_pages = len(expected_tools) + 2
+expected_pages = len(expected_tools) + 1
 if len(reader.pages) != expected_pages:
     raise SystemExit(f"PDF 应为 {expected_pages} 页，实际为 {len(reader.pages)} 页。")
 if (reader.metadata.title or "") != "MON 常用工具推荐":
@@ -33,8 +33,8 @@ with pdfplumber.open(pdf_path) as pdf:
     if any(not text for text in texts):
         raise SystemExit("PDF 中存在空白页。")
     combined = "\n".join(texts)
-    if "工具索引" not in texts[1] or "无分类" not in texts[0]:
-        raise SystemExit("PDF 未显示无分类封面或工具索引。")
+    if "工具索引" not in texts[0]:
+        raise SystemExit("PDF 第一页应直接显示工具索引。")
     if "Arctime" in combined:
         raise SystemExit("PDF 仍包含已删除的 Arctime 条目。")
     forbidden_categories = [
@@ -48,8 +48,8 @@ with pdfplumber.open(pdf_path) as pdf:
     if missing:
         raise SystemExit("PDF 缺少工具：" + ", ".join(missing))
     image_counts = [len(page.images) for page in pdf.pages]
-    if len(image_counts[2:]) != len(expected_tools) or any(count != 1 for count in image_counts[2:]):
-        raise SystemExit(f"软件页图片数量异常：{image_counts[2:]}")
+    if len(image_counts[1:]) != len(expected_tools) or any(count != 1 for count in image_counts[1:]):
+        raise SystemExit(f"软件页图片数量异常：{image_counts[1:]}")
 
 print(
     f"PDF 检查通过：{len(reader.pages)} 页、"
