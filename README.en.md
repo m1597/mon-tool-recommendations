@@ -51,15 +51,60 @@ Foxit PDF Reader is a cross-platform PDF reader and annotation tool for everyday
 - **Advantages:** Fast startup and rendering; more capable than a basic viewer; familiar Office-style interface; available on desktop, mobile, and web.
 - **Website:** [foxit.com/pdf-reader](https://www.foxit.com/pdf-reader/)
 
-### Arctime
+### Serpent
 
-![Arctime interface](assets/software/arctime.png)
+![Serpent interface](assets/software/serpent.png)
 
-Arctime is a cross-platform subtitle-production application for video creators, covering transcription, timing, styling, and subtitle rendering.
+Serpent is an open-source, cross-platform digital asset manager for game artists, VFX professionals, and graphic and motion designers.
 
-- **Features:** Audio/video waveform timing, subtitle editing, AI speech recognition, automatic timing, styling, translation assistance, and rendering.
-- **Advantages:** Intuitive timeline workflow; keeps subtitle tasks in one application; friendly to Chinese-language production; supports major desktop systems.
-- **Website:** [arctime.cn](https://arctime.cn/)
+- **Features:** Manages images, video, audio, 3D models, and text assets with tags, ratings, descriptions, collections, fast filtering, AI analysis, WebDAV sync, plugins, scripts, and MCP control.
+- **Advantages:** Organizes many creative formats in one local library; provides clear search and previews; opens Eagle and Billfish libraries; offers strong automation and extension options.
+- **Website:** [serpent.dolag.work](https://serpent.dolag.work/)
+- **GitHub:** [dolag233/Serpent](https://github.com/dolag233/Serpent)
+
+### draw.io (diagrams.net)
+
+![draw.io interface](assets/software/drawio.png)
+
+draw.io, also known as diagrams.net, is a free, open-source diagramming application available on the web and as a cross-platform desktop app.
+
+- **Features:** Creates flowcharts, architecture diagrams, network maps, UML, mind maps, and organization charts with templates, shape libraries, layers, connectors, and PNG/SVG/PDF import and export.
+- **Advantages:** Free and usable without registration; extensive shape libraries; saves locally or to common cloud storage; desktop edition works offline.
+- **Website:** [drawio.com](https://www.drawio.com/)
+- **GitHub:** [jgraph/drawio-desktop](https://github.com/jgraph/drawio-desktop)
+
+### Watt Toolkit
+
+![Watt Toolkit interface](assets/software/watt-toolkit.png)
+
+Watt Toolkit, formerly Steam++, is a free, open-source, cross-platform toolbox built primarily for users of Steam and other gaming platforms.
+
+- **Features:** Network acceleration, Steam account switching, local token management, game inventory and achievement tools, ASF integration, and utilities for popular gaming platforms.
+- **Advantages:** Combines frequent Steam-related tasks in one application; approachable interface; supports Windows, macOS, Linux, and mobile platforms; actively maintained by its community.
+- **Website:** [steampp.net](https://steampp.net/)
+- **GitHub:** [BeyondDimension/SteamTools](https://github.com/BeyondDimension/SteamTools)
+
+### CC Switch
+
+![CC Switch interface](assets/software/cc-switch.png)
+
+CC Switch is an open-source, cross-platform configuration manager for AI coding tools including Claude Code, Codex, Gemini CLI, and OpenCode.
+
+- **Features:** Adds and switches providers, manages API endpoints and models, synchronizes MCP configuration, manages prompts and skills, and supports configuration import, export, and backup.
+- **Advantages:** Avoids manually editing multiple configuration files; covers several coding agents in one interface; switches quickly; supports Windows, macOS, and Linux.
+- **Website:** [ccswitch.io](https://ccswitch.io/)
+- **GitHub:** [Hortus-Edenensis/cc-switch](https://github.com/Hortus-Edenensis/cc-switch)
+
+### ChatGPT (Codex)
+
+![ChatGPT Codex interface](assets/software/chatgpt-codex.png)
+
+The ChatGPT desktop app brings conversations, projects, and the Codex coding agent into one workspace for code, documents, and long-running tasks.
+
+- **Features:** Reads and edits project files, runs commands and tests, browses the web, works with supported desktop tools, creates documents and images, handles projects in parallel, and schedules tasks.
+- **Advantages:** Moves from a request to verified output; preserves project context; integrates Git workflows and review; keeps tasks and artifacts together in a desktop workspace.
+- **Website:** [ChatGPT desktop app](https://learn.chatgpt.com/docs/app)
+- **GitHub:** [openai/codex](https://github.com/openai/codex) (open-source Codex CLI)
 
 ### Geek Uninstaller
 

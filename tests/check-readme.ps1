@@ -8,7 +8,8 @@ $documents = @(
             'DeskBox', 'Escrcpy', 'Everything', 'Neat Download Manager',
             'Internet Download Manager', 'foobar2000', 'Honeyview', 'PotPlayer',
             'PowerToys', 'qBittorrent', 'Typora', 'WizTree',
-            '福昕 PDF 阅读器', 'Arctime', '火绒安全软件', 'Spotify',
+            '福昕 PDF 阅读器', 'Serpent', 'draw.io', 'Watt Toolkit',
+            'CC Switch', 'ChatGPT（Codex）', '火绒安全软件', 'Spotify',
             'SakuraFrp 启动器', 'Kazumi', 'Lossless Scaling', 'DeepSeek Harness'
         )
         Labels = @('功能', '优点', '官网')
@@ -21,7 +22,8 @@ $documents = @(
             'DeskBox', 'Escrcpy', 'Everything', 'Neat Download Manager',
             'Internet Download Manager', 'foobar2000', 'Honeyview', 'PotPlayer',
             'PowerToys', 'qBittorrent', 'Typora', 'WizTree',
-            'Foxit PDF Reader', 'Arctime', 'Huorong Internet Security', 'Spotify',
+            'Foxit PDF Reader', 'Serpent', 'draw.io', 'Watt Toolkit',
+            'CC Switch', 'ChatGPT (Codex)', 'Huorong Internet Security', 'Spotify',
             'SakuraFrp Launcher', 'Kazumi', 'Lossless Scaling', 'DeepSeek Harness'
         )
         Labels = @('Features', 'Advantages', 'Website')
@@ -41,6 +43,10 @@ foreach ($document in $documents) {
     $categoryCount = ([regex]::Matches($content, '(?m)^## (?!目录|关于本清单|Contents|About This List).+$')).Count
     if ($categoryCount -ne 0) {
         throw "$name 不应包含工具分类，实际为 $categoryCount 个。"
+    }
+
+    if ($content -match '(?i)Arctime') {
+        throw "$name 仍包含已删除的 Arctime 条目。"
     }
 
     $toolHeadingCount = ([regex]::Matches($content, '(?m)^### .+$')).Count

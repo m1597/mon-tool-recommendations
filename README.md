@@ -51,15 +51,60 @@ Typora 是一款专注写作体验的 Markdown 编辑器，用单窗口实时渲
 - **优点：** 打开和渲染速度快；功能比基础阅读器完整；Office 风格界面容易上手；支持桌面、移动和网页端。
 - **官网：** [foxit.com/pdf-reader](https://www.foxit.com/pdf-reader/)
 
-### Arctime
+### Serpent
 
-![Arctime interface](assets/software/arctime.png)
+![Serpent interface](assets/software/serpent.png)
 
-Arctime 是面向视频创作者的跨平台字幕制作软件，重点解决听写、打轴、样式设计和字幕压制。
+Serpent 是面向游戏美术、影视后期和平面/动态图形设计师的开源跨平台数字资产管理软件。
 
-- **功能：** 音视频波形打轴、字幕编辑与校对、AI 语音识别、自动打轴、字幕样式设计、翻译辅助和视频压制。
-- **优点：** 时间轴操作直观；字幕制作流程集中；对中文视频工作流友好；支持 Windows、macOS 和 Linux。
-- **官网：** [arctime.cn](https://arctime.cn/)
+- **功能：** 管理图像、视频、音频、3D 模型和文本资产，支持标签、评分、描述、合集、快速筛选、AI 分析、WebDAV 同步、插件、脚本与 MCP 控制。
+- **优点：** 能在一个本地资料库中整理多种创作素材；搜索和预览直观；可打开 Eagle、Billfish 资源库；自动化与扩展能力丰富。
+- **官网：** [serpent.dolag.work](https://serpent.dolag.work/)
+- **GitHub：** [dolag233/Serpent](https://github.com/dolag233/Serpent)
+
+### draw.io（diagrams.net）
+
+![draw.io interface](assets/software/drawio.png)
+
+draw.io（diagrams.net）是一款免费、开源的流程图和图表绘制工具，可在网页中使用，也有跨平台桌面版。
+
+- **功能：** 绘制流程图、架构图、网络拓扑、UML、思维导图和组织结构图，支持模板、图形库、图层、连接线以及 PNG、SVG、PDF 等格式导入导出。
+- **优点：** 免费且无需注册即可使用；图形库丰富；文件可保存在本地或常见云盘；桌面版可离线工作。
+- **官网：** [drawio.com](https://www.drawio.com/)
+- **GitHub：** [jgraph/drawio-desktop](https://github.com/jgraph/drawio-desktop)
+
+### Watt Toolkit
+
+![Watt Toolkit interface](assets/software/watt-toolkit.png)
+
+Watt Toolkit（原 Steam++）是一款免费、开源、跨平台的多功能游戏工具箱，主要服务于 Steam 等游戏平台用户。
+
+- **功能：** 网络加速、Steam 账号切换、本地令牌管理、游戏库存与成就管理、ASF 集成以及常用游戏平台工具。
+- **优点：** 常用 Steam 辅助能力集中在一个应用中；界面适合中文用户；支持 Windows、macOS、Linux 和移动端；社区持续维护。
+- **官网：** [steampp.net](https://steampp.net/)
+- **GitHub：** [BeyondDimension/SteamTools](https://github.com/BeyondDimension/SteamTools)
+
+### CC Switch
+
+![CC Switch interface](assets/software/cc-switch.png)
+
+CC Switch 是开源的跨平台 AI 编程工具配置管理器，可集中管理 Claude Code、Codex、Gemini CLI、OpenCode 等客户端的服务商和模型配置。
+
+- **功能：** 添加与切换服务商、管理 API 地址与模型、同步 MCP 配置、管理提示词和技能，并支持配置导入导出与备份。
+- **优点：** 免去手动编辑多个配置文件；一个界面覆盖多种 AI 编程客户端；切换快速；支持 Windows、macOS 和 Linux。
+- **官网：** [ccswitch.io](https://ccswitch.io/)
+- **GitHub：** [Hortus-Edenensis/cc-switch](https://github.com/Hortus-Edenensis/cc-switch)
+
+### ChatGPT（Codex）
+
+![ChatGPT Codex interface](assets/software/chatgpt-codex.png)
+
+ChatGPT 桌面应用把对话、项目和 Codex 编程智能体放在同一个工作空间中，适合处理代码、文档和长时间运行的任务。
+
+- **功能：** 读取和修改项目文件、运行命令与测试、浏览网页、操作受支持的桌面工具、生成文档和图像、并行处理项目以及安排定时任务。
+- **优点：** 可从需求直接推进到可验证的成果；能保留项目上下文；内置 Git 工作流和审查能力；桌面端便于集中查看任务与产物。
+- **官网：** [ChatGPT 桌面应用](https://learn.chatgpt.com/docs/app)
+- **GitHub：** [openai/codex](https://github.com/openai/codex)（开源 Codex CLI）
 
 ### Geek Uninstaller
 

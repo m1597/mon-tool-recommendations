@@ -210,6 +210,7 @@ def first_page(canvas, doc):
 
 def build_pdf():
     tools = parse_readme(README)
+    tool_count = len(tools)
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
 
     doc = SimpleDocTemplate(
@@ -228,7 +229,7 @@ def build_pdf():
         Spacer(1, 5.0 * cm),
         Paragraph("MON 常用工具推荐", styles["CoverTitleCN"]),
         Paragraph(
-            "24 款日常软件的图文指南<br/>功能、优点、官方网站与开源仓库",
+            f"{tool_count} 款日常软件的图文指南<br/>功能、优点、官方网站与开源仓库",
             styles["CoverSubtitleCN"],
         ),
         Spacer(1, 1.0 * cm),
@@ -237,7 +238,7 @@ def build_pdf():
     overview = Table(
         [
             [
-                Paragraph("<b>24</b><br/>款工具", styles["BodyCN"]),
+                Paragraph(f"<b>{tool_count}</b><br/>款工具", styles["BodyCN"]),
                 Paragraph("<b>无分类</b><br/>顺序浏览", styles["BodyCN"]),
                 Paragraph("<b>图文</b><br/>界面展示", styles["BodyCN"]),
             ]
