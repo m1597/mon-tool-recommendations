@@ -4,6 +4,8 @@
 
 [下载图文 PDF](output/pdf/MON-Tool-Recommendations.pdf)
 
+[浏览器扩展推荐](BROWSER-EXTENSIONS.md) | [下载浏览器扩展图文 PDF](output/pdf/MON-Browser-Extension-Recommendations.pdf)
+
 > 配图截取自对应软件的官方网站或官方 GitHub 页面，仅用于展示软件界面与产品特点。
 
 这里整理了我日常使用并愿意推荐的软件工具。每款工具都附有介绍、主要功能、优点和官方入口；开源项目还会列出 GitHub 仓库。

@@ -4,6 +4,8 @@
 
 [Download the illustrated PDF](output/pdf/MON-Tool-Recommendations.pdf)
 
+[Browser extension recommendations](BROWSER-EXTENSIONS.en.md) | [Download the browser extension PDF](output/pdf/MON-Browser-Extension-Recommendations.pdf)
+
 > Images are captured from each product's official website or official GitHub page to illustrate its interface and purpose.
 
 A curated list of software I use regularly and recommend. Each entry includes an introduction, key features, advantages, and an official link; open-source projects also include their GitHub repository.

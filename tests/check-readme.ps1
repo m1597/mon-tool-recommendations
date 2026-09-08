@@ -1,4 +1,4 @@
-$ErrorActionPreference = 'Stop'
+﻿$ErrorActionPreference = 'Stop'
 
 $documents = @(
     @{
@@ -68,7 +68,7 @@ foreach ($document in $documents) {
     $links = [regex]::Matches($content, '(?<!!)\[[^\]]+\]\(([^)]+)\)')
     foreach ($link in $links) {
         $target = $link.Groups[1].Value
-        if ($target -notmatch '^(https://|#|README\.md$|README\.en\.md$|output/pdf/MON-Tool-Recommendations\.pdf$)') {
+        if ($target -notmatch '^(https://|#|README\.md$|README\.en\.md$|output/pdf/MON-Tool-Recommendations\.pdf$|BROWSER-EXTENSIONS(?:\.en)?\.md$|output/pdf/MON-Browser-Extension-Recommendations\.pdf$)') {
             throw "$name 中发现无效链接：$target"
         }
     }
