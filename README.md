@@ -4,26 +4,20 @@
 
 [下载完整图文 PDF](output/pdf/MON-Tool-Recommendations.pdf)
 
-[安卓软件推荐](ANDROID-APPS.md)
+> 配图来自对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面，仅用于展示界面与产品特点。
 
-[浏览器扩展推荐](BROWSER-EXTENSIONS.md)
+这里整理了我日常使用并愿意推荐的 50 个项目，分为电脑软件、浏览器插件、安卓软件和网站四组。每个条目都包含介绍、主要功能、优点和官方入口；开源项目还会列出 GitHub 仓库。
 
-[网站推荐](WEBSITES.md)
+## 目录
 
-> 配图截取自对应软件的官方网站或官方 GitHub 页面，仅用于展示软件界面与产品特点。
-
-这里整理了我日常使用并愿意推荐的软件工具。每款工具都附有介绍、主要功能、优点和官方入口；开源项目还会列出 GitHub 仓库。
-
-## 四个组别
-
-1. **电脑软件：** 本页下方的 28 款桌面工具。
-2. **浏览器插件：** [浏览器扩展推荐](BROWSER-EXTENSIONS.md)。
-3. **安卓软件：** [安卓软件推荐](ANDROID-APPS.md)。
-4. **网站：** [值得推荐的网站](WEBSITES.md)。
+1. [电脑软件](#电脑软件)（28 项）
+2. [浏览器插件](#浏览器插件)（10 项）
+3. [安卓软件](#安卓软件)（8 项）
+4. [网站](#网站)（4 项）
 
 > 选录原则：笔者只推荐应用较为广泛、适合多数用户的软件、浏览器插件、安卓应用和网站；高度专门化、仅服务少数场景的软件与网站不纳入本清单。
 
-> 请从官方网站或项目仓库下载软件。网络代理、内网穿透、下载和流媒体工具应在当地法律、服务条款与内容授权允许的范围内使用。
+> 请优先使用官方网站、官方应用商店或项目仓库。涉及代理、下载、流媒体、模组、无障碍、ADB、Shizuku、Root、系统调优和数字内容获取时，请遵守当地法律、服务条款与内容授权，并在高风险操作前备份重要数据。
 
 ## 电脑软件
 
@@ -321,8 +315,295 @@ Lossless Scaling 是通过 Steam 提供的 Windows 图像缩放与帧生成工�
 - **优点：** 对老游戏、模拟器和锁帧游戏兼容性广；不要求游戏原生集成；可灵活平衡画质、负载与流畅度。
 - **官网：** [Steam：Lossless Scaling](https://store.steampowered.com/app/993090/Lossless_Scaling/)
 
+## 浏览器插件
+
+这里整理了 10 款适合 Chrome、Edge 等 Chromium 浏览器的实用扩展。
+
+> 安装前请核对扩展发布者、权限和隐私说明，并尽量使用官方商店或项目仓库。视频下载功能仅用于自己创作、已获授权或平台允许下载的内容；不要用于规避会员、付费或地区限制。
+
+### AdGuard 广告拦截器
+
+![AdGuard 广告拦截器界面](assets/extensions/adguard.png)
+
+AdGuard 广告拦截器是一款跨浏览器的内容过滤扩展，可减少网页广告、跟踪器和恶意页面干扰。
+
+- **功能：** 屏蔽横幅、弹窗和视频广告，阻止跟踪脚本，提供反钓鱼保护、元素拦截、过滤日志和自定义规则。
+- **优点：** 默认规则开箱即用；可按网站临时停用；过滤规则和隐私选项丰富；支持 Chrome、Edge、Firefox 等浏览器。
+- **安装：** [Chrome 应用商店](https://chromewebstore.google.com/detail/adguard-adblocker/bgnkhhnnamicmpeenaelnjfhikgbkllg) · [官方网站](https://adguard.com/zh_cn/adguard-browser-extension/overview.html)
+- **GitHub：** [AdguardTeam/AdguardBrowserExtension](https://github.com/AdguardTeam/AdguardBrowserExtension)
+
+### 篡改猴（Tampermonkey）
+
+![篡改猴界面](assets/extensions/tampermonkey.png)
+
+篡改猴是一款用户脚本管理器，让浏览器可以安装并运行针对特定网页的自定义脚本。
+
+- **功能：** 安装、编辑、启停和更新用户脚本，按网址匹配运行规则，管理脚本权限、存储、备份与同步。
+- **优点：** 用户脚本生态庞大；脚本管理集中；编辑器和更新机制完善；可用于给常用网站补充个性化功能。
+- **安装：** [官方网站与浏览器安装入口](https://www.tampermonkey.net/)
+
+### 青柠起始页
+
+![青柠起始页界面](assets/extensions/lime-start.png)
+
+青柠起始页是一款简洁的中文浏览器新标签页扩展，把搜索、快捷入口和背景美化放在同一页面。
+
+- **功能：** 多搜索引擎、网站快捷方式与文件夹、便签、静态或动态壁纸、必应每日壁纸和深色模式。
+- **优点：** 页面清爽、没有多余资讯流；自定义选项丰富；常用网站入口直观；适合替换浏览器默认新标签页。
+- **安装：** [Chrome 应用商店](https://chromewebstore.google.com/detail/aajmeahnoefldipnjgodkobfdcpmapno) · [官方网站](https://limestart.cn/)
+
+### 浮图秀（PhotoShow）
+
+![浮图秀界面](assets/extensions/photoshow.png)
+
+浮图秀可以在鼠标悬停于网页缩略图时弹出高清预览，适合快速查看图片而不必逐个打开详情页。
+
+- **功能：** 悬停查看大图，保存、复制或在新标签页打开图片，并支持旋转、翻转等快捷操作及大量常见网站。
+- **优点：** 减少反复点开和返回；预览速度快；快捷键操作顺手；支持的网站范围广。
+- **安装：** [Chrome 应用商店](https://chromewebstore.google.com/detail/浮图秀/mgpdnhlllbpncjpgokgfogidhoegebod)
+- **GitHub：** [Mr-VincentW/PhotoShow](https://github.com/Mr-VincentW/PhotoShow)（历史源码仓库；Manifest V3 迁移后的商店版本仍在维护，但仓库不再同步更新）
+
+### 扩展管理器（Extension Manager）
+
+![扩展管理器界面](assets/extensions/extension-manager.png)
+
+Extension Manager 用一个弹出面板集中管理已经安装的浏览器扩展，适合扩展数量较多的用户。
+
+- **功能：** 搜索、启用和停用扩展，创建分组和批量操作，按网址、浏览器配置、系统或时间编写自动开关规则，并支持扩展清单导入导出。
+- **优点：** 不必反复进入浏览器扩展页面；自动规则适合工作、娱乐等不同场景；迁移扩展方便；开源且不收集用户隐私数据。
+- **安装：** [Chrome 应用商店](https://chromewebstore.google.com/detail/extension-manager/efajbgpnlnobnkgdcgcnclngeolnmggp) · [官方文档](https://ext.jgrass.cc/)
+- **GitHub：** [JasonGrass/auto-extension-manager](https://github.com/JasonGrass/auto-extension-manager)
+
+### NeatDownloadManager Extension
+
+![NeatDownloadManager Extension 界面](assets/extensions/neat-download-manager-extension.png)
+
+NeatDownloadManager Extension 是 Neat Download Manager 桌面程序的浏览器连接组件，用来把网页下载交给桌面下载器处理。
+
+- **功能：** 捕获浏览器下载链接，将任务发送到 Neat Download Manager，并协助识别网页中的音视频资源。
+- **优点：** 与桌面端的多线程、断点续传和队列功能衔接自然；浏览器操作简单；适合已经使用 Neat Download Manager 的用户。
+- **安装：** [Chrome 应用商店](https://chromewebstore.google.com/detail/neatdownloadmanager-exten/cpcifbdmkopohnnofedkjghjiclmhdah) · [桌面程序官网](https://neatdownloadmanager.com/)
+
+> 使用前需要先安装并运行 Neat Download Manager 桌面程序，扩展本身不是独立下载器。
+
+### IDM Integration Module
+
+![IDM Integration Module 界面](assets/extensions/idm-integration-module.png)
+
+IDM Integration Module 是 Internet Download Manager 的官方浏览器集成扩展，负责把浏览器下载交给 IDM。
+
+- **功能：** 自动接管文件下载、调用 IDM 下载队列，并在受支持的网页媒体上显示下载面板。
+- **优点：** 与 IDM 桌面端集成稳定；能利用 IDM 的分段下载、断点续传和计划任务；日常使用几乎不需要额外操作。
+- **安装：** [Chrome 应用商店](https://chromewebstore.google.com/detail/idm-integration-module/ngpampappnmepgilojfohadhhmbhlaek) · [官方安装说明](https://www.internetdownloadmanager.com/register/new_faq/chrome_extension.html)
+
+> 使用前需要先安装 Internet Download Manager 桌面程序；请只从 IDM 官方说明链接进入商店，避免安装仿冒扩展。
+
+> B 站相关选择建议：想同时增强播放器和页面体验，可选 Bilibili Evolved；重视分 P、选集和任务队列，可试 bilibili Pro；只想要一个较轻量、兼顾 B 站与抖音的开源工具，可看“下载视频小助手”。这三项都不会替你获得原本无权访问的内容。
+
+### Bilibili Evolved
+
+![Bilibili Evolved 项目页面](assets/extensions/bilibili-evolved.png)
+
+Bilibili Evolved 是一套模块化的 B 站增强用户脚本，下载只是其众多功能之一，需要配合篡改猴等用户脚本管理器使用。
+
+- **功能：** 自定义播放器和页面布局，下载视频、音频、封面或字幕，提供快捷键、夜间模式、动态和评论区等增强组件。
+- **优点：** 功能覆盖面广；组件可以按需启用；配置灵活；开源且文档、社区资源较完整。
+- **安装：** [项目文档](https://bilibili-evolved-doc.vercel.app/)
+- **GitHub：** [the1812/Bilibili-Evolved](https://github.com/the1812/Bilibili-Evolved)
+
+### bilibili Pro
+
+![bilibili Pro 项目页面](assets/extensions/bilibili-pro.png)
+
+bilibili Pro 是基于 Manifest V3 的开源 B 站浏览器扩展，重点放在视频页面下载和播放辅助。
+
+- **功能：** 下载当前分 P、全部分 P 或指定范围，管理下载队列并暂停、恢复或取消任务，还提供逐帧播放、GIF 制作和截图。
+- **优点：** 下载范围选择细致；任务状态清楚；媒体处理在本地完成；项目明确不绕过付费、会员或地区访问限制。
+- **安装：** [GitHub 项目与安装说明](https://github.com/dt12e0/bilibili-Pro)
+- **GitHub：** [dt12e0/bilibili-Pro](https://github.com/dt12e0/bilibili-Pro)
+
+### 下载视频小助手
+
+![下载视频小助手项目页面](assets/extensions/download-video-helper.png)
+
+下载视频小助手是一款开源的 Manifest V3 扩展，面向 B 站和抖音的日常视频保存与链接复制场景。
+
+- **功能：** 识别并下载视频资源，在本地合并 B 站 DASH 音视频流，并提供视频链接复制与分享辅助。
+- **优点：** 代码公开；处理在本地完成，不需要把视频上传到第三方服务器；同时覆盖 B 站和抖音；安装说明清楚。
+- **安装：** [GitHub 项目与安装说明](https://github.com/GGBond-8080/copyvideo)
+- **GitHub：** [GGBond-8080/copyvideo](https://github.com/GGBond-8080/copyvideo)
+
+## 安卓软件
+
+这里整理了 8 款安卓软件。部分软件同时提供 Windows、macOS、iOS 或 Linux 版本，每个条目都单独标明平台。
+
+> 文件修改、无障碍、ADB、Shizuku、Root 和系统调优功能可能影响数据或设备稳定性，操作前请备份重要资料并确认自己理解相关权限。
+
+### LocalSend
+
+![LocalSend 安卓界面](assets/android/localsend.png)
+
+LocalSend 是一款免费、开源的局域网文件传输工具，可以在不同系统的设备之间直接发送文件、文件夹和文本，无需云盘账号。
+
+- **平台：** Android、iOS/iPadOS、Windows、macOS、Linux。
+- **功能：** 自动发现同一局域网中的设备，发送文件、文件夹和文本，通过 HTTPS 加密传输，并可设置接收确认与 PIN 验证。
+- **优点：** 跨平台覆盖完整；无需登录、互联网或第三方服务器；传输过程不压缩文件；界面简单。
+- **官网/下载：** [localsend.org](https://localsend.org/)
+- **GitHub：** [localsend/localsend](https://github.com/localsend/localsend)
+
+### MT 管理器
+
+![MT 管理器界面](assets/android/mt-manager.png)
+
+MT 管理器是一款面向 Android 高级用户的双窗口文件管理与 APK 分析工具，兼顾日常文件操作和开发、逆向学习场景。
+
+- **平台：** Android。
+- **功能：** 双窗口文件管理、压缩与解压、文本与十六进制编辑、APK 查看和签名、Dex/Arsc/XML 分析、终端、网络存储及插件扩展。
+- **优点：** 功能集中；双窗口复制移动效率高；对压缩包和 APK 的操作深入；用户手册完整且持续更新。
+- **官网/下载：** [mt.cc](https://mt.cc/)
+
+> 修改 APK、应用资源或他人程序时，请确保文件属于你本人或已获得明确授权，并遵守软件许可和当地法律。
+
+### Via 浏览器
+
+![Via 浏览器界面](assets/android/via.png)
+
+Via 是一款强调轻量、速度和自定义的移动浏览器，适合不喜欢资讯流和臃肿功能的用户。
+
+- **平台：** Android、iOS。
+- **功能：** 多搜索引擎、广告过滤、夜间模式、书签与设置同步、网页保存、翻译、桌面模式、用户脚本和首页自定义。
+- **优点：** 安装体积小；启动和浏览速度快；界面克制；首页、工具栏和网站设置具有较高自定义度。
+- **官网/下载：** [viayoo.com](https://www.viayoo.com/) · [Google Play](https://play.google.com/store/apps/details?id=mark.via.gp)
+
+### LX Music（洛雪音乐）
+
+![LX Music 界面](assets/android/lx-music.png)
+
+LX Music 是免费、开源的跨平台音乐播放器与音乐查找工具，适合管理歌单、本地音乐和自定义音源。
+
+- **平台：** Android、Windows、macOS、Linux。
+- **功能：** 音乐搜索与播放、歌单和收藏管理、歌词、桌面歌词、自定义音源，以及通过自建同步服务同步桌面端和移动端数据。
+- **优点：** 免费、开源、无广告；桌面端与 Android 体验统一；界面清爽；自定义和同步能力丰富。
+- **官网/下载：** [官方文档与下载说明](https://lxmusic.toside.cn/)
+- **GitHub：** [桌面版](https://github.com/lyswhut/lx-music-desktop) · [移动版](https://github.com/lyswhut/lx-music-mobile)
+
+> 项目本身不等于音乐版权授权。请只接入合法音源，并在内容授权允许的范围内播放或下载。
+
+### Shizuku
+
+![Shizuku 界面](assets/android/shizuku.png)
+
+Shizuku 是一个开源的 Android 权限桥接工具，让支持它的应用通过 ADB 或 Root 启动的服务调用部分系统 API。
+
+- **平台：** Android。
+- **功能：** 通过无线调试、连接电脑执行 ADB，或 Root 启动服务；统一管理已授权应用；向兼容应用提供较高权限的系统接口。
+- **优点：** 许多高级工具无需各自反复连接电脑；相比直接给所有应用 Root 权限更便于集中授权；开源且文档完善。
+- **官网/下载：** [shizuku.rikka.app](https://shizuku.rikka.app/)
+- **GitHub：** [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku)
+
+> Shizuku 不会自动赋予所有 Root 能力，ADB 权限也会随系统版本和设备而不同。只授权可信应用，并在执行系统级操作前确认后果。
+
+### GKD
+
+![GKD 图标](assets/android/gkd.png)
+
+GKD 是一款开源的 Android 自定义屏幕点击工具，通过无障碍服务、选择器和订阅规则自动处理指定界面上的重复操作。
+
+- **平台：** Android。
+- **功能：** 按应用和界面匹配节点，自动点击符合条件的控件，导入本地或远程规则订阅，并利用快照审查工具调试选择器。
+- **优点：** 规则可审查、可分享、可按需启停；选择器比固定坐标更精确；适合跳过重复确认和简化固定流程。
+- **官网/下载：** [gkd.li](https://gkd.li/)
+- **GitHub：** [gkd-kit/gkd](https://github.com/gkd-kit/gkd)
+
+> GKD 默认不提供具体规则。无障碍权限能够读取界面并执行点击，请只使用可信订阅，安装前查看规则内容和适用范围。
+
+### 清浊
+
+![清浊界面](assets/android/qingzhuo.png)
+
+清浊是一款面向 Android 存储空间整理的清理工具，通过规则扫描常见缓存、日志和卸载残留。
+
+- **平台：** Android。
+- **功能：** 一键清理、应用通用清理、卸载残留与 APK 安装包清理、重复文件扫描、存储分类分析和相册整理。
+- **优点：** 扫描项目清楚；清理功能集中但不繁琐；能辅助定位普通文件管理器里不容易发现的空间占用。
+- **官网/下载：** [小米应用商店官方页面](https://app.mi.com/details?id=com.farplace.qingzhuo)
+
+> 清理前应检查待删除清单，并为照片、聊天附件和工作文件保留备份；不要把“扫描到”直接等同于“可以安全删除”。
+
+### Scene
+
+![Scene 界面](assets/android/scene.png)
+
+Scene 是面向 Android 高级用户的系统监控与性能调节工具，可根据设备权限提供不同深度的功能。
+
+- **平台：** Android。
+- **功能：** 查看 CPU、温度、功耗和帧率，配置应用场景与性能策略，并提供应用管理、屏幕参数、电池和系统辅助工具。
+- **优点：** 监控数据集中；可针对不同应用切换策略；适合分析发热、耗电和掉帧问题；高级选项覆盖较广。
+- **官网/下载：** [Scene 官方页面](http://vtools.omarea.com/)
+- **GitHub：** [helloklf/vtools](https://github.com/helloklf/vtools)（公开代码主要对应较早版本，当前版本请以官方发布说明为准）
+
+> ADB、Shizuku 和 Root 模式能开放不同功能。修改频率、温控、充电或系统参数存在不稳定、过热、耗电和数据风险；不了解某个选项时请保持默认值。
+
+## 网站
+
+这里整理了 4 个用途较广的网站，涵盖游戏模组、开发协作与数字文献检索。
+
+> 使用网站前请核对域名、账号安全、服务条款和当地法律。下载模组、代码、电子书或论文时，请确认来源可信并拥有相应的访问和使用权。
+
+### Nexus Mods
+
+![Nexus Mods 网站标识](assets/websites/nexus-mods.png)
+
+Nexus Mods 是覆盖大量单机游戏的模组分享与发现平台，适合寻找社区制作的玩法、画面、界面和便利性改造。
+
+- **用途：** 浏览、筛选、下载和管理游戏模组，查看作者说明、依赖项、版本兼容性、用户反馈与合集。
+- **功能：** 游戏专区、分类与搜索、模组页面、图片和视频预览、评论、Collections 合集，以及与 Vortex 管理器的联动。
+- **优点：** 覆盖游戏多；社区和资料积累成熟；版本、依赖与更新信息相对集中；适合从发现模组一路走到安装管理。
+- **网址：** [nexusmods.com](https://www.nexusmods.com/)
+
+> 安装模组前请备份存档，核对游戏版本和依赖，并遵守作者许可及游戏发行商的联机规则。
+
+### GameBanana
+
+![GameBanana 网站预览](assets/websites/gamebanana.png)
+
+GameBanana 是老牌游戏改造社区，集中展示由玩家制作的模组、皮肤、地图、声音、工具和教程。
+
+- **用途：** 为支持社区改造的游戏寻找外观、关卡、音频和玩法内容，也可发布作品并参与讨论。
+- **功能：** 按游戏与内容类型浏览、搜索和下载，评分与评论、作品展示、教程、请求和社区交流。
+- **优点：** 社区创作氛围浓；许多小型或长青游戏拥有独立专区；预览素材和用户反馈便于安装前判断质量。
+- **网址：** [gamebanana.com](https://gamebanana.com/)
+
+> 社区上传内容并不等于官方背书；下载前应核对作者、更新时间、文件说明与授权范围。
+
+### GitHub
+
+![GitHub 标识](assets/websites/github.png)
+
+GitHub 是以 Git 仓库为核心的代码托管与协作平台，也常被开源项目用于发布软件、文档和版本安装包。
+
+- **用途：** 托管和查找代码，跟踪版本历史，与他人协作开发，并从项目的 Releases 页面获取正式发布版本。
+- **功能：** 仓库、分支与提交记录、Issue、Pull Request、代码审查、Releases、Discussions、Actions 和 Pages。
+- **优点：** 代码与修改历史透明；开源项目集中；协作、自动化和发布工具完整；便于追踪问题、更新与维护状态。
+- **网址：** [github.com](https://github.com/)
+
+> GitHub 只是托管平台，仓库或附件不一定安全、官方或持续维护；请核对所有者、Release 来源、签名或校验值。
+
+### Z-Library（谨慎使用）
+
+![Z-Library 历史页面预览](assets/websites/z-library.png)
+
+Z-Library 通常被描述为电子书与学术文章的检索和下载服务，目录覆盖面广，但其域名、版权状态与合法性长期存在重大争议。
+
+- **用途：** 按书名、作者、ISBN 或关键词查找书籍和文章的元数据；仅应获取公版、开放许可或自己已获授权的内容。
+- **功能：** 目录检索、书目详情、格式筛选与个人书单等；实际入口和可用功能会频繁变化。
+- **优点：** 目录规模和检索维度较丰富，但这并不代表其中每份文件都已获得权利人授权，因此本条目不是无条件使用推荐。
+- **网址：** [项目背景与法律风险说明](https://en.wikipedia.org/wiki/Z-Library)（出于域名频繁变化、仿冒和法律风险，本清单不提供固定访问域名。）
+
+> 版权与安全提醒：不同地区的法律不同，部分资源可能未经授权。请优先使用 Project Gutenberg、DOAB、DOAJ、Unpaywall、学校或公共图书馆等合法来源；不要在来源不明的仿冒站输入账号、密码或付款信息。
+
 ## 关于本清单
 
-- 推荐内容基于个人使用场景，软件功能、价格和许可可能随版本变化。
-- 开源项目优先给出官方 GitHub 仓库；闭源软件仅给出官方网站。
-- 欢迎通过 Issue 或 Pull Request 补充体验、修正链接或推荐其他工具。
+- 推荐内容基于个人使用场景，功能、平台、价格和许可可能随版本变化。
+- 开源项目优先给出官方 GitHub 仓库；闭源项目给出官方网站或官方商店。
+- 欢迎通过 Issue 或 Pull Request 补充体验、修正链接或推荐其他适用面较广的项目。

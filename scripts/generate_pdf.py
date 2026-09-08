@@ -17,12 +17,7 @@ from reportlab.platypus import CondPageBreak, Image, PageBreak, Paragraph, Simpl
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "output" / "pdf" / "MON-Tool-Recommendations.pdf"
 COVER = ROOT / "assets" / "cover" / "mon-tools-cover.jpg"
-SOURCES = [
-    ("电脑软件", ROOT / "README.md"),
-    ("浏览器插件", ROOT / "BROWSER-EXTENSIONS.md"),
-    ("安卓软件", ROOT / "ANDROID-APPS.md"),
-    ("网站", ROOT / "WEBSITES.md"),
-]
+README = ROOT / "README.md"
 PURPOSES = {
     "OBS Studio": "录屏、直播与场景制作", "Bandicam": "Windows 屏幕与游戏录制", "Typora": "Markdown 写作与排版", "福昕 PDF 阅读器（Foxit PDF Reader）": "PDF 阅读、批注与签署",
     "Serpent": "数字素材管理", "draw.io（diagrams.net）": "流程图与架构图绘制", "Watt Toolkit": "Steam 等游戏平台工具箱", "CC Switch": "AI 编程客户端配置切换",
@@ -70,13 +65,19 @@ styles.add(ParagraphStyle(name="ContentsGroupCN", fontName="CN-Bold", fontSize=8
 styles.add(ParagraphStyle(name="ContentsItemCN", fontName="CN", fontSize=6.7, leading=8.7, textColor=BLUE, leftIndent=5))
 
 
-def parse_document(category: str, path: Path):
-    entries = []
+def parse_groups(path: Path):
+    categories = ["电脑软件", "浏览器插件", "安卓软件", "网站"]
+    groups = {category: [] for category in categories}
+    current_category = None
     current = None
     for line in path.read_text(encoding="utf-8").splitlines():
-        if line.startswith("### "):
-            current = {"category": category, "name": line[4:].strip(), "description": "", "fields": [], "image": None}
-            entries.append(current)
+        if line.startswith("## "):
+            heading = line[3:].strip()
+            current_category = heading if heading in groups else None
+            current = None
+        elif line.startswith("### ") and current_category:
+            current = {"category": current_category, "name": line[4:].strip(), "description": "", "fields": [], "image": None}
+            groups[current_category].append(current)
         elif current is not None:
             image_match = re.match(r"!\[[^\]]*\]\(([^)]+)\)", line)
             field_match = re.match(r"- \*\*([^*]+)\*\*\s*(.*)", line)
@@ -86,7 +87,7 @@ def parse_document(category: str, path: Path):
                 current["fields"].append((field_match.group(1), field_match.group(2)))
             elif line and not line.startswith(">") and not current["description"]:
                 current["description"] = line.strip()
-    return entries
+    return [(category, groups[category]) for category in categories]
 
 
 def markdown_inline(text: str) -> str:
@@ -175,7 +176,7 @@ def page_chrome(canvas, doc):
 
 
 def build_pdf():
-    groups = [(category, parse_document(category, path)) for category, path in SOURCES]
+    groups = parse_groups(README)
     all_entries = [entry for _, entries in groups for entry in entries]
     for number, entry in enumerate(all_entries, 1):
         entry["number"] = number

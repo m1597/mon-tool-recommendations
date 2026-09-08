@@ -4,26 +4,20 @@
 
 [Download the complete illustrated PDF](output/pdf/MON-Tool-Recommendations.pdf)
 
-[Android app recommendations](ANDROID-APPS.en.md)
+> Images come from each project's official website, official app store, official account, GitHub page, or a neutral reference page and are included only to illustrate its interface and purpose.
 
-[Browser extension recommendations](BROWSER-EXTENSIONS.en.md)
+This guide collects 50 projects I use or recommend, organized into desktop software, browser extensions, Android apps, and websites. Each entry includes an overview, key features, advantages, and an official link; open-source projects also include their GitHub repository.
 
-[Website recommendations](WEBSITES.en.md)
+## Contents
 
-> Images are captured from each product's official website or official GitHub page to illustrate its interface and purpose.
-
-A curated list of software I use regularly and recommend. Each entry includes an introduction, key features, advantages, and an official link; open-source projects also include their GitHub repository.
-
-## Four Groups
-
-1. **Desktop software:** The 28 desktop tools listed below.
-2. **Browser extensions:** [Browser extension recommendations](BROWSER-EXTENSIONS.en.md).
-3. **Android apps:** [Android app recommendations](ANDROID-APPS.en.md).
-4. **Websites:** [Recommended websites](WEBSITES.en.md).
+1. [Desktop Software](#desktop-software) (28 entries)
+2. [Browser Extensions](#browser-extensions) (10 entries)
+3. [Android Apps](#android-apps) (8 entries)
+4. [Websites](#websites) (4 entries)
 
 > Selection principle: the author recommends only broadly useful software, browser extensions, Android apps, and websites that suit many users. Highly specialized tools and websites serving narrow scenarios are outside this list.
 
-> Download software only from official websites or project repositories. Use proxy, tunneling, download, and streaming tools in accordance with local laws, service terms, and content licenses.
+> Prefer official websites, app stores, or project repositories. When using proxies, downloaders, streaming tools, mods, Accessibility, ADB, Shizuku, root, system tuning, or digital-content services, follow local law, service terms, and content licenses, and back up important data before high-risk actions.
 
 ## Desktop Software
 
@@ -321,8 +315,295 @@ Lossless Scaling is a Windows scaling and frame-generation utility distributed t
 - **Advantages:** Broad compatibility with older games, emulators, and frame-limited titles; no native game integration required; flexible quality/performance tradeoffs.
 - **Website:** [Lossless Scaling on Steam](https://store.steampowered.com/app/993090/Lossless_Scaling/)
 
+## Browser Extensions
+
+This section covers ten practical extensions for Chrome, Edge, and other Chromium-based browsers.
+
+> Before installing, verify the publisher, permissions, and privacy notice, and prefer the official store or project repository. Download video only when you created it, have permission, or the platform allows it; do not bypass membership, payment, or regional restrictions.
+
+### AdGuard AdBlocker
+
+![AdGuard AdBlocker interface](assets/extensions/adguard.png)
+
+AdGuard AdBlocker is a cross-browser content-filtering extension that reduces ads, trackers, and malicious-page distractions.
+
+- **Features:** Blocks banners, pop-ups, and video ads; reduces tracking; adds phishing protection, element blocking, a filtering log, and custom rules.
+- **Advantages:** Useful defaults work immediately; it can be paused per site; filtering and privacy controls are extensive; Chrome, Edge, Firefox, and other browsers are supported.
+- **Install:** [Chrome Web Store](https://chromewebstore.google.com/detail/adguard-adblocker/bgnkhhnnamicmpeenaelnjfhikgbkllg) · [Official website](https://adguard.com/en/adguard-browser-extension/overview.html)
+- **GitHub:** [AdguardTeam/AdguardBrowserExtension](https://github.com/AdguardTeam/AdguardBrowserExtension)
+
+### Tampermonkey
+
+![Tampermonkey interface](assets/extensions/tampermonkey.png)
+
+Tampermonkey is a userscript manager that lets the browser install and run custom scripts for particular websites.
+
+- **Features:** Installs, edits, enables, disables, and updates userscripts; matches scripts to URLs; manages permissions, storage, backups, and synchronization.
+- **Advantages:** A large userscript ecosystem; centralized script management; a capable editor and updater; useful for adding personal improvements to frequently used sites.
+- **Install:** [Official website and browser links](https://www.tampermonkey.net/)
+
+### Lime Start Page
+
+![Lime Start Page interface](assets/extensions/lime-start.png)
+
+Lime Start Page is a clean new-tab extension that combines search, shortcuts, and background customization on one page.
+
+- **Features:** Multiple search engines, website shortcuts and folders, notes, static or animated wallpapers, Bing daily images, and dark mode.
+- **Advantages:** A clean page without a noisy news feed; plentiful customization; clear access to frequent sites; a pleasant replacement for the default new-tab page.
+- **Install:** [Chrome Web Store](https://chromewebstore.google.com/detail/aajmeahnoefldipnjgodkobfdcpmapno) · [Official website](https://limestart.cn/)
+
+### PhotoShow
+
+![PhotoShow interface](assets/extensions/photoshow.png)
+
+PhotoShow displays a high-resolution preview when the pointer hovers over a thumbnail, avoiding repeated trips to image detail pages.
+
+- **Features:** Hover to enlarge images; save, copy, or open them in a new tab; rotate or flip previews; supports many popular websites.
+- **Advantages:** Fewer clicks and back-navigation; quick previews; convenient keyboard shortcuts; broad website coverage.
+- **Install:** [Chrome Web Store](https://chromewebstore.google.com/detail/photoshow/mgpdnhlllbpncjpgokgfogidhoegebod)
+- **GitHub:** [Mr-VincentW/PhotoShow](https://github.com/Mr-VincentW/PhotoShow) (historical source repository; the store build is still maintained after its Manifest V3 migration, but this repository is no longer kept in sync)
+
+### Extension Manager
+
+![Extension Manager interface](assets/extensions/extension-manager.png)
+
+Extension Manager provides one compact panel for controlling installed browser extensions, especially useful when many are installed.
+
+- **Features:** Search, enable, and disable extensions; create groups and batch actions; automate toggles by URL, browser profile, operating system, or time; import and export extension lists.
+- **Advantages:** Avoids repeated visits to the browser's extension page; automation rules fit work and entertainment contexts; easy migration; open source and does not collect user data.
+- **Install:** [Chrome Web Store](https://chromewebstore.google.com/detail/extension-manager/efajbgpnlnobnkgdcgcnclngeolnmggp) · [Official documentation](https://ext.jgrass.cc/)
+- **GitHub:** [JasonGrass/auto-extension-manager](https://github.com/JasonGrass/auto-extension-manager)
+
+### NeatDownloadManager Extension
+
+![NeatDownloadManager Extension interface](assets/extensions/neat-download-manager-extension.png)
+
+NeatDownloadManager Extension connects the browser to the Neat Download Manager desktop application and hands web downloads to it.
+
+- **Features:** Captures browser download links, sends jobs to Neat Download Manager, and helps identify audio and video resources on web pages.
+- **Advantages:** Works naturally with the desktop app's multithreading, resume, and queue features; simple browser workflow; ideal for existing Neat Download Manager users.
+- **Install:** [Chrome Web Store](https://chromewebstore.google.com/detail/neatdownloadmanager-exten/cpcifbdmkopohnnofedkjghjiclmhdah) · [Desktop app website](https://neatdownloadmanager.com/)
+
+> The Neat Download Manager desktop application must be installed and running; the extension is not a standalone downloader.
+
+### IDM Integration Module
+
+![IDM Integration Module interface](assets/extensions/idm-integration-module.png)
+
+IDM Integration Module is Internet Download Manager's official browser extension for handing browser downloads to IDM.
+
+- **Features:** Automatically captures file downloads, calls IDM queues, and displays a download panel on supported web media.
+- **Advantages:** Stable integration with the IDM desktop app; uses IDM's segmented downloads, resume, and scheduling; requires little attention in daily use.
+- **Install:** [Chrome Web Store](https://chromewebstore.google.com/detail/idm-integration-module/ngpampappnmepgilojfohadhhmbhlaek) · [Official setup guide](https://www.internetdownloadmanager.com/register/new_faq/chrome_extension.html)
+
+> Install Internet Download Manager first. Follow IDM's official setup page to the store so that you do not install an imitation extension.
+
+> Bilibili selection guide: choose Bilibili Evolved for broad player and page customization; try bilibili Pro for episode ranges and download queues; consider Download Video Helper for a lighter open-source option that also supports Douyin. None of these tools grants access to content you were not already authorized to view.
+
+### Bilibili Evolved
+
+![Bilibili Evolved project page](assets/extensions/bilibili-evolved.png)
+
+Bilibili Evolved is a modular Bilibili enhancement userscript whose download features are only one part of a broader toolkit. It requires a userscript manager such as Tampermonkey.
+
+- **Features:** Customizes the player and page layout; downloads video, audio, covers, or subtitles; adds shortcuts, dark mode, feed, and comment enhancements.
+- **Advantages:** Broad scope; components can be enabled as needed; flexible configuration; open source with substantial documentation and community resources.
+- **Install:** [Project documentation](https://bilibili-evolved-doc.vercel.app/)
+- **GitHub:** [the1812/Bilibili-Evolved](https://github.com/the1812/Bilibili-Evolved)
+
+### bilibili Pro
+
+![bilibili Pro project page](assets/extensions/bilibili-pro.png)
+
+bilibili Pro is an open-source Manifest V3 browser extension focused on downloads and playback assistance on Bilibili video pages.
+
+- **Features:** Downloads the current episode, all episodes, or a selected range; manages a queue with pause, resume, and cancel; adds frame stepping, GIF creation, and screenshots.
+- **Advantages:** Fine-grained episode selection; clear task states; local media processing; explicitly does not bypass paid, membership, or regional access restrictions.
+- **Install:** [GitHub project and setup guide](https://github.com/dt12e0/bilibili-Pro)
+- **GitHub:** [dt12e0/bilibili-Pro](https://github.com/dt12e0/bilibili-Pro)
+
+### Download Video Helper
+
+![Download Video Helper project page](assets/extensions/download-video-helper.png)
+
+Download Video Helper is an open-source Manifest V3 extension for everyday video saving and link-copying on Bilibili and Douyin.
+
+- **Features:** Detects and downloads video resources, locally combines Bilibili DASH audio and video streams, and helps copy or share video links.
+- **Advantages:** Public source code; local processing without uploading video to a third-party server; covers both Bilibili and Douyin; clear installation instructions.
+- **Install:** [GitHub project and setup guide](https://github.com/GGBond-8080/copyvideo)
+- **GitHub:** [GGBond-8080/copyvideo](https://github.com/GGBond-8080/copyvideo)
+
+## Android Apps
+
+This section covers eight Android apps. Some also offer Windows, macOS, iOS, or Linux versions, and every entry explicitly lists its supported platforms.
+
+> File modification, Accessibility, ADB, Shizuku, root, and system-tuning features can affect data or device stability. Back up important data and understand the requested permissions before proceeding.
+
+### LocalSend
+
+![LocalSend Android interface](assets/android/localsend.png)
+
+LocalSend is a free, open-source local-network transfer tool that sends files, folders, and text directly between devices without a cloud account.
+
+- **Platforms:** Android, iOS/iPadOS, Windows, macOS, and Linux.
+- **Features:** Discovers devices on the same LAN, sends files, folders, and text over encrypted HTTPS connections, and supports confirmation and PIN verification.
+- **Advantages:** Excellent cross-platform coverage; no account, Internet connection, or third-party server required; no file recompression; simple interface.
+- **Website/Download:** [localsend.org](https://localsend.org/)
+- **GitHub:** [localsend/localsend](https://github.com/localsend/localsend)
+
+### MT Manager
+
+![MT Manager interface](assets/android/mt-manager.png)
+
+MT Manager is a dual-pane Android file manager and APK analysis tool for power users, everyday file operations, development, and authorized reverse-engineering study.
+
+- **Platforms:** Android.
+- **Features:** Dual-pane file management, archive handling, text and hex editing, APK inspection and signing, Dex/Arsc/XML analysis, terminal access, network storage, and plugins.
+- **Advantages:** Many tools in one app; efficient dual-pane copying and moving; deep archive and APK handling; complete and actively maintained documentation.
+- **Website/Download:** [mt.cc](https://mt.cc/)
+
+> Modify APKs, application resources, or third-party programs only when you own the files or have explicit permission, and follow software licenses and local law.
+
+### Via Browser
+
+![Via Browser interface](assets/android/via.png)
+
+Via is a mobile browser focused on a small footprint, speed, and customization, suitable for users who dislike news feeds and feature bloat.
+
+- **Platforms:** Android and iOS.
+- **Features:** Multiple search engines, ad filtering, night mode, bookmark and settings sync, saved pages, translation, desktop mode, userscripts, and customizable home pages.
+- **Advantages:** Tiny installation; quick startup and browsing; restrained interface; flexible home-page, toolbar, and per-site settings.
+- **Website/Download:** [viayoo.com](https://www.viayoo.com/) · [Google Play](https://play.google.com/store/apps/details?id=mark.via.gp)
+
+### LX Music
+
+![LX Music interface](assets/android/lx-music.png)
+
+LX Music is a free, open-source, cross-platform music player and discovery tool for playlists, local libraries, and custom music sources.
+
+- **Platforms:** Android, Windows, macOS, and Linux.
+- **Features:** Music search and playback, playlists and favorites, lyrics and desktop lyrics, custom sources, and self-hosted synchronization between desktop and mobile.
+- **Advantages:** Free, open source, and ad-free; consistent desktop and Android experience; clean interface; extensive customization and synchronization options.
+- **Website/Download:** [Official documentation and downloads](https://lxmusic.toside.cn/)
+- **GitHub:** [Desktop](https://github.com/lyswhut/lx-music-desktop) · [Mobile](https://github.com/lyswhut/lx-music-mobile)
+
+> The project itself does not grant music rights. Connect only lawful sources and play or download content only when authorized.
+
+### Shizuku
+
+![Shizuku interface](assets/android/shizuku.png)
+
+Shizuku is an open-source Android permission bridge that lets compatible apps call selected system APIs through a service started with ADB or root.
+
+- **Platforms:** Android.
+- **Features:** Starts through wireless debugging, computer-assisted ADB, or root; centrally manages authorized apps; provides elevated system interfaces to compatible tools.
+- **Advantages:** Many advanced tools can avoid reconnecting to a computer individually; authorization is easier to control than granting every app direct root access; open source with strong documentation.
+- **Website/Download:** [shizuku.rikka.app](https://shizuku.rikka.app/)
+- **GitHub:** [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku)
+
+> Shizuku does not automatically provide every root capability, and ADB permissions differ by device and Android version. Authorize only trusted apps and understand system-level actions before running them.
+
+### GKD
+
+![GKD icon](assets/android/gkd.png)
+
+GKD is an open-source Android screen-action tool that combines Accessibility, selectors, and subscriptions to automate repetitive interactions on specific interfaces.
+
+- **Platforms:** Android.
+- **Features:** Matches nodes by application and screen, clicks controls when conditions are satisfied, imports local or remote rule subscriptions, and uses snapshot review to debug selectors.
+- **Advantages:** Rules can be inspected, shared, enabled, or disabled individually; selectors are more precise than fixed coordinates; useful for repeated confirmations and predictable workflows.
+- **Website/Download:** [gkd.li](https://gkd.li/)
+- **GitHub:** [gkd-kit/gkd](https://github.com/gkd-kit/gkd)
+
+> GKD does not include specific rules by default. Accessibility can read interfaces and perform taps, so use trusted subscriptions only and inspect their scope before enabling them.
+
+### Qingzhuo
+
+![Qingzhuo interface](assets/android/qingzhuo.png)
+
+Qingzhuo is an Android storage-cleaning tool that uses rules to scan common caches, logs, and leftovers from uninstalled apps.
+
+- **Platforms:** Android.
+- **Features:** One-tap cleaning, general app cleanup, uninstall-remnant and APK cleanup, duplicate-file scanning, storage analysis, and photo organization.
+- **Advantages:** Clear scan results; focused without being cumbersome; helps expose storage usage that ordinary file managers may miss.
+- **Website/Download:** [Official Xiaomi App Store listing](https://app.mi.com/details?id=com.farplace.qingzhuo)
+
+> Review every deletion list and keep backups of photos, chat attachments, and work files. “Detected” does not automatically mean “safe to delete.”
+
+### Scene
+
+![Scene interface](assets/android/scene.png)
+
+Scene is an Android system-monitoring and performance-tuning toolbox for power users, with different capabilities depending on device permissions.
+
+- **Platforms:** Android.
+- **Features:** Monitors CPU, temperature, power, and frame rate; configures per-app scenes and performance policies; includes app, display, battery, and system utilities.
+- **Advantages:** Consolidated monitoring; per-app policy switching; useful for diagnosing heat, battery drain, and frame drops; broad advanced controls.
+- **Website/Download:** [Official Scene page](http://vtools.omarea.com/)
+- **GitHub:** [helloklf/vtools](https://github.com/helloklf/vtools) (the public code mainly reflects older releases; consult current official release notes for present versions)
+
+> ADB, Shizuku, and root modes expose different functions. Frequency, thermal, charging, and system changes can cause instability, overheating, battery drain, or data loss; keep defaults when you do not understand an option.
+
+## Websites
+
+This section covers four broadly useful websites for game mods, software collaboration, and digital-publication discovery.
+
+> Before using a site, verify its domain, account security, terms, and local law. Download mods, code, books, or papers only when the source is trustworthy and you have the right to access and use the content.
+
+### Nexus Mods
+
+![Nexus Mods logo](assets/websites/nexus-mods.png)
+
+Nexus Mods is a mod discovery and sharing platform spanning many single-player games, with community-made gameplay, visual, interface, and quality-of-life changes.
+
+- **Use:** Browse, filter, download, and manage game mods while checking author notes, dependencies, version compatibility, feedback, and collections.
+- **Features:** Game hubs, categories and search, mod pages, image and video previews, comments, Collections, and integration with the Vortex manager.
+- **Advantages:** Broad game coverage; mature community knowledge; version, dependency, and update details in one place; a practical path from discovery to management.
+- **Website:** [nexusmods.com](https://www.nexusmods.com/)
+
+> Back up saves before installing mods, check game versions and dependencies, and follow both the author's license and the publisher's multiplayer rules.
+
+### GameBanana
+
+![GameBanana preview](assets/websites/gamebanana.png)
+
+GameBanana is a long-running game-modding community for player-made mods, skins, maps, sounds, tools, and tutorials.
+
+- **Use:** Find cosmetic, level, audio, and gameplay content for moddable games, publish creations, and join community discussions.
+- **Features:** Browsing and search by game or content type, downloads, ratings, comments, showcases, tutorials, requests, and community posts.
+- **Advantages:** Strong creator community; dedicated hubs for many smaller or long-lived games; previews and user feedback help assess a download first.
+- **Website:** [gamebanana.com](https://gamebanana.com/)
+
+> Community uploads are not an official endorsement. Check the creator, update date, file notes, and license before downloading.
+
+### GitHub
+
+![GitHub logo](assets/websites/github.png)
+
+GitHub is a Git-based code hosting and collaboration platform, and many open-source projects use it to publish software, documentation, and release packages.
+
+- **Use:** Host and find code, inspect version history, collaborate on development, and obtain formal builds from a project's Releases page.
+- **Features:** Repositories, branches and commits, Issues, Pull Requests, code review, Releases, Discussions, Actions, and Pages.
+- **Advantages:** Transparent source and history; a large concentration of open-source projects; complete collaboration, automation, and release tooling; easy issue and maintenance tracking.
+- **Website:** [github.com](https://github.com/)
+
+> GitHub is a hosting platform: a repository or attachment is not automatically safe, official, or maintained. Verify the owner, release source, signature, or checksum.
+
+### Z-Library (Use with Caution)
+
+![Historical Z-Library page preview](assets/websites/z-library.png)
+
+Z-Library is commonly described as a search and download service for ebooks and academic articles. Its catalog is broad, but its domains, copyright status, and legality have long been disputed.
+
+- **Use:** Search book and article metadata by title, author, ISBN, or keyword; obtain only public-domain, openly licensed, or personally authorized material.
+- **Features:** Catalog search, bibliographic details, format filtering, and personal reading lists; actual entry points and features change frequently.
+- **Advantages:** A large catalog and useful search dimensions, but that does not mean every file is authorized by its rights holder, so this is not an unconditional recommendation.
+- **Website:** [Background and legal-risk overview](https://en.wikipedia.org/wiki/Z-Library) (this list does not provide a fixed access domain because domains change frequently and impersonation and legal risks are substantial.)
+
+> Copyright and safety notice: laws differ by jurisdiction, and some material may be unauthorized. Prefer lawful sources such as Project Gutenberg, DOAB, DOAJ, Unpaywall, and school or public libraries. Never enter credentials or payment details on an unverified imitation or phishing site.
+
 ## About This List
 
-- Recommendations reflect personal use cases; features, pricing, and licenses may change.
-- Official GitHub repositories are included for open-source projects; closed-source tools link only to official websites.
-- Issues and pull requests are welcome for experience reports, corrections, and additional recommendations.
+- Recommendations reflect personal use cases; features, platforms, prices, and licenses may change.
+- Open-source projects link to their official GitHub repositories; closed-source projects link to official websites or stores.
+- Issues and pull requests that add experience notes, correct links, or suggest another broadly useful project are welcome.

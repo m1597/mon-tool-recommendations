@@ -1,111 +1,66 @@
 $ErrorActionPreference = 'Stop'
 
-$attributesPath = Join-Path $PSScriptRoot '..\.gitattributes'
-$attributes = Get-Content -LiteralPath $attributesPath -Raw -Encoding UTF8
-
 $repoRoot = Join-Path $PSScriptRoot '..'
-$markdownFiles = Get-ChildItem -LiteralPath $repoRoot -File -Filter '*.md'
-$deprecatedPdfNames = @('MON-Android-App-Recommendations.pdf', 'MON-Browser-Extension-Recommendations.pdf', 'MON-Website-Recommendations.pdf')
-foreach ($markdownFile in $markdownFiles) {
-    $markdown = Get-Content -LiteralPath $markdownFile.FullName -Raw -Encoding UTF8
-    foreach ($deprecatedName in $deprecatedPdfNames) {
-        if ($markdown.Contains($deprecatedName)) { throw "$($markdownFile.Name) 仍引用旧分组 PDF：$deprecatedName" }
-    }
-}
+$attributes = Get-Content -LiteralPath (Join-Path $repoRoot '.gitattributes') -Raw -Encoding UTF8
 foreach ($rule in @('*.pdf binary', '*.png binary', '*.jpg binary')) {
     if (-not $attributes.Contains($rule)) { throw ".gitattributes 缺少二进制文件规则：$rule" }
 }
 
+$contentDocuments = @(Get-ChildItem -LiteralPath $repoRoot -File -Filter '*.md' | Where-Object Name -ne 'AGENTS.md' | Sort-Object Name)
+$expectedDocuments = @('README.en.md', 'README.md')
+if (($contentDocuments.Name -join ',') -ne ($expectedDocuments -join ',')) {
+    throw "推荐内容应只保留中英文 README，实际为：$($contentDocuments.Name -join ', ')"
+}
+
 $documents = @(
     @{
-        Path = Join-Path $PSScriptRoot '..\README.md'
-        Tools = @(
-            'OBS Studio', 'Bandicam', 'Geek Uninstaller', 'Clash Verge Rev',
-            'DeskBox', 'Escrcpy', 'Everything', 'Neat Download Manager',
-            'Internet Download Manager', 'foobar2000', 'Honeyview', 'PotPlayer',
-            'PowerToys', 'qBittorrent', 'Typora', 'WizTree',
-            '福昕 PDF 阅读器', 'Serpent', 'draw.io', 'Watt Toolkit',
-            'CC Switch', 'ChatGPT（Codex）', '火绒安全软件', 'Spotify',
-            'SakuraFrp 启动器', 'Kazumi', 'Lossless Scaling', 'DeepSeek Harness'
+        Path = Join-Path $repoRoot 'README.md'; LanguageLink = '[English](README.en.md)'; Scope = @('应用较为广泛','专门化')
+        Groups = @(
+            @{ Heading='电脑软件'; Items=@('OBS Studio','Bandicam','Typora','福昕 PDF 阅读器（Foxit PDF Reader）','Serpent','draw.io（diagrams.net）','Watt Toolkit','CC Switch','ChatGPT（Codex）','Geek Uninstaller','DeskBox','Escrcpy','Everything','PowerToys','WizTree','火绒安全软件','DeepSeek Harness','Clash Verge Rev','Neat Download Manager','Internet Download Manager','qBittorrent','SakuraFrp 启动器','foobar2000','Honeyview','PotPlayer（64 位）','Spotify','Kazumi','Lossless Scaling'); Labels=@('功能','优点','官网'); ImagePrefix='assets/software/' },
+            @{ Heading='浏览器插件'; Items=@('AdGuard 广告拦截器','篡改猴（Tampermonkey）','青柠起始页','浮图秀（PhotoShow）','扩展管理器（Extension Manager）','NeatDownloadManager Extension','IDM Integration Module','Bilibili Evolved','bilibili Pro','下载视频小助手'); Labels=@('功能','优点','安装'); ImagePrefix='assets/extensions/' },
+            @{ Heading='安卓软件'; Items=@('LocalSend','MT 管理器','Via 浏览器','LX Music（洛雪音乐）','Shizuku','GKD','清浊','Scene'); Labels=@('平台','功能','优点','官网/下载'); ImagePrefix='assets/android/' },
+            @{ Heading='网站'; Items=@('Nexus Mods','GameBanana','GitHub','Z-Library（谨慎使用）'); Labels=@('用途','功能','优点','网址'); ImagePrefix='assets/websites/' }
         )
-        Labels = @('功能', '优点', '官网')
-        LanguageLink = '[English](README.en.md)'
     },
     @{
-        Path = Join-Path $PSScriptRoot '..\README.en.md'
-        Tools = @(
-            'OBS Studio', 'Bandicam', 'Geek Uninstaller', 'Clash Verge Rev',
-            'DeskBox', 'Escrcpy', 'Everything', 'Neat Download Manager',
-            'Internet Download Manager', 'foobar2000', 'Honeyview', 'PotPlayer',
-            'PowerToys', 'qBittorrent', 'Typora', 'WizTree',
-            'Foxit PDF Reader', 'Serpent', 'draw.io', 'Watt Toolkit',
-            'CC Switch', 'ChatGPT (Codex)', 'Huorong Internet Security', 'Spotify',
-            'SakuraFrp Launcher', 'Kazumi', 'Lossless Scaling', 'DeepSeek Harness'
+        Path = Join-Path $repoRoot 'README.en.md'; LanguageLink = '[简体中文](README.md)'; Scope = @('broadly useful','specialized')
+        Groups = @(
+            @{ Heading='Desktop Software'; Items=@('OBS Studio','Bandicam','Typora','Foxit PDF Reader','Serpent','draw.io (diagrams.net)','Watt Toolkit','CC Switch','ChatGPT (Codex)','Geek Uninstaller','DeskBox','Escrcpy','Everything','PowerToys','WizTree','Huorong Internet Security','DeepSeek Harness','Clash Verge Rev','Neat Download Manager','Internet Download Manager','qBittorrent','SakuraFrp Launcher','foobar2000','Honeyview','PotPlayer (64-bit)','Spotify','Kazumi','Lossless Scaling'); Labels=@('Features','Advantages','Website'); ImagePrefix='assets/software/' },
+            @{ Heading='Browser Extensions'; Items=@('AdGuard AdBlocker','Tampermonkey','Lime Start Page','PhotoShow','Extension Manager','NeatDownloadManager Extension','IDM Integration Module','Bilibili Evolved','bilibili Pro','Download Video Helper'); Labels=@('Features','Advantages','Install'); ImagePrefix='assets/extensions/' },
+            @{ Heading='Android Apps'; Items=@('LocalSend','MT Manager','Via Browser','LX Music','Shizuku','GKD','Qingzhuo','Scene'); Labels=@('Platforms','Features','Advantages','Website/Download'); ImagePrefix='assets/android/' },
+            @{ Heading='Websites'; Items=@('Nexus Mods','GameBanana','GitHub','Z-Library (Use with Caution)'); Labels=@('Use','Features','Advantages','Website'); ImagePrefix='assets/websites/' }
         )
-        Labels = @('Features', 'Advantages', 'Website')
-        LanguageLink = '[简体中文](README.md)'
     }
 )
 
+$deprecated = @('BROWSER-EXTENSIONS.md','ANDROID-APPS.md','WEBSITES.md','MON-Android-App-Recommendations.pdf','MON-Browser-Extension-Recommendations.pdf','MON-Website-Recommendations.pdf')
 foreach ($document in $documents) {
     $content = Get-Content -LiteralPath $document.Path -Raw -Encoding UTF8
     $name = Split-Path $document.Path -Leaf
-
-    $missingTools = @($document.Tools | Where-Object { $content -notmatch [regex]::Escape($_) })
-    if ($missingTools.Count -gt 0) {
-        throw "$name 缺少工具：$($missingTools -join ', ')"
-    }
-
-    $groupHeadingCount = ([regex]::Matches($content, '(?m)^## (四个组别|电脑软件|Four Groups|Desktop Software)\r?$')).Count
-    if ($groupHeadingCount -ne 2) {
-        throw "$name 应包含四组导航和电脑软件章节，实际找到 $groupHeadingCount 个对应标题。"
-    }
-
-    $requiredGroups = if ($name -eq 'README.md') { @('电脑软件', '浏览器插件', '安卓软件', '网站', '应用较为广泛', '专门化') } else { @('Desktop software', 'Browser extensions', 'Android apps', 'Websites', 'broadly useful', 'specialized') }
-    foreach ($group in $requiredGroups) {
-        if (-not $content.Contains($group)) { throw "$name 缺少分组或选录范围说明：$group" }
-    }
-
-    if ($content -match '(?i)Arctime') {
-        throw "$name 仍包含已删除的 Arctime 条目。"
-    }
-
-    $toolHeadingCount = ([regex]::Matches($content, '(?m)^### .+$')).Count
-    if ($toolHeadingCount -ne $document.Tools.Count) {
-        throw "$name 应包含 $($document.Tools.Count) 个工具条目，实际为 $toolHeadingCount 个。"
-    }
-
-    foreach ($label in $document.Labels) {
-        $count = ([regex]::Matches($content, "(?m)^- \*\*$label[:：]\*\*")).Count
-        if ($count -ne $document.Tools.Count) {
-            throw "$name 的每个工具都应包含字段 $label，实际找到 $count 项。"
+    if (-not $content.Contains($document.LanguageLink)) { throw "$name 缺少语言切换链接。" }
+    foreach ($scopeText in $document.Scope) { if (-not $content.Contains($scopeText)) { throw "$name 缺少选录说明：$scopeText" } }
+    foreach ($old in $deprecated) { if ($content.Contains($old)) { throw "$name 仍引用旧分组文件：$old" } }
+    $pdfLinks = [regex]::Matches($content, '(?i)\[[^\]]*PDF[^\]]*\]\((output/pdf/[^)]+\.pdf)\)')
+    if ($pdfLinks.Count -ne 1 -or $pdfLinks[0].Groups[1].Value -ne 'output/pdf/MON-Tool-Recommendations.pdf') { throw "$name 应且仅应链接一个中文总 PDF。" }
+    $total = 0
+    foreach ($group in $document.Groups) {
+        $heading = [regex]::Escape($group.Heading)
+        $sectionMatch = [regex]::Match($content, "(?ms)^## $heading\r?\n(?<body>.*?)(?=^## |\z)")
+        if (-not $sectionMatch.Success) { throw "$name 缺少章节：$($group.Heading)" }
+        $section = $sectionMatch.Groups['body'].Value
+        $headingCount = ([regex]::Matches($section, '(?m)^### .+$')).Count
+        if ($headingCount -ne $group.Items.Count) { throw "$name 的 $($group.Heading) 应有 $($group.Items.Count) 个条目，实际为 $headingCount 个。" }
+        foreach ($item in $group.Items) { if (-not $section.Contains($item)) { throw "$name 的 $($group.Heading) 缺少：$item" } }
+        foreach ($label in $group.Labels) {
+            $labelCount = ([regex]::Matches($section, "(?m)^- \*\*$([regex]::Escape($label))[:：]\*\*")).Count
+            if ($labelCount -ne $group.Items.Count) { throw "$name 的 $($group.Heading) 字段 $label 应有 $($group.Items.Count) 项，实际为 $labelCount 项。" }
         }
+        $imagePattern = '(?m)^!\[[^\]]+\]\((' + [regex]::Escape($group.ImagePrefix) + '[^)]+\.png)\)$'
+        $images = [regex]::Matches($section, $imagePattern)
+        if ($images.Count -ne $group.Items.Count) { throw "$name 的 $($group.Heading) 应有 $($group.Items.Count) 张图片，实际为 $($images.Count) 张。" }
+        foreach ($image in $images) { $path = Join-Path $repoRoot $image.Groups[1].Value; if (-not (Test-Path -LiteralPath $path)) { throw "$name 引用图片不存在：$($image.Groups[1].Value)" } }
+        $total += $headingCount
     }
-
-    if (-not $content.Contains($document.LanguageLink)) {
-        throw "$name 缺少语言切换链接。"
-    }
-
-    $links = [regex]::Matches($content, '(?<!!)\[[^\]]+\]\(([^)]+)\)')
-    foreach ($link in $links) {
-        $target = $link.Groups[1].Value
-        if ($target -notmatch '^(https://|#|README\.md$|README\.en\.md$|output/pdf/MON-Tool-Recommendations\.pdf$|BROWSER-EXTENSIONS(?:\.en)?\.md$|output/pdf/MON-Browser-Extension-Recommendations\.pdf$|ANDROID-APPS(?:\.en)?\.md$|output/pdf/MON-Android-App-Recommendations\.pdf$|WEBSITES(?:\.en)?\.md$|output/pdf/MON-Website-Recommendations\.pdf$)') {
-            throw "$name 中发现无效链接：$target"
-        }
-    }
-
-    $imageCount = ([regex]::Matches($content, '(?m)^!\[[^\]]+\]\(assets/software/[^)]+\.png\)$')).Count
-    if ($imageCount -ne $document.Tools.Count) {
-        throw "$name 应包含 $($document.Tools.Count) 张软件图片，实际为 $imageCount 张。"
-    }
-
-    $imagePaths = [regex]::Matches($content, '(?m)^!\[[^\]]+\]\((assets/software/[^)]+\.png)\)$')
-    foreach ($image in $imagePaths) {
-        $absoluteImage = Join-Path (Split-Path $document.Path -Parent) $image.Groups[1].Value
-        if (-not (Test-Path -LiteralPath $absoluteImage)) {
-            throw "$name 引用的图片不存在：$($image.Groups[1].Value)"
-        }
-    }
-
-    Write-Host "$name 检查通过：$($document.Tools.Count) 个工具、四组导航完整、$imageCount 张图片、$($links.Count) 个有效链接。"
+    if ($total -ne 50) { throw "$name 应合计 50 个条目，实际为 $total 个。" }
+    Write-Host "$name 检查通过：4 个章节、50 个条目、50 张图片、仅 1 个 PDF 链接。"
 }
