@@ -1,5 +1,11 @@
 $ErrorActionPreference = 'Stop'
 
+$attributesPath = Join-Path $PSScriptRoot '..\.gitattributes'
+$attributes = Get-Content -LiteralPath $attributesPath -Raw -Encoding UTF8
+foreach ($rule in @('*.pdf binary', '*.png binary')) {
+    if (-not $attributes.Contains($rule)) { throw ".gitattributes 缺少二进制文件规则：$rule" }
+}
+
 $documents = @(
     @{
         Path = Join-Path $PSScriptRoot '..\README.md'
