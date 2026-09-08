@@ -12,7 +12,7 @@ foreach ($markdownFile in $markdownFiles) {
         if ($markdown.Contains($deprecatedName)) { throw "$($markdownFile.Name) 仍引用旧分组 PDF：$deprecatedName" }
     }
 }
-foreach ($rule in @('*.pdf binary', '*.png binary')) {
+foreach ($rule in @('*.pdf binary', '*.png binary', '*.jpg binary')) {
     if (-not $attributes.Contains($rule)) { throw ".gitattributes 缺少二进制文件规则：$rule" }
 }
 
