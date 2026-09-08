@@ -8,11 +8,24 @@
 
 [浏览器扩展推荐](BROWSER-EXTENSIONS.md) | [下载浏览器扩展图文 PDF](output/pdf/MON-Browser-Extension-Recommendations.pdf)
 
+[网站推荐](WEBSITES.md) | [下载网站图文 PDF](output/pdf/MON-Website-Recommendations.pdf)
+
 > 配图截取自对应软件的官方网站或官方 GitHub 页面，仅用于展示软件界面与产品特点。
 
 这里整理了我日常使用并愿意推荐的软件工具。每款工具都附有介绍、主要功能、优点和官方入口；开源项目还会列出 GitHub 仓库。
 
+## 四个组别
+
+1. **电脑软件：** 本页下方的 28 款桌面工具。
+2. **浏览器插件：** [浏览器扩展推荐](BROWSER-EXTENSIONS.md)。
+3. **安卓软件：** [安卓软件推荐](ANDROID-APPS.md)。
+4. **网站：** [值得推荐的网站](WEBSITES.md)。
+
+> 选录原则：笔者只推荐应用较为广泛、适合多数用户的软件、浏览器插件、安卓应用和网站；高度专门化、仅服务少数场景的软件与网站不纳入本清单。
+
 > 请从官方网站或项目仓库下载软件。网络代理、内网穿透、下载和流媒体工具应在当地法律、服务条款与内容授权允许的范围内使用。
+
+## 电脑软件
 
 ### OBS Studio
 

@@ -8,6 +8,8 @@
 
 This list contains eight Android apps I use or recommend. Some also offer Windows, macOS, iOS, or Linux versions, and every entry explicitly lists its supported platforms.
 
+> Selection principle: the author recommends only broadly useful software, browser extensions, Android apps, and websites that suit many users. Highly specialized tools and websites serving narrow scenarios are outside this list.
+
 > Prefer official websites, app stores, or project repositories. File modification, Accessibility, ADB, Shizuku, root, and system-tuning features can affect data or device stability. Back up important data and understand the requested permissions before proceeding.
 
 ### LocalSend

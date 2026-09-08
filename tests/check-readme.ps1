@@ -1,4 +1,4 @@
-﻿$ErrorActionPreference = 'Stop'
+$ErrorActionPreference = 'Stop'
 
 $documents = @(
     @{
@@ -40,9 +40,14 @@ foreach ($document in $documents) {
         throw "$name 缺少工具：$($missingTools -join ', ')"
     }
 
-    $categoryCount = ([regex]::Matches($content, '(?m)^## (?!目录|关于本清单|Contents|About This List).+$')).Count
-    if ($categoryCount -ne 0) {
-        throw "$name 不应包含工具分类，实际为 $categoryCount 个。"
+    $groupHeadingCount = ([regex]::Matches($content, '(?m)^## (四个组别|电脑软件|Four Groups|Desktop Software)\r?$')).Count
+    if ($groupHeadingCount -ne 2) {
+        throw "$name 应包含四组导航和电脑软件章节，实际找到 $groupHeadingCount 个对应标题。"
+    }
+
+    $requiredGroups = if ($name -eq 'README.md') { @('电脑软件', '浏览器插件', '安卓软件', '网站', '应用较为广泛', '专门化') } else { @('Desktop software', 'Browser extensions', 'Android apps', 'Websites', 'broadly useful', 'specialized') }
+    foreach ($group in $requiredGroups) {
+        if (-not $content.Contains($group)) { throw "$name 缺少分组或选录范围说明：$group" }
     }
 
     if ($content -match '(?i)Arctime') {
@@ -68,7 +73,7 @@ foreach ($document in $documents) {
     $links = [regex]::Matches($content, '(?<!!)\[[^\]]+\]\(([^)]+)\)')
     foreach ($link in $links) {
         $target = $link.Groups[1].Value
-        if ($target -notmatch '^(https://|#|README\.md$|README\.en\.md$|output/pdf/MON-Tool-Recommendations\.pdf$|BROWSER-EXTENSIONS(?:\.en)?\.md$|output/pdf/MON-Browser-Extension-Recommendations\.pdf$|ANDROID-APPS(?:\.en)?\.md$|output/pdf/MON-Android-App-Recommendations\.pdf$)') {
+        if ($target -notmatch '^(https://|#|README\.md$|README\.en\.md$|output/pdf/MON-Tool-Recommendations\.pdf$|BROWSER-EXTENSIONS(?:\.en)?\.md$|output/pdf/MON-Browser-Extension-Recommendations\.pdf$|ANDROID-APPS(?:\.en)?\.md$|output/pdf/MON-Android-App-Recommendations\.pdf$|WEBSITES(?:\.en)?\.md$|output/pdf/MON-Website-Recommendations\.pdf$)') {
             throw "$name 中发现无效链接：$target"
         }
     }
@@ -86,5 +91,5 @@ foreach ($document in $documents) {
         }
     }
 
-    Write-Host "$name 检查通过：$($document.Tools.Count) 个工具、无分类、$imageCount 张图片、$($links.Count) 个有效链接。"
+    Write-Host "$name 检查通过：$($document.Tools.Count) 个工具、四组导航完整、$imageCount 张图片、$($links.Count) 个有效链接。"
 }

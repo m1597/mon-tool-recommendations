@@ -8,6 +8,8 @@
 
 This list collects useful extensions for Chrome, Edge, and other Chromium-based browsers. Every entry includes an overview, key features, advantages, and an installation link; open-source projects also include their GitHub repository.
 
+> Selection principle: the author recommends only broadly useful software, browser extensions, Android apps, and websites that suit many users. Highly specialized tools and websites serving narrow scenarios are outside this list.
+
 > Before installing, verify the publisher, permissions, and privacy notice, and prefer the official store or project repository. Download video only when you created it, have permission, or the platform allows it. Follow platform terms, copyright rules, and local law; do not use these tools to bypass membership, payment, or regional restrictions.
 
 ### AdGuard AdBlocker

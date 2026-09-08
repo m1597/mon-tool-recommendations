@@ -8,11 +8,24 @@
 
 [Browser extension recommendations](BROWSER-EXTENSIONS.en.md) | [Download the browser extension PDF](output/pdf/MON-Browser-Extension-Recommendations.pdf)
 
+[Website recommendations](WEBSITES.en.md) | [Download the website PDF](output/pdf/MON-Website-Recommendations.pdf)
+
 > Images are captured from each product's official website or official GitHub page to illustrate its interface and purpose.
 
 A curated list of software I use regularly and recommend. Each entry includes an introduction, key features, advantages, and an official link; open-source projects also include their GitHub repository.
 
+## Four Groups
+
+1. **Desktop software:** The 28 desktop tools listed below.
+2. **Browser extensions:** [Browser extension recommendations](BROWSER-EXTENSIONS.en.md).
+3. **Android apps:** [Android app recommendations](ANDROID-APPS.en.md).
+4. **Websites:** [Recommended websites](WEBSITES.en.md).
+
+> Selection principle: the author recommends only broadly useful software, browser extensions, Android apps, and websites that suit many users. Highly specialized tools and websites serving narrow scenarios are outside this list.
+
 > Download software only from official websites or project repositories. Use proxy, tunneling, download, and streaming tools in accordance with local laws, service terms, and content licenses.
+
+## Desktop Software
 
 ### OBS Studio
 
