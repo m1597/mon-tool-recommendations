@@ -2,13 +2,13 @@
 
 [简体中文](README.md) | [English](README.en.md)
 
-[Download the illustrated PDF](output/pdf/MON-Tool-Recommendations.pdf)
+[Download the complete illustrated PDF](output/pdf/MON-Tool-Recommendations.pdf)
 
-[Android app recommendations](ANDROID-APPS.en.md) | [Download the Android app PDF](output/pdf/MON-Android-App-Recommendations.pdf)
+[Android app recommendations](ANDROID-APPS.en.md)
 
-[Browser extension recommendations](BROWSER-EXTENSIONS.en.md) | [Download the browser extension PDF](output/pdf/MON-Browser-Extension-Recommendations.pdf)
+[Browser extension recommendations](BROWSER-EXTENSIONS.en.md)
 
-[Website recommendations](WEBSITES.en.md) | [Download the website PDF](output/pdf/MON-Website-Recommendations.pdf)
+[Website recommendations](WEBSITES.en.md)
 
 > Images are captured from each product's official website or official GitHub page to illustrate its interface and purpose.
 

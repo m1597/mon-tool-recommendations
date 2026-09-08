@@ -2,7 +2,7 @@
 
 [简体中文](BROWSER-EXTENSIONS.md) | [English](BROWSER-EXTENSIONS.en.md)
 
-[下载图文 PDF](output/pdf/MON-Browser-Extension-Recommendations.pdf)
+[下载完整图文 PDF](output/pdf/MON-Tool-Recommendations.pdf)
 
 > 配图来自对应扩展的官方网站、官方扩展商店或官方 GitHub 页面，仅用于展示界面与产品特点。
 

@@ -2,7 +2,7 @@
 
 [简体中文](ANDROID-APPS.md) | [English](ANDROID-APPS.en.md)
 
-[下载图文 PDF](output/pdf/MON-Android-App-Recommendations.pdf)
+[下载完整图文 PDF](output/pdf/MON-Tool-Recommendations.pdf)
 
 > 配图来自对应软件的官方网站、官方应用商店或官方 GitHub 仓库，仅用于展示界面与产品特点。
 

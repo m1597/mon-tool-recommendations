@@ -2,7 +2,7 @@
 
 [简体中文](BROWSER-EXTENSIONS.md) | [English](BROWSER-EXTENSIONS.en.md)
 
-[Download the illustrated PDF](output/pdf/MON-Browser-Extension-Recommendations.pdf)
+[Download the complete illustrated PDF](output/pdf/MON-Tool-Recommendations.pdf)
 
 > Images come from the corresponding official website, extension store, or GitHub page and are included only to illustrate the interface and product.
 

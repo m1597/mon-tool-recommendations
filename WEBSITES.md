@@ -2,7 +2,7 @@
 
 [简体中文](WEBSITES.md) | [English](WEBSITES.en.md)
 
-[下载图文 PDF](output/pdf/MON-Website-Recommendations.pdf)
+[下载完整图文 PDF](output/pdf/MON-Tool-Recommendations.pdf)
 
 > 配图来自对应网站的官方页面、官方账号或中立资料页面，仅用于展示其界面与用途。
 

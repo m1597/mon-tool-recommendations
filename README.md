@@ -2,13 +2,13 @@
 
 [简体中文](README.md) | [English](README.en.md)
 
-[下载图文 PDF](output/pdf/MON-Tool-Recommendations.pdf)
+[下载完整图文 PDF](output/pdf/MON-Tool-Recommendations.pdf)
 
-[安卓软件推荐](ANDROID-APPS.md) | [下载安卓软件图文 PDF](output/pdf/MON-Android-App-Recommendations.pdf)
+[安卓软件推荐](ANDROID-APPS.md)
 
-[浏览器扩展推荐](BROWSER-EXTENSIONS.md) | [下载浏览器扩展图文 PDF](output/pdf/MON-Browser-Extension-Recommendations.pdf)
+[浏览器扩展推荐](BROWSER-EXTENSIONS.md)
 
-[网站推荐](WEBSITES.md) | [下载网站图文 PDF](output/pdf/MON-Website-Recommendations.pdf)
+[网站推荐](WEBSITES.md)
 
 > 配图截取自对应软件的官方网站或官方 GitHub 页面，仅用于展示软件界面与产品特点。
 

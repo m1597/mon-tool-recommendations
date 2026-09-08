@@ -2,6 +2,16 @@ $ErrorActionPreference = 'Stop'
 
 $attributesPath = Join-Path $PSScriptRoot '..\.gitattributes'
 $attributes = Get-Content -LiteralPath $attributesPath -Raw -Encoding UTF8
+
+$repoRoot = Join-Path $PSScriptRoot '..'
+$markdownFiles = Get-ChildItem -LiteralPath $repoRoot -File -Filter '*.md'
+$deprecatedPdfNames = @('MON-Android-App-Recommendations.pdf', 'MON-Browser-Extension-Recommendations.pdf', 'MON-Website-Recommendations.pdf')
+foreach ($markdownFile in $markdownFiles) {
+    $markdown = Get-Content -LiteralPath $markdownFile.FullName -Raw -Encoding UTF8
+    foreach ($deprecatedName in $deprecatedPdfNames) {
+        if ($markdown.Contains($deprecatedName)) { throw "$($markdownFile.Name) 仍引用旧分组 PDF：$deprecatedName" }
+    }
+}
 foreach ($rule in @('*.pdf binary', '*.png binary')) {
     if (-not $attributes.Contains($rule)) { throw ".gitattributes 缺少二进制文件规则：$rule" }
 }

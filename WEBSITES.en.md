@@ -2,7 +2,7 @@
 
 [简体中文](WEBSITES.md) | [English](WEBSITES.en.md)
 
-[Download the illustrated PDF](output/pdf/MON-Website-Recommendations.pdf)
+[Download the complete illustrated PDF](output/pdf/MON-Tool-Recommendations.pdf)
 
 > Images come from each site's official pages, official accounts, or neutral reference pages and are used only to illustrate appearance and purpose.
 

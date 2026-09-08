@@ -2,7 +2,7 @@
 
 [简体中文](ANDROID-APPS.md) | [English](ANDROID-APPS.en.md)
 
-[Download the illustrated PDF](output/pdf/MON-Android-App-Recommendations.pdf)
+[Download the complete illustrated PDF](output/pdf/MON-Tool-Recommendations.pdf)
 
 > Images come from the corresponding official website, app store, or GitHub repository and are included only to illustrate the interface and product.
 
