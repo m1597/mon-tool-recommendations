@@ -38,12 +38,14 @@ PAGE_WIDTH, PAGE_HEIGHT = A4
 MARGIN_X = 1.55 * cm
 MARGIN_TOP = 1.25 * cm
 MARGIN_BOTTOM = 1.4 * cm
-NAVY = colors.HexColor("#17233C")
-BLUE = colors.HexColor("#3767E8")
-PALE = colors.HexColor("#F3F6FC")
-INK = colors.HexColor("#20283A")
-MUTED = colors.HexColor("#667085")
-LINE = colors.HexColor("#D9E1F2")
+NAVY = colors.HexColor("#15424A")
+BLUE = colors.HexColor("#00A6A6")
+TEAL_DARK = colors.HexColor("#087F86")
+PALE = colors.HexColor("#EAF7F7")
+PALE_ALT = colors.HexColor("#F7FBFB")
+INK = colors.HexColor("#25383B")
+MUTED = colors.HexColor("#607579")
+LINE = colors.HexColor("#B8DFDF")
 
 regular_font = Path("C:/Windows/Fonts/msyh.ttc")
 bold_font = Path("C:/Windows/Fonts/msyhbd.ttc")
@@ -55,13 +57,16 @@ pdfmetrics.registerFont(TTFont("CN", str(regular_font)))
 pdfmetrics.registerFont(TTFont("CN-Bold", str(bold_font)))
 
 styles = getSampleStyleSheet()
-styles.add(ParagraphStyle(name="ToolTitleCN", fontName="CN-Bold", fontSize=15, leading=20, textColor=NAVY, spaceBefore=2, spaceAfter=5, keepWithNext=True))
-styles.add(ParagraphStyle(name="GroupTitleCN", fontName="CN-Bold", fontSize=21, leading=29, textColor=NAVY, spaceAfter=9, keepWithNext=True))
-styles.add(ParagraphStyle(name="BodyCN", fontName="CN", fontSize=8.4, leading=12.6, textColor=INK, spaceAfter=5))
-styles.add(ParagraphStyle(name="BulletCN", fontName="CN", fontSize=7.9, leading=11.7, leftIndent=9, firstLineIndent=-9, bulletIndent=0, textColor=INK, spaceAfter=3))
-styles.add(ParagraphStyle(name="CaptionCN", fontName="CN", fontSize=6.8, leading=9, textColor=MUTED, alignment=1, spaceBefore=2, spaceAfter=5))
-styles.add(ParagraphStyle(name="ContentsTitleCN", fontName="CN-Bold", fontSize=21, leading=28, textColor=NAVY, spaceAfter=10))
-styles.add(ParagraphStyle(name="ContentsGroupCN", fontName="CN-Bold", fontSize=8.5, leading=11, textColor=BLUE, spaceBefore=2, spaceAfter=1))
+styles.add(ParagraphStyle(name="ToolTitleCN", fontName="CN-Bold", fontSize=14.5, leading=19, textColor=NAVY, keepWithNext=True))
+styles.add(ParagraphStyle(name="ToolNumberCN", fontName="CN-Bold", fontSize=11, leading=15, textColor=colors.white, alignment=1))
+styles.add(ParagraphStyle(name="GroupTitleCN", fontName="CN-Bold", fontSize=20, leading=27, textColor=colors.white, keepWithNext=True))
+styles.add(ParagraphStyle(name="GroupMetaCN", fontName="CN", fontSize=7.5, leading=10, textColor=colors.HexColor("#D9FFFF"), alignment=2))
+styles.add(ParagraphStyle(name="BodyCN", fontName="CN", fontSize=8.4, leading=12.8, textColor=INK, spaceAfter=5))
+styles.add(ParagraphStyle(name="FieldLabelCN", fontName="CN-Bold", fontSize=7.7, leading=11.5, textColor=TEAL_DARK))
+styles.add(ParagraphStyle(name="FieldBodyCN", fontName="CN", fontSize=7.7, leading=11.5, textColor=INK))
+styles.add(ParagraphStyle(name="CaptionCN", fontName="CN", fontSize=6.7, leading=9, textColor=MUTED, alignment=1, spaceBefore=2, spaceAfter=5))
+styles.add(ParagraphStyle(name="ContentsTitleCN", fontName="CN-Bold", fontSize=22, leading=28, textColor=NAVY, spaceAfter=8))
+styles.add(ParagraphStyle(name="ContentsGroupCN", fontName="CN-Bold", fontSize=8.5, leading=11, textColor=TEAL_DARK, spaceBefore=2, spaceAfter=1))
 styles.add(ParagraphStyle(name="ContentsItemCN", fontName="CN", fontSize=6.7, leading=8.7, textColor=BLUE, leftIndent=5))
 
 
@@ -97,7 +102,7 @@ def markdown_inline(text: str) -> str:
         parts.append(escape(text[cursor:match.start()]))
         label = escape(match.group(1))
         url = escape(match.group(2), {'"': "&quot;"})
-        parts.append(f'<link href="{url}" color="#3767E8"><u>{label}</u></link>')
+        parts.append(f'<link href="{url}" color="#00A6A6"><u>{label}</u></link>')
         cursor = match.end()
     parts.append(escape(text[cursor:]))
     return "".join(parts)
@@ -116,12 +121,12 @@ def directory_table(entries):
         number = entry["number"]
         name = escape(entry["name"])
         purpose = escape(PURPOSES[entry["name"]])
-        line = f'<link href="#entry-{number:03d}" color="#3767E8"><b>{number:02d}  {name}</b></link><font color="#20283A">  —  {purpose}</font>'
+        line = f'<link href="#entry-{number:03d}" color="#00A6A6"><b>{number:02d}  {name}</b></link><font color="#25383B">  —  {purpose}</font>'
         rows.append([Paragraph(line, styles["ContentsItemCN"])])
     table = Table(rows, colWidths=[16.7 * cm])
     table.setStyle(TableStyle([
         ("VALIGN", (0, 0), (-1, -1), "MIDDLE"),
-        ("ROWBACKGROUNDS", (0, 0), (-1, -1), [colors.white, PALE]),
+        ("ROWBACKGROUNDS", (0, 0), (-1, -1), [colors.white, PALE_ALT]),
         ("LEFTPADDING", (0, 0), (-1, -1), 5),
         ("RIGHTPADDING", (0, 0), (-1, -1), 5),
         ("TOPPADDING", (0, 0), (-1, -1), 0.5),
@@ -130,6 +135,63 @@ def directory_table(entries):
     ]))
     return table
 
+
+def group_banner(category, group_index, item_count):
+    number = Paragraph(f"{group_index:02d}", styles["ToolNumberCN"])
+    title = Paragraph(escape(category), styles["GroupTitleCN"])
+    meta = Paragraph(f"CHAPTER · {item_count} 项", styles["GroupMetaCN"])
+    table = Table([[number, title, meta]], colWidths=[1.35 * cm, 10.7 * cm, 4.65 * cm])
+    table.setStyle(TableStyle([
+        ("BACKGROUND", (0, 0), (-1, -1), TEAL_DARK),
+        ("BACKGROUND", (0, 0), (0, 0), BLUE),
+        ("VALIGN", (0, 0), (-1, -1), "MIDDLE"),
+        ("LEFTPADDING", (0, 0), (-1, -1), 9),
+        ("RIGHTPADDING", (0, 0), (-1, -1), 9),
+        ("TOPPADDING", (0, 0), (-1, -1), 10),
+        ("BOTTOMPADDING", (0, 0), (-1, -1), 10),
+        ("LINEBELOW", (0, 0), (-1, -1), 2, BLUE),
+    ]))
+    return table
+
+
+def tool_banner(entry):
+    number = entry["number"]
+    number_cell = Paragraph(f"{number:02d}", styles["ToolNumberCN"])
+    title_cell = Paragraph(f'<a name="entry-{number:03d}"/>{escape(entry["name"])}', styles["ToolTitleCN"])
+    table = Table([[number_cell, title_cell]], colWidths=[1.35 * cm, 15.35 * cm])
+    table.setStyle(TableStyle([
+        ("BACKGROUND", (0, 0), (0, 0), BLUE),
+        ("BACKGROUND", (1, 0), (1, 0), PALE),
+        ("VALIGN", (0, 0), (-1, -1), "MIDDLE"),
+        ("LEFTPADDING", (0, 0), (-1, -1), 8),
+        ("RIGHTPADDING", (0, 0), (-1, -1), 8),
+        ("TOPPADDING", (0, 0), (-1, -1), 6),
+        ("BOTTOMPADDING", (0, 0), (-1, -1), 6),
+        ("BOX", (0, 0), (-1, -1), 0.6, LINE),
+        ("LINEBELOW", (1, 0), (1, 0), 1.2, BLUE),
+    ]))
+    return table
+
+
+def details_table(fields):
+    rows = []
+    for label, value in fields:
+        rows.append([
+            Paragraph(escape(label), styles["FieldLabelCN"]),
+            Paragraph(markdown_inline(value), styles["FieldBodyCN"]),
+        ])
+    table = Table(rows, colWidths=[2.45 * cm, 14.25 * cm])
+    table.setStyle(TableStyle([
+        ("ROWBACKGROUNDS", (0, 0), (-1, -1), [PALE_ALT, colors.white]),
+        ("VALIGN", (0, 0), (-1, -1), "TOP"),
+        ("LEFTPADDING", (0, 0), (-1, -1), 7),
+        ("RIGHTPADDING", (0, 0), (-1, -1), 7),
+        ("TOPPADDING", (0, 0), (-1, -1), 4),
+        ("BOTTOMPADDING", (0, 0), (-1, -1), 4),
+        ("LINEBELOW", (0, 0), (-1, -1), 0.35, LINE),
+        ("BOX", (0, 0), (-1, -1), 0.5, LINE),
+    ]))
+    return table
 
 def draw_cover(canvas):
     source = ImageReader(str(COVER))
@@ -165,13 +227,19 @@ def page_chrome(canvas, doc):
     if page == 1:
         draw_cover(canvas)
     else:
+        canvas.setFillColor(TEAL_DARK)
+        canvas.rect(0, PAGE_HEIGHT - 0.18 * cm, PAGE_WIDTH, 0.18 * cm, fill=1, stroke=0)
         canvas.setStrokeColor(LINE)
         canvas.setLineWidth(0.6)
         canvas.line(MARGIN_X, 1.02 * cm, PAGE_WIDTH - MARGIN_X, 1.02 * cm)
         canvas.setFont("CN", 7.2)
         canvas.setFillColor(MUTED)
-        canvas.drawString(MARGIN_X, 0.59 * cm, "MON 常用工具推荐")
-        canvas.drawRightString(PAGE_WIDTH - MARGIN_X, 0.59 * cm, str(page))
+        canvas.drawString(MARGIN_X, 0.59 * cm, "MON 常用工具推荐  ·  ElegantBook 风格版")
+        canvas.setFillColor(BLUE)
+        canvas.circle(PAGE_WIDTH - MARGIN_X - 0.15 * cm, 0.63 * cm, 0.32 * cm, fill=1, stroke=0)
+        canvas.setFont("CN-Bold", 6.8)
+        canvas.setFillColor(colors.white)
+        canvas.drawCentredString(PAGE_WIDTH - MARGIN_X - 0.15 * cm, 0.53 * cm, str(page))
     canvas.restoreState()
 
 
@@ -194,19 +262,22 @@ def build_pdf():
     for group_index, (category, entries) in enumerate(groups):
         if group_index > 0:
             story.append(PageBreak())
-        story.append(Paragraph(f'<a name="group-{group_index + 1}"/>{escape(category)}', styles["GroupTitleCN"]))
+        story.append(Paragraph(f'<a name="group-{group_index + 1}"/>', styles["BodyCN"]))
+        story.append(group_banner(category, group_index + 1, len(entries)))
+        story.append(Spacer(1, 0.35 * cm))
         for entry in entries:
             number = entry["number"]
-            story.append(CondPageBreak(7.2 * cm))
-            story.append(Paragraph(f'<a name="entry-{number:03d}"/>{number:02d} · {escape(entry["name"])}', styles["ToolTitleCN"]))
+            story.append(CondPageBreak(12.2 * cm))
+            story.append(tool_banner(entry))
+            story.append(Spacer(1, 0.18 * cm))
             image_path = ROOT / entry["image"] if entry["image"] else None
             if image_path and image_path.exists():
                 story.append(fit_image(image_path))
                 story.append(Paragraph("图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面", styles["CaptionCN"]))
             story.append(Paragraph(markdown_inline(entry["description"]), styles["BodyCN"]))
-            for label, value in entry["fields"]:
-                story.append(Paragraph("• " + f"<b>{escape(label)}</b> {markdown_inline(value)}", styles["BulletCN"]))
-            story.append(Spacer(1, 0.55 * cm))
+            if entry["fields"]:
+                story.append(details_table(entry["fields"]))
+            story.append(Spacer(1, 0.65 * cm))
 
     doc.build(story, onFirstPage=page_chrome, onLaterPages=page_chrome)
     print(f"{OUTPUT} ({len(all_entries)} entries)")
