@@ -8,6 +8,7 @@ root = Path(__file__).resolve().parents[1]
 pdf_dir = root / "output" / "pdf"
 pdf_path = pdf_dir / "MON-Tool-Recommendations.pdf"
 cover_path = root / "assets" / "cover" / "mon-tools-cover.jpg"
+template_class = root / "templates" / "elegantbook" / "elegantbook.cls"
 expected_groups = {
     "电脑软件": ["OBS Studio", "Bandicam", "Typora", "Foxit PDF Reader", "Serpent", "draw.io", "Watt Toolkit", "CC Switch", "ChatGPT（Codex）", "Geek Uninstaller", "DeskBox", "Escrcpy", "Everything", "PowerToys", "WizTree", "火绒安全软件", "DeepSeek Harness", "Clash Verge Rev", "Neat Download Manager", "Internet Download Manager", "qBittorrent", "SakuraFrp 启动器", "foobar2000", "Honeyview", "PotPlayer", "Spotify", "Kazumi", "Lossless Scaling"],
     "浏览器插件": ["AdGuard 广告拦截器", "篡改猴（Tampermonkey）", "青柠起始页", "浮图秀（PhotoShow）", "扩展管理器（Extension Manager）", "NeatDownloadManager Extension", "IDM Integration Module", "Bilibili Evolved", "bilibili Pro", "下载视频小助手"],
@@ -20,6 +21,8 @@ if pdfs != [pdf_path]:
     raise SystemExit("output/pdf 应只包含一个总 PDF，实际为：" + ", ".join(path.name for path in pdfs))
 if not cover_path.exists():
     raise SystemExit("PDF 封面图片不存在。")
+if not template_class.exists() or "ProvidesClass{elegantbook}" not in template_class.read_text(encoding="utf-8", errors="ignore"):
+    raise SystemExit("ElegantBook 模板类文件缺失或无效。")
 with Image.open(cover_path) as cover:
     if cover.width < 700 or cover.height < 1000:
         raise SystemExit("PDF 封面图片分辨率异常偏低。")
@@ -30,6 +33,8 @@ if not 20 <= len(reader.pages) < 45:
     raise SystemExit(f"PDF 页数应体现连续排版且保持可读，实际为 {len(reader.pages)} 页。")
 if (reader.metadata.title or "") != "MON 常用工具完整推荐":
     raise SystemExit("PDF 标题元数据不正确。")
+if (reader.metadata.get("/Keywords") or "") != "ElegantBook" or "LaTeX" not in (reader.metadata.get("/Creator") or ""):
+    raise SystemExit("PDF 不是由 ElegantBook/XeLaTeX 模板生成的。")
 internal_links = 0
 for page in reader.pages:
     for reference in page.get("/Annots", []):
@@ -51,7 +56,9 @@ with pdfplumber.open(pdf_path) as pdf:
     for group in ("电脑软件", "浏览器插件", "安卓软件", "网站"):
         if group not in directory_text:
             raise SystemExit(f"PDF 单页目录缺少分组：{group}")
-    missing_directory_entries = [name for name in expected if name not in directory_text]
+    normalize = lambda value: "".join(value.split())
+    normalized_directory = normalize(directory_text)
+    missing_directory_entries = [name for name in expected if normalize(name) not in normalized_directory]
     if missing_directory_entries:
         raise SystemExit("PDF 单页目录缺少条目：" + ", ".join(missing_directory_entries))
     if "应用较为广泛" not in directory_text or "专门化" not in directory_text:
@@ -60,8 +67,8 @@ with pdfplumber.open(pdf_path) as pdf:
         raise SystemExit("PDF 第三页应开始正文，而不是目录续页。")
     if any(not text for text in texts):
         raise SystemExit("PDF 中存在没有可提取文字的页面。")
-    combined = "\n".join(texts)
-    missing = [name for name in expected if name not in combined]
+    combined = normalize("\n".join(texts))
+    missing = [name for name in expected if normalize(name) not in combined]
     if missing:
         raise SystemExit("PDF 缺少条目：" + ", ".join(missing))
     image_total = sum(len(page.images) for page in pdf.pages)

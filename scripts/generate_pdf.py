@@ -1,23 +1,17 @@
 from __future__ import annotations
 
 import re
+import shutil
+import subprocess
 from pathlib import Path
-from xml.sax.saxutils import escape
-
-from PIL import Image as PILImage
-from reportlab.lib import colors
-from reportlab.lib.pagesizes import A4
-from reportlab.lib.styles import ParagraphStyle, getSampleStyleSheet
-from reportlab.lib.units import cm
-from reportlab.lib.utils import ImageReader
-from reportlab.pdfbase import pdfmetrics
-from reportlab.pdfbase.ttfonts import TTFont
-from reportlab.platypus import CondPageBreak, Image, PageBreak, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
 
 ROOT = Path(__file__).resolve().parents[1]
-OUTPUT = ROOT / "output" / "pdf" / "MON-Tool-Recommendations.pdf"
-COVER = ROOT / "assets" / "cover" / "mon-tools-cover.jpg"
 README = ROOT / "README.md"
+OUTPUT = ROOT / "output" / "pdf" / "MON-Tool-Recommendations.pdf"
+BUILD_DIR = ROOT / "tmp" / "pdfs" / "elegantbook"
+TEX_SOURCE = BUILD_DIR / "MON-Tool-Recommendations.tex"
+TEMPLATE_CLASS = ROOT / "templates" / "elegantbook" / "elegantbook.cls"
+
 PURPOSES = {
     "OBS Studio": "录屏、直播与场景制作", "Bandicam": "Windows 屏幕与游戏录制", "Typora": "Markdown 写作与排版", "福昕 PDF 阅读器（Foxit PDF Reader）": "PDF 阅读、批注与签署",
     "Serpent": "数字素材管理", "draw.io（diagrams.net）": "流程图与架构图绘制", "Watt Toolkit": "Steam 等游戏平台工具箱", "CC Switch": "AI 编程客户端配置切换",
@@ -34,40 +28,18 @@ PURPOSES = {
     "Nexus Mods": "游戏模组发现与管理", "GameBanana": "游戏模组与创作社区", "GitHub": "代码托管、协作与软件发布", "Z-Library（谨慎使用）": "电子书与文章元数据检索",
 }
 
-PAGE_WIDTH, PAGE_HEIGHT = A4
-MARGIN_X = 1.55 * cm
-MARGIN_TOP = 1.25 * cm
-MARGIN_BOTTOM = 1.4 * cm
-NAVY = colors.HexColor("#15424A")
-BLUE = colors.HexColor("#00A6A6")
-TEAL_DARK = colors.HexColor("#087F86")
-PALE = colors.HexColor("#EAF7F7")
-PALE_ALT = colors.HexColor("#F7FBFB")
-INK = colors.HexColor("#25383B")
-MUTED = colors.HexColor("#607579")
-LINE = colors.HexColor("#B8DFDF")
-
-regular_font = Path("C:/Windows/Fonts/msyh.ttc")
-bold_font = Path("C:/Windows/Fonts/msyhbd.ttc")
-if not regular_font.exists():
-    regular_font = Path("C:/Windows/Fonts/simhei.ttf")
-if not bold_font.exists():
-    bold_font = regular_font
-pdfmetrics.registerFont(TTFont("CN", str(regular_font)))
-pdfmetrics.registerFont(TTFont("CN-Bold", str(bold_font)))
-
-styles = getSampleStyleSheet()
-styles.add(ParagraphStyle(name="ToolTitleCN", fontName="CN-Bold", fontSize=14.5, leading=19, textColor=NAVY, keepWithNext=True))
-styles.add(ParagraphStyle(name="ToolNumberCN", fontName="CN-Bold", fontSize=11, leading=15, textColor=colors.white, alignment=1))
-styles.add(ParagraphStyle(name="GroupTitleCN", fontName="CN-Bold", fontSize=20, leading=27, textColor=colors.white, keepWithNext=True))
-styles.add(ParagraphStyle(name="GroupMetaCN", fontName="CN", fontSize=7.5, leading=10, textColor=colors.HexColor("#D9FFFF"), alignment=2))
-styles.add(ParagraphStyle(name="BodyCN", fontName="CN", fontSize=8.4, leading=12.8, textColor=INK, spaceAfter=5))
-styles.add(ParagraphStyle(name="FieldLabelCN", fontName="CN-Bold", fontSize=7.7, leading=11.5, textColor=TEAL_DARK))
-styles.add(ParagraphStyle(name="FieldBodyCN", fontName="CN", fontSize=7.7, leading=11.5, textColor=INK))
-styles.add(ParagraphStyle(name="CaptionCN", fontName="CN", fontSize=6.7, leading=9, textColor=MUTED, alignment=1, spaceBefore=2, spaceAfter=5))
-styles.add(ParagraphStyle(name="ContentsTitleCN", fontName="CN-Bold", fontSize=22, leading=28, textColor=NAVY, spaceAfter=8))
-styles.add(ParagraphStyle(name="ContentsGroupCN", fontName="CN-Bold", fontSize=8.5, leading=11, textColor=TEAL_DARK, spaceBefore=2, spaceAfter=1))
-styles.add(ParagraphStyle(name="ContentsItemCN", fontName="CN", fontSize=6.7, leading=8.7, textColor=BLUE, leftIndent=5))
+LATEX_ESCAPES = {
+    "\\": r"\textbackslash{}",
+    "&": r"\&",
+    "%": r"\%",
+    "$": r"\$",
+    "#": r"\#",
+    "_": r"\_",
+    "{": r"\{",
+    "}": r"\}",
+    "~": r"\textasciitilde{}",
+    "^": r"\textasciicircum{}",
+}
 
 
 def parse_groups(path: Path):
@@ -95,193 +67,145 @@ def parse_groups(path: Path):
     return [(category, groups[category]) for category in categories]
 
 
+def latex_escape(text: str) -> str:
+    return "".join(LATEX_ESCAPES.get(char, char) for char in text)
+
+
+def latex_url(url: str) -> str:
+    return (url.replace("\\", "/").replace("%", r"\%").replace("#", r"\#")
+            .replace("_", r"\_").replace("&", r"\&").replace("{", r"\{").replace("}", r"\}"))
+
+
 def markdown_inline(text: str) -> str:
     parts = []
     cursor = 0
     for match in re.finditer(r"\[([^\]]+)\]\((https?://[^)]+)\)", text):
-        parts.append(escape(text[cursor:match.start()]))
-        label = escape(match.group(1))
-        url = escape(match.group(2), {'"': "&quot;"})
-        parts.append(f'<link href="{url}" color="#00A6A6"><u>{label}</u></link>')
+        parts.append(latex_escape(text[cursor:match.start()]))
+        parts.append(r"\href{" + latex_url(match.group(2)) + "}{" + latex_escape(match.group(1)) + "}")
         cursor = match.end()
-    parts.append(escape(text[cursor:]))
+    parts.append(latex_escape(text[cursor:]))
     return "".join(parts)
 
 
-def fit_image(path: Path, max_width=13.6 * cm, max_height=5.8 * cm):
-    with PILImage.open(path) as source:
-        width, height = source.size
-    scale = min(max_width / width, max_height / height)
-    return Image(str(path), width=width * scale, height=height * scale, hAlign="CENTER")
+def directory_lines(groups) -> list[str]:
+    lines = []
+    for category, entries in groups:
+        lines.append(r"\par\noindent\textcolor{structurecolor}{\bfseries " + latex_escape(category) + f"（{len(entries)} 项）" + r"}\par")
+        for entry in entries:
+            number = entry["number"]
+            name = latex_escape(entry["name"])
+            purpose = latex_escape(PURPOSES[entry["name"]])
+            lines.append(rf"\noindent\hyperlink{{entry-{number:03d}}}{{\textbf{{{number:02d}\quad {name}}}}}\quad --\quad {purpose}\par")
+        lines.append(r"\vspace{0.35em}")
+    return lines
 
 
-def directory_table(entries):
-    rows = []
-    for entry in entries:
-        number = entry["number"]
-        name = escape(entry["name"])
-        purpose = escape(PURPOSES[entry["name"]])
-        line = f'<link href="#entry-{number:03d}" color="#00A6A6"><b>{number:02d}  {name}</b></link><font color="#25383B">  —  {purpose}</font>'
-        rows.append([Paragraph(line, styles["ContentsItemCN"])])
-    table = Table(rows, colWidths=[16.7 * cm])
-    table.setStyle(TableStyle([
-        ("VALIGN", (0, 0), (-1, -1), "MIDDLE"),
-        ("ROWBACKGROUNDS", (0, 0), (-1, -1), [colors.white, PALE_ALT]),
-        ("LEFTPADDING", (0, 0), (-1, -1), 5),
-        ("RIGHTPADDING", (0, 0), (-1, -1), 5),
-        ("TOPPADDING", (0, 0), (-1, -1), 0.5),
-        ("BOTTOMPADDING", (0, 0), (-1, -1), 0.5),
-        ("LINEBELOW", (0, 0), (-1, -1), 0.25, LINE),
-    ]))
-    return table
-
-
-def group_banner(category, group_index, item_count):
-    number = Paragraph(f"{group_index:02d}", styles["ToolNumberCN"])
-    title = Paragraph(escape(category), styles["GroupTitleCN"])
-    meta = Paragraph(f"CHAPTER · {item_count} 项", styles["GroupMetaCN"])
-    table = Table([[number, title, meta]], colWidths=[1.35 * cm, 10.7 * cm, 4.65 * cm])
-    table.setStyle(TableStyle([
-        ("BACKGROUND", (0, 0), (-1, -1), TEAL_DARK),
-        ("BACKGROUND", (0, 0), (0, 0), BLUE),
-        ("VALIGN", (0, 0), (-1, -1), "MIDDLE"),
-        ("LEFTPADDING", (0, 0), (-1, -1), 9),
-        ("RIGHTPADDING", (0, 0), (-1, -1), 9),
-        ("TOPPADDING", (0, 0), (-1, -1), 10),
-        ("BOTTOMPADDING", (0, 0), (-1, -1), 10),
-        ("LINEBELOW", (0, 0), (-1, -1), 2, BLUE),
-    ]))
-    return table
-
-
-def tool_banner(entry):
+def entry_lines(entry) -> list[str]:
     number = entry["number"]
-    number_cell = Paragraph(f"{number:02d}", styles["ToolNumberCN"])
-    title_cell = Paragraph(f'<a name="entry-{number:03d}"/>{escape(entry["name"])}', styles["ToolTitleCN"])
-    table = Table([[number_cell, title_cell]], colWidths=[1.35 * cm, 15.35 * cm])
-    table.setStyle(TableStyle([
-        ("BACKGROUND", (0, 0), (0, 0), BLUE),
-        ("BACKGROUND", (1, 0), (1, 0), PALE),
-        ("VALIGN", (0, 0), (-1, -1), "MIDDLE"),
-        ("LEFTPADDING", (0, 0), (-1, -1), 8),
-        ("RIGHTPADDING", (0, 0), (-1, -1), 8),
-        ("TOPPADDING", (0, 0), (-1, -1), 6),
-        ("BOTTOMPADDING", (0, 0), (-1, -1), 6),
-        ("BOX", (0, 0), (-1, -1), 0.6, LINE),
-        ("LINEBELOW", (1, 0), (1, 0), 1.2, BLUE),
-    ]))
-    return table
-
-
-def details_table(fields):
-    rows = []
-    for label, value in fields:
-        rows.append([
-            Paragraph(escape(label), styles["FieldLabelCN"]),
-            Paragraph(markdown_inline(value), styles["FieldBodyCN"]),
+    name = latex_escape(entry["name"])
+    need_lines = 18 + len(entry["fields"])
+    lines = [rf"\Needspace{{{need_lines}\baselineskip}}", rf"\hypertarget{{entry-{number:03d}}}{{}}\section{{{name}}}"]
+    if entry["image"]:
+        image_path = (ROOT / entry["image"]).relative_to(ROOT).as_posix()
+        lines.extend([
+            r"\begin{center}",
+            rf"\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{{{image_path}}}",
+            r"\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}",
+            r"\end{center}",
         ])
-    table = Table(rows, colWidths=[2.45 * cm, 14.25 * cm])
-    table.setStyle(TableStyle([
-        ("ROWBACKGROUNDS", (0, 0), (-1, -1), [PALE_ALT, colors.white]),
-        ("VALIGN", (0, 0), (-1, -1), "TOP"),
-        ("LEFTPADDING", (0, 0), (-1, -1), 7),
-        ("RIGHTPADDING", (0, 0), (-1, -1), 7),
-        ("TOPPADDING", (0, 0), (-1, -1), 4),
-        ("BOTTOMPADDING", (0, 0), (-1, -1), 4),
-        ("LINEBELOW", (0, 0), (-1, -1), 0.35, LINE),
-        ("BOX", (0, 0), (-1, -1), 0.5, LINE),
-    ]))
-    return table
-
-def draw_cover(canvas):
-    source = ImageReader(str(COVER))
-    width, height = source.getSize()
-    scale = max(PAGE_WIDTH / width, PAGE_HEIGHT / height)
-    draw_width, draw_height = width * scale, height * scale
-    canvas.drawImage(source, (PAGE_WIDTH - draw_width) / 2, (PAGE_HEIGHT - draw_height) / 2, draw_width, draw_height, mask="auto")
-    canvas.saveState()
-    try:
-        canvas.setFillAlpha(0.68)
-    except AttributeError:
-        pass
-    canvas.setFillColor(colors.HexColor("#101722"))
-    canvas.rect(0, 0, PAGE_WIDTH, 5.25 * cm, fill=1, stroke=0)
-    try:
-        canvas.setFillAlpha(1)
-    except AttributeError:
-        pass
-    canvas.setFillColor(colors.white)
-    canvas.setFont("CN-Bold", 24)
-    canvas.drawString(1.55 * cm, 3.2 * cm, "MON 常用工具推荐")
-    canvas.setFont("CN", 10.5)
-    canvas.drawString(1.58 * cm, 2.35 * cm, "电脑软件 · 浏览器插件 · 安卓软件 · 网站")
-    canvas.setFont("CN", 7.2)
-    canvas.setFillColor(colors.HexColor("#D9E1F2"))
-    canvas.drawString(1.58 * cm, 1.35 * cm, "封面图片由用户提供，原图署名信息保留")
-    canvas.restoreState()
+    lines.append(markdown_inline(entry["description"]))
+    lines.append(r"\begin{toolinfo}")
+    lines.append(r"\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]")
+    for label, value in entry["fields"]:
+        lines.append(r"\item[" + latex_escape(label) + "] " + markdown_inline(value))
+    lines.extend([r"\end{description}", r"\end{toolinfo}", r"\vspace{0.8em}"])
+    return lines
 
 
-def page_chrome(canvas, doc):
-    canvas.saveState()
-    page = canvas.getPageNumber()
-    if page == 1:
-        draw_cover(canvas)
-    else:
-        canvas.setFillColor(TEAL_DARK)
-        canvas.rect(0, PAGE_HEIGHT - 0.18 * cm, PAGE_WIDTH, 0.18 * cm, fill=1, stroke=0)
-        canvas.setStrokeColor(LINE)
-        canvas.setLineWidth(0.6)
-        canvas.line(MARGIN_X, 1.02 * cm, PAGE_WIDTH - MARGIN_X, 1.02 * cm)
-        canvas.setFont("CN", 7.2)
-        canvas.setFillColor(MUTED)
-        canvas.drawString(MARGIN_X, 0.59 * cm, "MON 常用工具推荐  ·  ElegantBook 风格版")
-        canvas.setFillColor(BLUE)
-        canvas.circle(PAGE_WIDTH - MARGIN_X - 0.15 * cm, 0.63 * cm, 0.32 * cm, fill=1, stroke=0)
-        canvas.setFont("CN-Bold", 6.8)
-        canvas.setFillColor(colors.white)
-        canvas.drawCentredString(PAGE_WIDTH - MARGIN_X - 0.15 * cm, 0.53 * cm, str(page))
-    canvas.restoreState()
-
-
-def build_pdf():
-    groups = parse_groups(README)
+def make_tex(groups) -> str:
     all_entries = [entry for _, entries in groups for entry in entries]
     for number, entry in enumerate(all_entries, 1):
         entry["number"] = number
-    OUTPUT.parent.mkdir(parents=True, exist_ok=True)
-    doc = SimpleDocTemplate(str(OUTPUT), pagesize=A4, rightMargin=MARGIN_X, leftMargin=MARGIN_X, topMargin=MARGIN_TOP, bottomMargin=MARGIN_BOTTOM, title="MON 常用工具完整推荐", author="MON", subject="电脑软件、浏览器插件、安卓软件与网站的功能、优点和使用入口")
 
-    story = [Spacer(1, 25.2 * cm), PageBreak()]
-    story.append(Paragraph("目录", styles["ContentsTitleCN"]))
+    lines = [
+        r"\documentclass[lang=cn,newtx,10pt,scheme=chinese,color=blue,titlestyle=hang,openany]{templates/elegantbook/elegantbook}",
+        r"\usepackage{needspace}",
+        r"\usepackage{tikz}",
+        r"\usepackage{tabularx}",
+        r"\usepackage{enumitem}",
+        r"\hypersetup{pdftitle={MON 常用工具完整推荐},pdfauthor={MON},pdfsubject={电脑软件、浏览器插件、安卓软件与网站的功能、优点和使用入口},colorlinks=true,linkcolor=structurecolor,urlcolor=structurecolor}",
+        r"\urlstyle{same}",
+        r"\setlength{\parindent}{2em}",
+        r"\setlength{\parskip}{0.18em}",
+        r"\newtcolorbox{toolinfo}{enhanced,colback=structurecolor!3,colframe=structurecolor!40,boxrule=0.45pt,arc=1.2mm,left=2mm,right=2mm,top=1.2mm,bottom=1.2mm,before skip=0.4em,after skip=0.4em}",
+        r"\begin{document}",
+        r"\hypersetup{pageanchor=false}",
+        r"\begin{titlepage}",
+        r"\thispagestyle{empty}",
+        r"\begin{tikzpicture}[remember picture,overlay]",
+        r"\clip (current page.south west) rectangle (current page.north east);",
+        r"\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth]{assets/cover/mon-tools-cover.jpg}};",
+        r"\fill[black,opacity=0.72] (current page.south west) rectangle ([yshift=5.25cm]current page.south east);",
+        r"\node[anchor=west,text=white,font=\fontsize{25}{31}\selectfont\bfseries] at ([xshift=1.55cm,yshift=3.25cm]current page.south west) {MON 常用工具推荐};",
+        r"\node[anchor=west,text=white,font=\fontsize{10.5}{14}\selectfont] at ([xshift=1.58cm,yshift=2.35cm]current page.south west) {电脑软件 \textperiodcentered\ 浏览器插件 \textperiodcentered\ 安卓软件 \textperiodcentered\ 网站};",
+        r"\node[anchor=west,text=white!78,font=\fontsize{7.2}{10}\selectfont] at ([xshift=1.58cm,yshift=1.35cm]current page.south west) {封面图片由用户提供，原图署名信息保留};",
+        r"\end{tikzpicture}",
+        r"\null",
+        r"\end{titlepage}",
+        r"\hypersetup{pageanchor=true}",
+        r"\frontmatter",
+        r"\thispagestyle{plain}",
+        r"\begin{center}{\Huge\bfseries\color{structurecolor}目录}\end{center}",
+        r"\vspace{0.2em}",
+        r"\begingroup\fontsize{6.55}{7.75}\selectfont\setlength{\parskip}{0pt}\sloppy",
+    ]
+    lines.extend(directory_lines(groups))
+    lines.extend([
+        r"\vspace{0.35em}",
+        r"\noindent 点击名称可跳转到对应条目。笔者只推荐应用较为广泛、适合多数用户的项目；高度专门化、仅服务少数场景的软件与网站不纳入本清单。",
+        r"\endgroup",
+        r"\clearpage",
+        r"\mainmatter",
+    ])
     for category, entries in groups:
-        story.append(Paragraph(f"{escape(category)}（{len(entries)} 项）", styles["ContentsGroupCN"]))
-        story.append(directory_table(entries))
-    story.append(Spacer(1, 0.15 * cm))
-    story.append(Paragraph("点击名称可跳转到对应条目。笔者只推荐应用较为广泛、适合多数用户的项目；高度专门化、仅服务少数场景的软件与网站不纳入本清单。", styles["BodyCN"]))
-    story.append(PageBreak())
-    for group_index, (category, entries) in enumerate(groups):
-        if group_index > 0:
-            story.append(PageBreak())
-        story.append(Paragraph(f'<a name="group-{group_index + 1}"/>', styles["BodyCN"]))
-        story.append(group_banner(category, group_index + 1, len(entries)))
-        story.append(Spacer(1, 0.35 * cm))
+        lines.append(r"\chapter{" + latex_escape(category) + "}")
         for entry in entries:
-            number = entry["number"]
-            story.append(CondPageBreak(12.2 * cm))
-            story.append(tool_banner(entry))
-            story.append(Spacer(1, 0.18 * cm))
-            image_path = ROOT / entry["image"] if entry["image"] else None
-            if image_path and image_path.exists():
-                story.append(fit_image(image_path))
-                story.append(Paragraph("图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面", styles["CaptionCN"]))
-            story.append(Paragraph(markdown_inline(entry["description"]), styles["BodyCN"]))
-            if entry["fields"]:
-                story.append(details_table(entry["fields"]))
-            story.append(Spacer(1, 0.65 * cm))
+            lines.extend(entry_lines(entry))
+    lines.append(r"\end{document}")
+    return "\n".join(lines) + "\n"
 
-    doc.build(story, onFirstPage=page_chrome, onLaterPages=page_chrome)
-    print(f"{OUTPUT} ({len(all_entries)} entries)")
+
+def run_xelatex() -> None:
+    if not TEMPLATE_CLASS.exists():
+        raise SystemExit(f"ElegantBook 模板类文件不存在：{TEMPLATE_CLASS}")
+    groups = parse_groups(README)
+    if sum(len(entries) for _, entries in groups) != 50:
+        raise SystemExit("README.md 条目数量不是 50，停止生成。")
+    if BUILD_DIR.exists():
+        shutil.rmtree(BUILD_DIR)
+    BUILD_DIR.mkdir(parents=True)
+    TEX_SOURCE.write_text(make_tex(groups), encoding="utf-8")
+    command = [
+        "xelatex", "-interaction=nonstopmode", "-halt-on-error", "-file-line-error",
+        f"-output-directory={BUILD_DIR}", str(TEX_SOURCE),
+    ]
+    for pass_number in (1, 2):
+        result = subprocess.run(command, cwd=ROOT, text=True, encoding="utf-8", errors="replace", capture_output=True)
+        if result.returncode:
+            print(result.stdout[-12000:])
+            print(result.stderr[-4000:])
+            raise SystemExit(f"XeLaTeX 第 {pass_number} 次编译失败。")
+    built_pdf = BUILD_DIR / "MON-Tool-Recommendations.pdf"
+    if not built_pdf.exists():
+        raise SystemExit("XeLaTeX 未生成预期 PDF。")
+    OUTPUT.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copy2(built_pdf, OUTPUT)
+    log_text = (BUILD_DIR / "MON-Tool-Recommendations.log").read_text(encoding="utf-8", errors="replace")
+    serious = [line for line in log_text.splitlines() if "Undefined control sequence" in line or "Missing character" in line]
+    if serious:
+        raise SystemExit("LaTeX 日志包含严重字体或命令错误：\n" + "\n".join(serious[:20]))
+    print(f"{OUTPUT} (ElegantBook 4.5 / XeLaTeX, 50 entries)")
 
 
 if __name__ == "__main__":
-    build_pdf()
+    run_xelatex()
