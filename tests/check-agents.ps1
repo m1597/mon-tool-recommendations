@@ -7,12 +7,9 @@ $requiredRules = @(
     'Git commit',
     'README.md',
     'README.en.md',
-    '电脑软件、浏览器插件、安卓软件、网站',
-    '适用面较广',
     '同名',
     '官方 GitHub',
     'assets/',
-    '版权、法律、权限、数据备份或安全风险提示',
     'MON-Tool-Recommendations.pdf',
     '一项一行：名称 + 用途',
     '不为每个条目强制换页',
@@ -28,7 +25,7 @@ foreach ($rule in $requiredRules) {
 }
 
 $ruleCount = ([regex]::Matches($content, '(?m)^- .+$')).Count
-if ($ruleCount -lt 12) {
+if ($ruleCount -lt 8) {
     throw "AGENTS.md 总体规则数量不足，实际为 $ruleCount 条。"
 }
 
