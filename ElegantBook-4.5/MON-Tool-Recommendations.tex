@@ -4,8 +4,12 @@
 \author{MON}
 \date{2026 年 9 月}
 \version{1.0}
+\extrainfo{封面插画：WLOP（用户提供）}
+\cover{../assets/cover/mon-tools-template-cover.jpg}
+\setcounter{tocdepth}{1}
+\definecolor{customcolor}{RGB}{32,178,170}
+\colorlet{coverlinecolor}{customcolor}
 \usepackage{needspace}
-\usepackage{tikz}
 \usepackage{tabularx}
 \usepackage{enumitem}
 \hypersetup{pdftitle={MON 常用工具完整推荐},pdfauthor={MON},pdfsubject={电脑软件、浏览器插件、安卓软件与网站的功能、优点和使用入口},colorlinks=true,linkcolor=structurecolor,urlcolor=structurecolor}
@@ -14,94 +18,14 @@
 \setlength{\parskip}{0.18em}
 \newtcolorbox{toolinfo}{enhanced,colback=structurecolor!3,colframe=structurecolor!40,boxrule=0.45pt,arc=1.2mm,left=2mm,right=2mm,top=1.2mm,bottom=1.2mm,before skip=0.4em,after skip=0.4em}
 \begin{document}
-\hypersetup{pageanchor=false}
-\begin{titlepage}
-\thispagestyle{empty}
-\begin{tikzpicture}[remember picture,overlay]
-\clip (current page.south west) rectangle (current page.north east);
-\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth]{../assets/cover/mon-tools-cover.jpg}};
-\fill[black,opacity=0.72] (current page.south west) rectangle ([yshift=5.25cm]current page.south east);
-\node[anchor=west,text=white,font=\fontsize{25}{31}\selectfont\bfseries] at ([xshift=1.55cm,yshift=3.25cm]current page.south west) {MON 常用工具推荐};
-\node[anchor=west,text=white,font=\fontsize{10.5}{14}\selectfont] at ([xshift=1.58cm,yshift=2.35cm]current page.south west) {电脑软件 \textperiodcentered\ 浏览器插件 \textperiodcentered\ 安卓软件 \textperiodcentered\ 网站};
-\node[anchor=west,text=white!78,font=\fontsize{7.2}{10}\selectfont] at ([xshift=1.58cm,yshift=1.35cm]current page.south west) {封面图片由用户提供，原图署名信息保留};
-\end{tikzpicture}
-\null
-\end{titlepage}
-\hypersetup{pageanchor=true}
+\maketitle
 \frontmatter
-\thispagestyle{plain}
-\begin{center}{\Huge\bfseries\color{structurecolor}目录}\end{center}
-\vspace{0.2em}
-\begingroup\fontsize{7.2}{8.45}\selectfont\setlength{\parskip}{0pt}\sloppy
-\par\noindent\textcolor{structurecolor}{\bfseries 电脑软件（34 项）}\par
-\noindent\hyperlink{entry-001}{\textbf{01\quad OBS Studio}}\quad --\quad 录屏、直播与场景制作\par
-\noindent\hyperlink{entry-002}{\textbf{02\quad Bandicam}}\quad --\quad Windows 屏幕与游戏录制\par
-\noindent\hyperlink{entry-003}{\textbf{03\quad Snipaste}}\quad --\quad 截图、贴图与标注\par
-\noindent\hyperlink{entry-004}{\textbf{04\quad Typora}}\quad --\quad Markdown 写作与排版\par
-\noindent\hyperlink{entry-005}{\textbf{05\quad Easy PDF}}\quad --\quad PDF 阅读与批注\par
-\noindent\hyperlink{entry-006}{\textbf{06\quad STranslate}}\quad --\quad 划词翻译与 OCR\par
-\noindent\hyperlink{entry-007}{\textbf{07\quad Serpent}}\quad --\quad 数字素材管理\par
-\noindent\hyperlink{entry-008}{\textbf{08\quad draw.io（diagrams.net）}}\quad --\quad 流程图与架构图绘制\par
-\noindent\hyperlink{entry-009}{\textbf{09\quad Watt Toolkit}}\quad --\quad Steam 等游戏平台工具箱\par
-\noindent\hyperlink{entry-010}{\textbf{10\quad CC Switch}}\quad --\quad AI 编程客户端配置切换\par
-\noindent\hyperlink{entry-011}{\textbf{11\quad ChatGPT（Codex）}}\quad --\quad AI 对话、编程与任务执行\par
-\noindent\hyperlink{entry-012}{\textbf{12\quad ZCode}}\quad --\quad AI 编程工作台\par
-\noindent\hyperlink{entry-013}{\textbf{13\quad Geek Uninstaller}}\quad --\quad 软件卸载与残留清理\par
-\noindent\hyperlink{entry-014}{\textbf{14\quad HiBit Uninstaller}}\quad --\quad 批量卸载与残留清理\par
-\noindent\hyperlink{entry-015}{\textbf{15\quad DeskBox}}\quad --\quad Windows 桌面整理\par
-\noindent\hyperlink{entry-016}{\textbf{16\quad TranslucentTB}}\quad --\quad 任务栏透明与外观定制\par
-\noindent\hyperlink{entry-017}{\textbf{17\quad Escrcpy}}\quad --\quad 电脑投屏与控制安卓设备\par
-\noindent\hyperlink{entry-018}{\textbf{18\quad Everything}}\quad --\quad Windows 文件快速搜索\par
-\noindent\hyperlink{entry-019}{\textbf{19\quad QuickLook}}\quad --\quad 空格键快速预览文件\par
-\noindent\hyperlink{entry-020}{\textbf{20\quad PowerToys}}\quad --\quad Windows 效率增强工具集\par
-\noindent\hyperlink{entry-021}{\textbf{21\quad WizTree}}\quad --\quad 磁盘空间分析\par
-\noindent\hyperlink{entry-022}{\textbf{22\quad 火绒安全软件}}\quad --\quad 恶意程序防护与系统工具\par
-\noindent\hyperlink{entry-023}{\textbf{23\quad DeepSeek Harness}}\quad --\quad AI 编程智能体运行环境\par
-\noindent\hyperlink{entry-024}{\textbf{24\quad Clash Verge Rev}}\quad --\quad 跨平台代理与配置管理\par
-\noindent\hyperlink{entry-025}{\textbf{25\quad Neat Download Manager}}\quad --\quad 轻量多线程下载管理\par
-\noindent\hyperlink{entry-026}{\textbf{26\quad Internet Download Manager}}\quad --\quad 浏览器下载接管与加速\par
-\noindent\hyperlink{entry-027}{\textbf{27\quad qBittorrent}}\quad --\quad 开源 BT 下载\par
-\noindent\hyperlink{entry-028}{\textbf{28\quad SakuraFrp 启动器}}\quad --\quad 内网穿透与端口映射\par
-\noindent\hyperlink{entry-029}{\textbf{29\quad foobar2000}}\quad --\quad 本地音乐播放与曲库管理\par
-\noindent\hyperlink{entry-030}{\textbf{30\quad Honeyview}}\quad --\quad 图片与漫画快速浏览\par
-\noindent\hyperlink{entry-031}{\textbf{31\quad PotPlayer（64 位）}}\quad --\quad 本地与网络音视频播放\par
-\noindent\hyperlink{entry-032}{\textbf{32\quad Spotify}}\quad --\quad 音乐与播客流媒体\par
-\noindent\hyperlink{entry-033}{\textbf{33\quad Kazumi}}\quad --\quad 规则驱动的番剧观看\par
-\noindent\hyperlink{entry-034}{\textbf{34\quad Lossless Scaling}}\quad --\quad 游戏缩放与帧生成\par
-\vspace{0.35em}
-\par\noindent\textcolor{structurecolor}{\bfseries 浏览器插件（7 项）}\par
-\noindent\hyperlink{entry-035}{\textbf{35\quad AdGuard 广告拦截器}}\quad --\quad 广告与跟踪器过滤\par
-\noindent\hyperlink{entry-036}{\textbf{36\quad 篡改猴（Tampermonkey）}}\quad --\quad 用户脚本管理与运行\par
-\noindent\hyperlink{entry-037}{\textbf{37\quad 青柠起始页}}\quad --\quad 浏览器新标签页与快捷入口\par
-\noindent\hyperlink{entry-038}{\textbf{38\quad 浮图秀（PhotoShow）}}\quad --\quad 悬停预览网页图片\par
-\noindent\hyperlink{entry-039}{\textbf{39\quad 扩展管理器（Extension Manager）}}\quad --\quad 浏览器扩展集中管理\par
-\noindent\hyperlink{entry-040}{\textbf{40\quad NeatDownloadManager Extension}}\quad --\quad 浏览器下载发送到 NDM\par
-\noindent\hyperlink{entry-041}{\textbf{41\quad IDM Integration Module}}\quad --\quad 浏览器下载发送到 IDM\par
-\vspace{0.35em}
-\par\noindent\textcolor{structurecolor}{\bfseries 安卓软件（8 项）}\par
-\noindent\hyperlink{entry-042}{\textbf{42\quad LocalSend}}\quad --\quad 局域网跨平台文件传输\par
-\noindent\hyperlink{entry-043}{\textbf{43\quad MT 管理器}}\quad --\quad 文件管理与 APK 分析\par
-\noindent\hyperlink{entry-044}{\textbf{44\quad Via 浏览器}}\quad --\quad 轻量移动浏览器\par
-\noindent\hyperlink{entry-045}{\textbf{45\quad LX Music（洛雪音乐）}}\quad --\quad 跨平台音乐播放与歌单管理\par
-\noindent\hyperlink{entry-046}{\textbf{46\quad Shizuku}}\quad --\quad ADB 或 Root 权限桥接\par
-\noindent\hyperlink{entry-047}{\textbf{47\quad GKD}}\quad --\quad 基于规则的界面自动操作\par
-\noindent\hyperlink{entry-048}{\textbf{48\quad 清浊}}\quad --\quad 安卓存储清理\par
-\noindent\hyperlink{entry-049}{\textbf{49\quad Scene}}\quad --\quad 安卓性能监控与调优\par
-\vspace{0.35em}
-\par\noindent\textcolor{structurecolor}{\bfseries 网站（4 项）}\par
-\noindent\hyperlink{entry-050}{\textbf{50\quad Nexus Mods}}\quad --\quad 游戏模组发现与管理\par
-\noindent\hyperlink{entry-051}{\textbf{51\quad GameBanana}}\quad --\quad 游戏模组与创作社区\par
-\noindent\hyperlink{entry-052}{\textbf{52\quad GitHub}}\quad --\quad 代码托管、协作与软件发布\par
-\noindent\hyperlink{entry-053}{\textbf{53\quad Z-Library（谨慎使用）}}\quad --\quad 电子书与文章元数据检索\par
-\vspace{0.35em}
-\vspace{0.35em}
-\noindent 点击名称可跳转到对应条目。笔者只推荐应用较为广泛、适合多数用户的项目；高度专门化、仅服务少数场景的软件与网站不纳入本清单。部分软件收费，请使用官方试用、免费或教育版本，不建议未授权破解版本。
-\endgroup
-\clearpage
+\tableofcontents
+\noindent 笔者只推荐应用较为广泛、适合多数用户的项目；高度专门化、仅服务少数场景的软件与网站不纳入本清单。部分软件收费，请使用官方试用、免费或教育版本，不建议未授权破解版本。
 \mainmatter
 \chapter{电脑软件}
 \Needspace{5\baselineskip}
-\hypertarget{entry-001}{}\section{OBS Studio}
+\hypertarget{entry-001}{}\section[OBS Studio —— 录屏、直播与场景制作]{OBS Studio}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/obs-studio.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -117,7 +41,7 @@ OBS Studio 是一款免费、开源、跨平台的录屏与直播软件，适合
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-002}{}\section{Bandicam}
+\hypertarget{entry-002}{}\section[Bandicam —— Windows 屏幕与游戏录制]{Bandicam}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/bandicam.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -132,7 +56,7 @@ Bandicam 是偏重 Windows 游戏和桌面录制的商业录屏工具，适合�
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-003}{}\section{Snipaste}
+\hypertarget{entry-003}{}\section[Snipaste —— 截图、贴图与标注]{Snipaste}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/snipaste.jpg}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -147,7 +71,7 @@ Snipaste 是一款以截图和贴图为核心的桌面工具，适合整理参�
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-004}{}\section{Typora}
+\hypertarget{entry-004}{}\section[Typora —— Markdown 写作与排版]{Typora}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/typora.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -162,7 +86,7 @@ Typora 是一款专注写作体验的 Markdown 编辑器，用单窗口实时渲
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-005}{}\section{Easy PDF}
+\hypertarget{entry-005}{}\section[Easy PDF —— PDF 阅读与批注]{Easy PDF}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/easy-pdf.jpg}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -177,7 +101,7 @@ Easy PDF 是 Microsoft Store 上架的 Windows PDF 阅读应用，开发者为 M
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-006}{}\section{STranslate}
+\hypertarget{entry-006}{}\section[STranslate —— 划词翻译与 OCR]{STranslate}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/stranslate.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -193,7 +117,7 @@ STranslate 是面向 Windows 的开源翻译与 OCR 工具，适合在阅读外�
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-007}{}\section{Serpent}
+\hypertarget{entry-007}{}\section[Serpent —— 数字素材管理]{Serpent}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/serpent.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -209,7 +133,7 @@ Serpent 是面向游戏美术、影视后期和平面/动态图形设计师的�
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-008}{}\section{draw.io（diagrams.net）}
+\hypertarget{entry-008}{}\section[draw.io（diagrams.net） —— 流程图与架构图绘制]{draw.io（diagrams.net）}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/drawio.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -225,7 +149,7 @@ draw.io（diagrams.net）是一款免费、开源的流程图和图表绘制工�
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-009}{}\section{Watt Toolkit}
+\hypertarget{entry-009}{}\section[Watt Toolkit —— Steam 等游戏平台工具箱]{Watt Toolkit}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/watt-toolkit.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -241,7 +165,7 @@ Watt Toolkit（原 Steam++）是一款免费、开源、跨平台的多功能游
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-010}{}\section{CC Switch}
+\hypertarget{entry-010}{}\section[CC Switch —— AI 编程客户端配置切换]{CC Switch}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/cc-switch.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -257,7 +181,7 @@ CC Switch 是开源的跨平台 AI 编程工具配置管理器，可集中管理
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-011}{}\section{ChatGPT（Codex）}
+\hypertarget{entry-011}{}\section[ChatGPT（Codex） —— AI 对话、编程与任务执行]{ChatGPT（Codex）}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/chatgpt-codex.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -273,7 +197,7 @@ ChatGPT 桌面应用把对话、项目和 Codex 编程智能体放在同一个�
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-012}{}\section{ZCode}
+\hypertarget{entry-012}{}\section[ZCode —— AI 编程工作台]{ZCode}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/zcode.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -289,7 +213,7 @@ ZCode 是智谱 Z.ai 的开源 AI 编程工作台，提供桌面、浏览器和�
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-013}{}\section{Geek Uninstaller}
+\hypertarget{entry-013}{}\section[Geek Uninstaller —— 软件卸载与残留清理]{Geek Uninstaller}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/geek-uninstaller.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -304,7 +228,7 @@ Geek Uninstaller 是一款轻量的 Windows 软件卸载工具，主要用于移
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-014}{}\section{HiBit Uninstaller}
+\hypertarget{entry-014}{}\section[HiBit Uninstaller —— 批量卸载与残留清理]{HiBit Uninstaller}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/hibit-uninstaller.jpg}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -319,7 +243,7 @@ HiBit Uninstaller 是 Windows 软件卸载和维护工具，适合批量清理�
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-015}{}\section{DeskBox}
+\hypertarget{entry-015}{}\section[DeskBox —— Windows 桌面整理]{DeskBox}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/deskbox.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -335,7 +259,7 @@ DeskBox 是一款免费、开源的 Windows 桌面整理工具，用原生风格
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-016}{}\section{TranslucentTB}
+\hypertarget{entry-016}{}\section[TranslucentTB —— 任务栏透明与外观定制]{TranslucentTB}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/translucenttb.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -351,7 +275,7 @@ TranslucentTB 是开源的 Windows 任务栏外观工具，能让任务栏呈现
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-017}{}\section{Escrcpy}
+\hypertarget{entry-017}{}\section[Escrcpy —— 电脑投屏与控制安卓设备]{Escrcpy}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/escrcpy.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -367,7 +291,7 @@ Escrcpy 是基于 scrcpy 的图形化 Android 设备管理工具，让用户通�
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-018}{}\section{Everything}
+\hypertarget{entry-018}{}\section[Everything —— Windows 文件快速搜索]{Everything}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/everything.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -382,7 +306,7 @@ Everything 是 Windows 本地文件名搜索工具，通过快速建立索引实
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-019}{}\section{QuickLook}
+\hypertarget{entry-019}{}\section[QuickLook —— 空格键快速预览文件]{QuickLook}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/quicklook.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -398,7 +322,7 @@ QuickLook 是 QL-Win 开发的开源 Windows 文件预览工具，在资源管�
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-020}{}\section{PowerToys}
+\hypertarget{entry-020}{}\section[PowerToys —— Windows 效率增强工具集]{PowerToys}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/powertoys.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -414,7 +338,7 @@ Microsoft PowerToys 是微软维护的开源 Windows 增强工具合集，为系
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-021}{}\section{WizTree}
+\hypertarget{entry-021}{}\section[WizTree —— 磁盘空间分析]{WizTree}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/wiztree.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -429,7 +353,7 @@ WizTree 是 Windows 磁盘空间分析器，可以快速找出占用空间最大
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-022}{}\section{火绒安全软件}
+\hypertarget{entry-022}{}\section[火绒安全软件 —— 恶意程序防护与系统工具]{火绒安全软件}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/huorong.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -444,7 +368,7 @@ WizTree 是 Windows 磁盘空间分析器，可以快速找出占用空间最大
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-023}{}\section{DeepSeek Harness}
+\hypertarget{entry-023}{}\section[DeepSeek Harness —— AI 编程智能体运行环境]{DeepSeek Harness}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/deepseek-harness.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -460,7 +384,7 @@ DeepSeek Harness 是 DeepSeek 推出的本地优先、可扩展的开源 AI 编�
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-024}{}\section{Clash Verge Rev}
+\hypertarget{entry-024}{}\section[Clash Verge Rev —— 跨平台代理与配置管理]{Clash Verge Rev}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/clash-verge-rev.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -476,7 +400,7 @@ Clash Verge Rev 是基于 Mihomo 内核和 Tauri 的开源跨平台代理客户�
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-025}{}\section{Neat Download Manager}
+\hypertarget{entry-025}{}\section[Neat Download Manager —— 轻量多线程下载管理]{Neat Download Manager}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/neat-download-manager.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -491,7 +415,7 @@ Neat Download Manager 是面向 Windows 与 macOS 的免费下载管理器，强
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-026}{}\section{Internet Download Manager}
+\hypertarget{entry-026}{}\section[Internet Download Manager —— 浏览器下载接管与加速]{Internet Download Manager}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/internet-download-manager.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -506,7 +430,7 @@ Internet Download Manager（IDM）是 Windows 上成熟的商业下载管理器�
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-027}{}\section{qBittorrent}
+\hypertarget{entry-027}{}\section[qBittorrent —— 开源 BT 下载]{qBittorrent}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/qbittorrent.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -522,7 +446,7 @@ qBittorrent 是一款免费、开源、无广告的 BitTorrent 客户端，提�
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-028}{}\section{SakuraFrp 启动器}
+\hypertarget{entry-028}{}\section[SakuraFrp 启动器 —— 内网穿透与端口映射]{SakuraFrp 启动器}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/sakurafrp.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -538,7 +462,7 @@ SakuraFrp 启动器是 SakuraFrp 内网穿透服务的客户端，可将内网�
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-029}{}\section{foobar2000}
+\hypertarget{entry-029}{}\section[foobar2000 —— 本地音乐播放与曲库管理]{foobar2000}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/foobar2000.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -553,7 +477,7 @@ foobar2000 是一款以音频播放、媒体库管理和高度可定制著称的
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-030}{}\section{Honeyview}
+\hypertarget{entry-030}{}\section[Honeyview —— 图片与漫画快速浏览]{Honeyview}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/honeyview.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -568,7 +492,7 @@ Honeyview 是 Bandisoft 推出的轻量图片浏览器，擅长快速浏览普�
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-031}{}\section{PotPlayer（64 位）}
+\hypertarget{entry-031}{}\section[PotPlayer（64 位） —— 本地与网络音视频播放]{PotPlayer（64 位）}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/potplayer.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -583,7 +507,7 @@ PotPlayer 是面向 Windows 的多媒体播放器，拥有广泛的格式支持�
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-032}{}\section{Spotify}
+\hypertarget{entry-032}{}\section[Spotify —— 音乐与播客流媒体]{Spotify}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/spotify.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -598,7 +522,7 @@ Spotify 是跨平台流媒体音频服务，提供音乐、播客和部分市场
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-033}{}\section{Kazumi}
+\hypertarget{entry-033}{}\section[Kazumi —— 规则驱动的番剧观看]{Kazumi}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/kazumi.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -614,7 +538,7 @@ Kazumi 是一款基于自定义规则的开源番剧采集与在线观看应用�
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-034}{}\section{Lossless Scaling}
+\hypertarget{entry-034}{}\section[Lossless Scaling —— 游戏缩放与帧生成]{Lossless Scaling}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/lossless-scaling.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -630,7 +554,7 @@ Lossless Scaling 是通过 Steam 提供的 Windows 图像缩放与帧生成工�
 \vspace{0.8em}
 \chapter{浏览器插件}
 \Needspace{5\baselineskip}
-\hypertarget{entry-035}{}\section{AdGuard 广告拦截器}
+\hypertarget{entry-035}{}\section[AdGuard 广告拦截器 —— 广告与跟踪器过滤]{AdGuard 广告拦截器}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/extensions/adguard.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -646,7 +570,7 @@ AdGuard 广告拦截器是一款跨浏览器的内容过滤扩展，可减少网
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-036}{}\section{篡改猴（Tampermonkey）}
+\hypertarget{entry-036}{}\section[篡改猴（Tampermonkey） —— 用户脚本管理与运行]{篡改猴（Tampermonkey）}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/extensions/tampermonkey.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -661,7 +585,7 @@ AdGuard 广告拦截器是一款跨浏览器的内容过滤扩展，可减少网
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-037}{}\section{青柠起始页}
+\hypertarget{entry-037}{}\section[青柠起始页 —— 浏览器新标签页与快捷入口]{青柠起始页}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/extensions/lime-start.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -676,7 +600,7 @@ AdGuard 广告拦截器是一款跨浏览器的内容过滤扩展，可减少网
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-038}{}\section{浮图秀（PhotoShow）}
+\hypertarget{entry-038}{}\section[浮图秀（PhotoShow） —— 悬停预览网页图片]{浮图秀（PhotoShow）}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/extensions/photoshow.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -692,7 +616,7 @@ AdGuard 广告拦截器是一款跨浏览器的内容过滤扩展，可减少网
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-039}{}\section{扩展管理器（Extension Manager）}
+\hypertarget{entry-039}{}\section[扩展管理器（Extension Manager） —— 浏览器扩展集中管理]{扩展管理器（Extension Manager）}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/extensions/extension-manager.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -708,7 +632,7 @@ Extension Manager 用一个弹出面板集中管理已经安装的浏览器扩�
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-040}{}\section{NeatDownloadManager Extension}
+\hypertarget{entry-040}{}\section[NeatDownloadManager Extension —— 浏览器下载发送到 NDM]{NeatDownloadManager Extension}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/extensions/neat-download-manager-extension.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -723,7 +647,7 @@ NeatDownloadManager Extension 是 Neat Download Manager 桌面程序的浏览器
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-041}{}\section{IDM Integration Module}
+\hypertarget{entry-041}{}\section[IDM Integration Module —— 浏览器下载发送到 IDM]{IDM Integration Module}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/extensions/idm-integration-module.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -739,7 +663,7 @@ IDM Integration Module 是 Internet Download Manager 的官方浏览器集成扩
 \vspace{0.8em}
 \chapter{安卓软件}
 \Needspace{5\baselineskip}
-\hypertarget{entry-042}{}\section{LocalSend}
+\hypertarget{entry-042}{}\section[LocalSend —— 局域网跨平台文件传输]{LocalSend}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/android/localsend.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -756,7 +680,7 @@ LocalSend 是一款免费、开源的局域网文件传输工具，可以在不�
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-043}{}\section{MT 管理器}
+\hypertarget{entry-043}{}\section[MT 管理器 —— 文件管理与 APK 分析]{MT 管理器}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/android/mt-manager.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -772,7 +696,7 @@ MT 管理器是一款面向 Android 高级用户的双窗口文件管理与 APK 
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-044}{}\section{Via 浏览器}
+\hypertarget{entry-044}{}\section[Via 浏览器 —— 轻量移动浏览器]{Via 浏览器}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/android/via.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -788,7 +712,7 @@ Via 是一款强调轻量、速度和自定义的移动浏览器，适合不喜�
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-045}{}\section{LX Music（洛雪音乐）}
+\hypertarget{entry-045}{}\section[LX Music（洛雪音乐） —— 跨平台音乐播放与歌单管理]{LX Music（洛雪音乐）}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/android/lx-music.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -805,7 +729,7 @@ LX Music 是免费、开源的跨平台音乐播放器与音乐查找工具，�
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-046}{}\section{Shizuku}
+\hypertarget{entry-046}{}\section[Shizuku —— ADB 或 Root 权限桥接]{Shizuku}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/android/shizuku.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -822,7 +746,7 @@ Shizuku 是一个开源的 Android 权限桥接工具，让支持它的应用通
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-047}{}\section{GKD}
+\hypertarget{entry-047}{}\section[GKD —— 基于规则的界面自动操作]{GKD}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/android/gkd.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -839,7 +763,7 @@ GKD 是一款开源的 Android 自定义屏幕点击工具，通过无障碍服�
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-048}{}\section{清浊}
+\hypertarget{entry-048}{}\section[清浊 —— 安卓存储清理]{清浊}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/android/qingzhuo.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -855,7 +779,7 @@ GKD 是一款开源的 Android 自定义屏幕点击工具，通过无障碍服�
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-049}{}\section{Scene}
+\hypertarget{entry-049}{}\section[Scene —— 安卓性能监控与调优]{Scene}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/android/scene.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -873,7 +797,7 @@ Scene 是面向 Android 高级用户的系统监控与性能调节工具，可�
 \vspace{0.8em}
 \chapter{网站}
 \Needspace{5\baselineskip}
-\hypertarget{entry-050}{}\section{Nexus Mods}
+\hypertarget{entry-050}{}\section[Nexus Mods —— 游戏模组发现与管理]{Nexus Mods}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/websites/nexus-mods.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -889,7 +813,7 @@ Nexus Mods 是覆盖大量单机游戏的模组分享与发现平台，适合寻
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-051}{}\section{GameBanana}
+\hypertarget{entry-051}{}\section[GameBanana —— 游戏模组与创作社区]{GameBanana}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/websites/gamebanana.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -905,7 +829,7 @@ GameBanana 是老牌游戏改造社区，集中展示由玩家制作的模组、
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-052}{}\section{GitHub}
+\hypertarget{entry-052}{}\section[GitHub —— 代码托管、协作与软件发布]{GitHub}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/websites/github.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
@@ -921,7 +845,7 @@ GitHub 是以 Git 仓库为核心的代码托管与协作平台，也常被开�
 \end{toolinfo}
 \vspace{0.8em}
 \Needspace{5\baselineskip}
-\hypertarget{entry-053}{}\section{Z-Library（谨慎使用）}
+\hypertarget{entry-053}{}\section[Z-Library（谨慎使用） —— 电子书与文章元数据检索]{Z-Library（谨慎使用）}
 \begin{center}
 \includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/websites/z-library.png}
 \par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}

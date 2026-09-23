@@ -13,6 +13,8 @@ $requiredRules = @(
     'MON-Tool-Recommendations.pdf',
     'ElegantBook-4.5/MON-Tool-Recommendations.tex',
     '直接使用该目录内的 `elegantbook.cls` 编译',
+    '\maketitle',
+    '\tableofcontents',
     '一项一行：名称 + 用途',
     '不为每个条目强制换页',
     '所有页面渲染为图片',
