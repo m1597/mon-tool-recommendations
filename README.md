@@ -6,18 +6,20 @@
 
 > 配图来自对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面，仅用于展示界面与产品特点。
 
-这里整理了我日常使用并愿意推荐的 50 个项目，分为电脑软件、浏览器插件、安卓软件和网站四组。每个条目都包含介绍、主要功能、优点和官方入口；开源项目还会列出 GitHub 仓库。
+这里整理了我日常使用并愿意推荐的 53 个项目，分为电脑软件、浏览器插件、安卓软件和网站四组。每个条目都包含介绍、主要功能、优点和官方入口；开源项目还会列出 GitHub 仓库。
 
 ## 目录
 
-1. [电脑软件](#电脑软件)（28 项）
-2. [浏览器插件](#浏览器插件)（10 项）
+1. [电脑软件](#电脑软件)（34 项）
+2. [浏览器插件](#浏览器插件)（7 项）
 3. [安卓软件](#安卓软件)（8 项）
 4. [网站](#网站)（4 项）
 
 > 选录原则：笔者只推荐应用较为广泛、适合多数用户的软件、浏览器插件、安卓应用和网站；高度专门化、仅服务少数场景的软件与网站不纳入本清单。
 
 > 请优先使用官方网站、官方应用商店或项目仓库。涉及代理、下载、流媒体、模组、无障碍、ADB、Shizuku、Root、系统调优和数字内容获取时，请遵守当地法律、服务条款与内容授权，并在高风险操作前备份重要数据。
+
+> 付费说明：部分推荐软件需要购买许可，想先体验可使用官方试用版、免费版或教育优惠。“学习版”仅指获得授权的试用与学习用途，不推荐未授权破解版本。
 
 ## 电脑软件
 
@@ -42,6 +44,16 @@ Bandicam 是偏重 Windows 游戏和桌面录制的商业录屏工具，适合�
 - **优点：** 上手门槛低；硬件编码支持完善；录制时即可压缩视频，能较好地兼顾画质、性能和文件体积。
 - **官网：** [bandicam.com](https://www.bandicam.com/)
 
+### Snipaste
+
+![Snipaste 界面](assets/software/snipaste.jpg)
+
+Snipaste 是一款以截图和贴图为核心的桌面工具，适合整理参考资料、标注问题和临时对照内容。
+
+- **功能：** 区域截图、像素级选区、取色、箭头与文字标注，以及将图片、文字或剪贴板内容贴为置顶浮窗。
+- **优点：** 操作快捷；贴图可调整大小与透明度；个人使用免费；提供 Windows、macOS 和 Linux 版本，商用及高级功能请核对许可。
+- **官网：** [snipaste.com](https://www.snipaste.com/)
+
 ### Typora
 
 ![Typora interface](assets/software/typora.png)
@@ -52,15 +64,26 @@ Typora 是一款专注写作体验的 Markdown 编辑器，用单窗口实时渲
 - **优点：** 界面干净、所见即所得；中文排版体验好；复杂 Markdown 元素编辑直观。
 - **官网：** [typora.io](https://typora.io/)
 
-### 福昕 PDF 阅读器（Foxit PDF Reader）
+### Easy PDF
 
-![福昕 PDF 阅读器（Foxit PDF Reader） interface](assets/software/foxit-pdf-reader.png)
+![Easy PDF 界面](assets/software/easy-pdf.jpg)
 
-福昕 PDF 阅读器是一款跨平台 PDF 阅读与批注工具，适合日常阅读、审阅、填写表单和签署文档。
+Easy PDF 是 Microsoft Store 上架的 Windows PDF 阅读应用，开发者为 MilesChing，并非微软自行开发的软件。
 
-- **功能：** 阅读与打印、文本批注、表单填写、手写或数字签名、文件分享，以及部分 AI 摘要、翻译和问答能力。
-- **优点：** 打开和渲染速度快；功能比基础阅读器完整；Office 风格界面容易上手；支持桌面、移动和网页端。
-- **官网：** [foxit.com/pdf-reader](https://www.foxit.com/pdf-reader/)
+- **功能：** PDF 阅读、全文搜索、书签、打印、表单填写，以及高亮、下划线、删除线和手写批注。
+- **优点：** WinUI 界面简洁；针对大文件阅读和流畅滚动优化；常用阅读与标注功能集中。具体收费和功能以商店当前页面为准。
+- **官网：** [Microsoft Store：Easy PDF](https://apps.microsoft.com/detail/9p02klsbznmn)
+
+### STranslate
+
+![STranslate 官方界面](assets/software/stranslate.png)
+
+STranslate 是面向 Windows 的开源翻译与 OCR 工具，适合在阅读外文资料时快速查词、翻译或提取图片文字。
+
+- **功能：** 划词、截图和剪贴板翻译，OCR 文字识别，多翻译源对比、快捷键和插件扩展。
+- **优点：** 即开即用、用完即走；可自选翻译服务；界面轻巧；支持通过插件扩展识别与翻译能力。
+- **官网：** [stranslate.zggsong.com](https://stranslate.zggsong.com/)
+- **GitHub：** [STranslate/STranslate](https://github.com/STranslate/STranslate)
 
 ### Serpent
 
@@ -117,6 +140,17 @@ ChatGPT 桌面应用把对话、项目和 Codex 编程智能体放在同一个�
 - **官网：** [ChatGPT 桌面应用](https://learn.chatgpt.com/docs/app)
 - **GitHub：** [openai/codex](https://github.com/openai/codex)（开源 Codex CLI）
 
+### ZCode
+
+![ZCode 界面](assets/software/zcode.png)
+
+ZCode 是智谱 Z.ai 的开源 AI 编程工作台，提供桌面、浏览器和终端入口，面向代码理解、修改与任务协作。
+
+- **功能：** 在项目中运行编程 Agent、浏览和修改代码、使用终端工具，并通过桌面端、Web 界面或 CLI 管理工作流。
+- **优点：** 多种入口共用同一编程工作流；项目和 Agent 运行时源码公开；适合希望自定义 AI 编程环境的开发者。
+- **官网：** [zcode.z.ai](https://zcode.z.ai/)
+- **GitHub：** [zai-org/ZCode](https://github.com/zai-org/ZCode)
+
 ### Geek Uninstaller
 
 ![Geek Uninstaller interface](assets/software/geek-uninstaller.png)
@@ -126,6 +160,16 @@ Geek Uninstaller 是一款轻量的 Windows 软件卸载工具，主要用于移
 - **功能：** 常规卸载、残留扫描、强制删除损坏的卸载项、注册表/安装目录定位和软件列表导出。
 - **优点：** 单文件便携、无需安装；启动和扫描速度快；比系统自带入口更方便处理残留和异常条目。
 - **官网：** [geekuninstaller.com](https://geekuninstaller.com/)
+
+### HiBit Uninstaller
+
+![HiBit Uninstaller 界面](assets/software/hibit-uninstaller.jpg)
+
+HiBit Uninstaller 是 Windows 软件卸载和维护工具，适合批量清理程序及其卸载后的残留。
+
+- **功能：** 常规、批量与强制卸载，扫描残留文件和注册表项，并管理启动项、商店应用与浏览器扩展等。
+- **优点：** 将多种卸载和维护操作放在同一界面；支持便携使用；处理难卸载的软件较方便。
+- **官网：** [HiBit 官方网站](https://www.hibitsoft.ir/Uninstaller.html)
 
 ### DeskBox
 
@@ -137,6 +181,17 @@ DeskBox 是一款免费、开源的 Windows 桌面整理工具，用原生风格
 - **优点：** 文件仍保存在普通文件夹中；WinUI 3 界面与 Windows 风格协调；本地优先；支持 x64 与 ARM64。
 - **官网：** [deskbox.fun](https://deskbox.fun/)
 - **GitHub：** [Tianyu199509/DeskBox](https://github.com/Tianyu199509/DeskBox)
+
+### TranslucentTB
+
+![TranslucentTB 效果](assets/software/translucenttb.png)
+
+TranslucentTB 是开源的 Windows 任务栏外观工具，能让任务栏呈现透明、半透明或亚克力效果。
+
+- **功能：** 调整任务栏颜色与透明度，并根据桌面窗口、最大化窗口、开始菜单或搜索界面切换不同外观。
+- **优点：** 体积轻、资源占用低；外观规则可按状态细调；支持 Windows 10 和 11。
+- **官网：** [TranslucentTB 官方网站](https://translucenttb.github.io/)
+- **GitHub：** [TranslucentTB/TranslucentTB](https://github.com/TranslucentTB/TranslucentTB)
 
 ### Escrcpy
 
@@ -158,6 +213,17 @@ Everything 是 Windows 本地文件名搜索工具，通过快速建立索引实
 - **功能：** 文件名实时搜索、过滤与排序、高级搜索语法、正则表达式、书签和结果导出。
 - **优点：** 索引建立快；搜索响应几乎即时；安装包小、资源占用低；很适合文件数量庞大的磁盘。
 - **官网：** [voidtools.com](https://www.voidtools.com/)
+
+### QuickLook
+
+![QuickLook 界面](assets/software/quicklook.png)
+
+QuickLook 是 QL-Win 开发的开源 Windows 文件预览工具，在资源管理器中选中文件后按空格即可快速查看内容。
+
+- **功能：** 预览图片、视频、音频、PDF 和文本等文件；使用插件扩展格式支持；通过键盘快速开关预览窗。
+- **优点：** 不必打开完整应用即可判断文件内容；操作接近 macOS 的“快速查看”；插件生态丰富。
+- **官网：** [QuickLook 官方网站](https://quicklookapp.vercel.app/)
+- **GitHub：** [QL-Win/QuickLook](https://github.com/QL-Win/QuickLook)
 
 ### PowerToys
 
@@ -182,13 +248,15 @@ WizTree 是 Windows 磁盘空间分析器，可以快速找出占用空间最大
 
 ### 火绒安全软件
 
-![火绒安全软件 interface](assets/software/huorong.png)
+![火绒安全软件 6.0 官方界面](assets/software/huorong.png)
 
 火绒安全软件是一款面向 Windows 的终端安全工具，提供恶意程序防护、网络防护和实用系统工具。
 
 - **功能：** 病毒与木马查杀、实时防护、网络防火墙、漏洞修复、启动项管理、垃圾清理和弹窗拦截。
 - **优点：** 界面清爽；日常运行相对安静；安全防护与常用系统管理能力集中；规则选项较丰富。
 - **官网：** [huorong.cn](https://www.huorong.cn/)
+
+> 配图取自[火绒官方 6.0 产品说明](https://www.huorong.cn/document/info/productions/1655)。
 
 ### DeepSeek Harness
 
@@ -317,7 +385,7 @@ Lossless Scaling 是通过 Steam 提供的 Windows 图像缩放与帧生成工�
 
 ## 浏览器插件
 
-这里整理了 10 款适合 Chrome、Edge 等 Chromium 浏览器的实用扩展。
+这里整理了 7 款适合 Chrome、Edge 等 Chromium 浏览器的实用扩展。
 
 > 安装前请核对扩展发布者、权限和隐私说明，并尽量使用官方商店或项目仓库。视频下载功能仅用于自己创作、已获授权或平台允许下载的内容；不要用于规避会员、付费或地区限制。
 
@@ -397,41 +465,6 @@ IDM Integration Module 是 Internet Download Manager 的官方浏览器集成扩
 - **安装：** [Chrome 应用商店](https://chromewebstore.google.com/detail/idm-integration-module/ngpampappnmepgilojfohadhhmbhlaek) · [官方安装说明](https://www.internetdownloadmanager.com/register/new_faq/chrome_extension.html)
 
 > 使用前需要先安装 Internet Download Manager 桌面程序；请只从 IDM 官方说明链接进入商店，避免安装仿冒扩展。
-
-> B 站相关选择建议：想同时增强播放器和页面体验，可选 Bilibili Evolved；重视分 P、选集和任务队列，可试 bilibili Pro；只想要一个较轻量、兼顾 B 站与抖音的开源工具，可看“下载视频小助手”。这三项都不会替你获得原本无权访问的内容。
-
-### Bilibili Evolved
-
-![Bilibili Evolved 项目页面](assets/extensions/bilibili-evolved.png)
-
-Bilibili Evolved 是一套模块化的 B 站增强用户脚本，下载只是其众多功能之一，需要配合篡改猴等用户脚本管理器使用。
-
-- **功能：** 自定义播放器和页面布局，下载视频、音频、封面或字幕，提供快捷键、夜间模式、动态和评论区等增强组件。
-- **优点：** 功能覆盖面广；组件可以按需启用；配置灵活；开源且文档、社区资源较完整。
-- **安装：** [项目文档](https://bilibili-evolved-doc.vercel.app/)
-- **GitHub：** [the1812/Bilibili-Evolved](https://github.com/the1812/Bilibili-Evolved)
-
-### bilibili Pro
-
-![bilibili Pro 项目页面](assets/extensions/bilibili-pro.png)
-
-bilibili Pro 是基于 Manifest V3 的开源 B 站浏览器扩展，重点放在视频页面下载和播放辅助。
-
-- **功能：** 下载当前分 P、全部分 P 或指定范围，管理下载队列并暂停、恢复或取消任务，还提供逐帧播放、GIF 制作和截图。
-- **优点：** 下载范围选择细致；任务状态清楚；媒体处理在本地完成；项目明确不绕过付费、会员或地区访问限制。
-- **安装：** [GitHub 项目与安装说明](https://github.com/dt12e0/bilibili-Pro)
-- **GitHub：** [dt12e0/bilibili-Pro](https://github.com/dt12e0/bilibili-Pro)
-
-### 下载视频小助手
-
-![下载视频小助手项目页面](assets/extensions/download-video-helper.png)
-
-下载视频小助手是一款开源的 Manifest V3 扩展，面向 B 站和抖音的日常视频保存与链接复制场景。
-
-- **功能：** 识别并下载视频资源，在本地合并 B 站 DASH 音视频流，并提供视频链接复制与分享辅助。
-- **优点：** 代码公开；处理在本地完成，不需要把视频上传到第三方服务器；同时覆盖 B 站和抖音；安装说明清楚。
-- **安装：** [GitHub 项目与安装说明](https://github.com/GGBond-8080/copyvideo)
-- **GitHub：** [GGBond-8080/copyvideo](https://github.com/GGBond-8080/copyvideo)
 
 ## 安卓软件
 

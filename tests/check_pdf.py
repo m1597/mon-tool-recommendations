@@ -8,10 +8,10 @@ root = Path(__file__).resolve().parents[1]
 pdf_dir = root / "output" / "pdf"
 pdf_path = pdf_dir / "MON-Tool-Recommendations.pdf"
 cover_path = root / "assets" / "cover" / "mon-tools-cover.jpg"
-template_class = root / "templates" / "elegantbook" / "elegantbook.cls"
+template_class = root / "ElegantBook-4.5" / "elegantbook.cls"
 expected_groups = {
-    "电脑软件": ["OBS Studio", "Bandicam", "Typora", "Foxit PDF Reader", "Serpent", "draw.io", "Watt Toolkit", "CC Switch", "ChatGPT（Codex）", "Geek Uninstaller", "DeskBox", "Escrcpy", "Everything", "PowerToys", "WizTree", "火绒安全软件", "DeepSeek Harness", "Clash Verge Rev", "Neat Download Manager", "Internet Download Manager", "qBittorrent", "SakuraFrp 启动器", "foobar2000", "Honeyview", "PotPlayer", "Spotify", "Kazumi", "Lossless Scaling"],
-    "浏览器插件": ["AdGuard 广告拦截器", "篡改猴（Tampermonkey）", "青柠起始页", "浮图秀（PhotoShow）", "扩展管理器（Extension Manager）", "NeatDownloadManager Extension", "IDM Integration Module", "Bilibili Evolved", "bilibili Pro", "下载视频小助手"],
+    "电脑软件": ["OBS Studio", "Bandicam", "Snipaste", "Typora", "Easy PDF", "STranslate", "Serpent", "draw.io", "Watt Toolkit", "CC Switch", "ChatGPT（Codex）", "ZCode", "Geek Uninstaller", "HiBit Uninstaller", "DeskBox", "TranslucentTB", "Escrcpy", "Everything", "QuickLook", "PowerToys", "WizTree", "火绒安全软件", "DeepSeek Harness", "Clash Verge Rev", "Neat Download Manager", "Internet Download Manager", "qBittorrent", "SakuraFrp 启动器", "foobar2000", "Honeyview", "PotPlayer", "Spotify", "Kazumi", "Lossless Scaling"],
+    "浏览器插件": ["AdGuard 广告拦截器", "篡改猴（Tampermonkey）", "青柠起始页", "浮图秀（PhotoShow）", "扩展管理器（Extension Manager）", "NeatDownloadManager Extension", "IDM Integration Module"],
     "安卓软件": ["LocalSend", "MT 管理器", "Via 浏览器", "LX Music（洛雪音乐）", "Shizuku", "GKD", "清浊", "Scene"],
     "网站": ["Nexus Mods", "GameBanana", "GitHub", "Z-Library"],
 }
@@ -71,7 +71,12 @@ with pdfplumber.open(pdf_path) as pdf:
     missing = [name for name in expected if normalize(name) not in combined]
     if missing:
         raise SystemExit("PDF 缺少条目：" + ", ".join(missing))
+    if "未授权破解版本" not in combined:
+        raise SystemExit("PDF 缺少付费软件与授权使用声明。")
+    for removed in ("福昕PDF阅读器", "BilibiliEvolved", "bilibiliPro", "下载视频小助手"):
+        if removed in combined:
+            raise SystemExit(f"PDF 仍有已删除条目：{removed}")
     image_total = sum(len(page.images) for page in pdf.pages)
     if image_total < len(expected) + 1:
         raise SystemExit(f"PDF 图片数量不足：应至少 {len(expected) + 1} 张，实际为 {image_total} 张。")
-print(f"PDF 检查通过：仅 1 个文件、封面正常、{len(reader.pages)} 页、{internal_links} 个目录内部链接、50 个条目连续排版。")
+print(f"PDF 检查通过：仅 1 个文件、封面正常、{len(reader.pages)} 页、{internal_links} 个目录内部链接、53 个条目连续排版。")

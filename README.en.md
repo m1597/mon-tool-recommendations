@@ -6,18 +6,20 @@
 
 > Images come from each project's official website, official app store, official account, GitHub page, or a neutral reference page and are included only to illustrate its interface and purpose.
 
-This guide collects 50 projects I use or recommend, organized into desktop software, browser extensions, Android apps, and websites. Each entry includes an overview, key features, advantages, and an official link; open-source projects also include their GitHub repository.
+This guide collects 53 projects I use or recommend, organized into desktop software, browser extensions, Android apps, and websites. Each entry includes an overview, key features, advantages, and an official link; open-source projects also include their GitHub repository.
 
 ## Contents
 
-1. [Desktop Software](#desktop-software) (28 entries)
-2. [Browser Extensions](#browser-extensions) (10 entries)
+1. [Desktop Software](#desktop-software) (34 entries)
+2. [Browser Extensions](#browser-extensions) (7 entries)
 3. [Android Apps](#android-apps) (8 entries)
 4. [Websites](#websites) (4 entries)
 
 > Selection principle: the author recommends only broadly useful software, browser extensions, Android apps, and websites that suit many users. Highly specialized tools and websites serving narrow scenarios are outside this list.
 
 > Prefer official websites, app stores, or project repositories. When using proxies, downloaders, streaming tools, mods, Accessibility, ADB, Shizuku, root, system tuning, or digital-content services, follow local law, service terms, and content licenses, and back up important data before high-risk actions.
+
+> Paid software: some recommendations require a license. To try them first, use an authorized trial, free edition, or education discount. “Learning edition” here means licensed evaluation or study use, not an unauthorized cracked copy.
 
 ## Desktop Software
 
@@ -42,6 +44,16 @@ Bandicam is a commercial screen recorder focused on Windows desktop and game cap
 - **Advantages:** Easy to learn; strong hardware-encoding support; balances quality, performance, and file size through real-time compression.
 - **Website:** [bandicam.com](https://www.bandicam.com/)
 
+### Snipaste
+
+![Snipaste interface](assets/software/snipaste.jpg)
+
+Snipaste is a desktop snipping and pinning tool for collecting references, annotating issues, and comparing on-screen material.
+
+- **Features:** Region capture, pixel-precise selection, color picking, arrows and text annotations, and pinning images, text, or clipboard content as floating windows.
+- **Advantages:** Fast workflow; resizable, translucent pinned windows; free for personal use; Windows, macOS, and Linux editions are available. Check the license for business and advanced use.
+- **Website:** [snipaste.com](https://www.snipaste.com/)
+
 ### Typora
 
 ![Typora interface](assets/software/typora.png)
@@ -52,15 +64,26 @@ Typora is a Markdown editor built around a focused, single-pane live-preview exp
 - **Advantages:** Clean and distraction-free; intuitive editing of complex Markdown; polished CJK typography; excellent for notes and documentation.
 - **Website:** [typora.io](https://typora.io/)
 
-### Foxit PDF Reader
+### Easy PDF
 
-![Foxit PDF Reader interface](assets/software/foxit-pdf-reader.png)
+![Easy PDF interface](assets/software/easy-pdf.jpg)
 
-Foxit PDF Reader is a cross-platform PDF reader and annotation tool for everyday reading, review, form filling, and document signing.
+Easy PDF is a Windows PDF reader listed in Microsoft Store. Its publisher is MilesChing; it is not a Microsoft-developed application.
 
-- **Features:** PDF viewing and printing, highlights and comments, form filling, handwritten or digital signatures, sharing, and selected AI tools.
-- **Advantages:** Fast startup and rendering; more capable than a basic viewer; familiar Office-style interface; available on desktop, mobile, and web.
-- **Website:** [foxit.com/pdf-reader](https://www.foxit.com/pdf-reader/)
+- **Features:** PDF reading, full-text search, bookmarks, printing, form filling, highlights, underlines, strikethroughs, and ink annotations.
+- **Advantages:** Clean WinUI interface; optimized for smooth reading of large files; frequently used reading and markup tools in one place. Check the current Store listing for pricing and features.
+- **Website:** [Microsoft Store: Easy PDF](https://apps.microsoft.com/detail/9p02klsbznmn)
+
+### STranslate
+
+![Official STranslate interface](assets/software/stranslate.png)
+
+STranslate is an open-source Windows translation and OCR utility for quickly looking up foreign text or extracting words from images.
+
+- **Features:** Selection, screenshot, and clipboard translation; OCR; comparison across translation providers; hotkeys; and plugins.
+- **Advantages:** Opens quickly and stays out of the way; lets users choose translation services; lightweight interface; extensible recognition and translation features.
+- **Website:** [stranslate.zggsong.com](https://stranslate.zggsong.com/)
+- **GitHub:** [STranslate/STranslate](https://github.com/STranslate/STranslate)
 
 ### Serpent
 
@@ -117,6 +140,17 @@ The ChatGPT desktop app brings conversations, projects, and the Codex coding age
 - **Website:** [ChatGPT desktop app](https://learn.chatgpt.com/docs/app)
 - **GitHub:** [openai/codex](https://github.com/openai/codex) (open-source Codex CLI)
 
+### ZCode
+
+![ZCode interface](assets/software/zcode.png)
+
+ZCode is Z.ai's open-source AI coding workspace with desktop, browser, and terminal interfaces for understanding and changing code.
+
+- **Features:** Runs coding agents in projects, browses and edits code, uses terminal tools, and manages workflows from a desktop app, web interface, or CLI.
+- **Advantages:** Multiple interfaces for one coding workflow; publicly available project and agent-runtime source; suitable for developers who want a customizable AI coding environment.
+- **Website:** [zcode.z.ai](https://zcode.z.ai/)
+- **GitHub:** [zai-org/ZCode](https://github.com/zai-org/ZCode)
+
 ### Geek Uninstaller
 
 ![Geek Uninstaller interface](assets/software/geek-uninstaller.png)
@@ -126,6 +160,16 @@ Geek Uninstaller is a lightweight Windows utility for removing desktop programs,
 - **Features:** Standard uninstall, leftover scanning, forced removal, registry/install-folder access, and software-list export.
 - **Advantages:** Portable single-file application; starts and scans quickly; more convenient than the built-in Windows list for troublesome software.
 - **Website:** [geekuninstaller.com](https://geekuninstaller.com/)
+
+### HiBit Uninstaller
+
+![HiBit Uninstaller interface](assets/software/hibit-uninstaller.jpg)
+
+HiBit Uninstaller is a Windows software removal and maintenance utility for uninstalling programs and cleaning up leftovers.
+
+- **Features:** Standard, batch, and forced uninstallation; leftover file and registry scans; startup, Store app, and browser-extension management.
+- **Advantages:** Combines removal and maintenance tasks in one interface; portable option available; useful for difficult-to-remove applications.
+- **Website:** [HiBit official website](https://www.hibitsoft.ir/Uninstaller.html)
 
 ### DeskBox
 
@@ -137,6 +181,17 @@ DeskBox is a free, open-source Windows desktop organizer that uses native-feelin
 - **Advantages:** Keeps files in normal folders; fits the Windows 10/11 visual style; local-first; supports x64 and ARM64.
 - **Website:** [deskbox.fun](https://deskbox.fun/)
 - **GitHub:** [Tianyu199509/DeskBox](https://github.com/Tianyu199509/DeskBox)
+
+### TranslucentTB
+
+![TranslucentTB effect](assets/software/translucenttb.png)
+
+TranslucentTB is an open-source Windows taskbar customization tool that can make the taskbar clear, translucent, or acrylic-style.
+
+- **Features:** Adjusts taskbar colors and transparency, with different appearances for open or maximized windows, the Start menu, and Search.
+- **Advantages:** Lightweight and low resource use; per-state appearance rules; supports Windows 10 and 11.
+- **Website:** [TranslucentTB official website](https://translucenttb.github.io/)
+- **GitHub:** [TranslucentTB/TranslucentTB](https://github.com/TranslucentTB/TranslucentTB)
 
 ### Escrcpy
 
@@ -158,6 +213,17 @@ Everything is a local filename search utility for Windows that builds a fast ind
 - **Features:** Real-time filename search, filtering and sorting, advanced query syntax, regular expressions, bookmarks, and result export.
 - **Advantages:** Extremely fast indexing and results; small installer; low resource usage; ideal for disks containing very large numbers of files.
 - **Website:** [voidtools.com](https://www.voidtools.com/)
+
+### QuickLook
+
+![QuickLook interface](assets/software/quicklook.png)
+
+QuickLook is QL-Win's open-source file-preview tool for Windows: select a file in Explorer and press Space to inspect it immediately.
+
+- **Features:** Previews images, video, audio, PDFs, and text; plugins extend format support; keyboard shortcuts open and close the preview window.
+- **Advantages:** Inspect files without launching their full applications; familiar macOS-style Quick Look workflow; broad plugin ecosystem.
+- **Website:** [QuickLook official website](https://quicklookapp.vercel.app/)
+- **GitHub:** [QL-Win/QuickLook](https://github.com/QL-Win/QuickLook)
 
 ### PowerToys
 
@@ -182,13 +248,15 @@ WizTree is a Windows disk-space analyzer designed to quickly identify the files 
 
 ### Huorong Internet Security
 
-![Huorong Internet Security interface](assets/software/huorong.png)
+![Official Huorong 6.0 interface](assets/software/huorong.png)
 
 Huorong is a Windows endpoint-security application combining malware protection, network defenses, and useful system-management tools.
 
 - **Features:** Malware scanning, real-time protection, firewall, vulnerability fixes, startup management, junk cleanup, and pop-up blocking.
 - **Advantages:** Clean interface; relatively quiet during daily use; combines security and maintenance; offers detailed protection and rule settings.
 - **Website:** [huorong.cn](https://www.huorong.cn/)
+
+> Image source: [Huorong's official 6.0 product guide](https://www.huorong.cn/document/info/productions/1655).
 
 ### DeepSeek Harness
 
@@ -317,7 +385,7 @@ Lossless Scaling is a Windows scaling and frame-generation utility distributed t
 
 ## Browser Extensions
 
-This section covers ten practical extensions for Chrome, Edge, and other Chromium-based browsers.
+This section covers seven practical extensions for Chrome, Edge, and other Chromium-based browsers.
 
 > Before installing, verify the publisher, permissions, and privacy notice, and prefer the official store or project repository. Download video only when you created it, have permission, or the platform allows it; do not bypass membership, payment, or regional restrictions.
 
@@ -397,41 +465,6 @@ IDM Integration Module is Internet Download Manager's official browser extension
 - **Install:** [Chrome Web Store](https://chromewebstore.google.com/detail/idm-integration-module/ngpampappnmepgilojfohadhhmbhlaek) · [Official setup guide](https://www.internetdownloadmanager.com/register/new_faq/chrome_extension.html)
 
 > Install Internet Download Manager first. Follow IDM's official setup page to the store so that you do not install an imitation extension.
-
-> Bilibili selection guide: choose Bilibili Evolved for broad player and page customization; try bilibili Pro for episode ranges and download queues; consider Download Video Helper for a lighter open-source option that also supports Douyin. None of these tools grants access to content you were not already authorized to view.
-
-### Bilibili Evolved
-
-![Bilibili Evolved project page](assets/extensions/bilibili-evolved.png)
-
-Bilibili Evolved is a modular Bilibili enhancement userscript whose download features are only one part of a broader toolkit. It requires a userscript manager such as Tampermonkey.
-
-- **Features:** Customizes the player and page layout; downloads video, audio, covers, or subtitles; adds shortcuts, dark mode, feed, and comment enhancements.
-- **Advantages:** Broad scope; components can be enabled as needed; flexible configuration; open source with substantial documentation and community resources.
-- **Install:** [Project documentation](https://bilibili-evolved-doc.vercel.app/)
-- **GitHub:** [the1812/Bilibili-Evolved](https://github.com/the1812/Bilibili-Evolved)
-
-### bilibili Pro
-
-![bilibili Pro project page](assets/extensions/bilibili-pro.png)
-
-bilibili Pro is an open-source Manifest V3 browser extension focused on downloads and playback assistance on Bilibili video pages.
-
-- **Features:** Downloads the current episode, all episodes, or a selected range; manages a queue with pause, resume, and cancel; adds frame stepping, GIF creation, and screenshots.
-- **Advantages:** Fine-grained episode selection; clear task states; local media processing; explicitly does not bypass paid, membership, or regional access restrictions.
-- **Install:** [GitHub project and setup guide](https://github.com/dt12e0/bilibili-Pro)
-- **GitHub:** [dt12e0/bilibili-Pro](https://github.com/dt12e0/bilibili-Pro)
-
-### Download Video Helper
-
-![Download Video Helper project page](assets/extensions/download-video-helper.png)
-
-Download Video Helper is an open-source Manifest V3 extension for everyday video saving and link-copying on Bilibili and Douyin.
-
-- **Features:** Detects and downloads video resources, locally combines Bilibili DASH audio and video streams, and helps copy or share video links.
-- **Advantages:** Public source code; local processing without uploading video to a third-party server; covers both Bilibili and Douyin; clear installation instructions.
-- **Install:** [GitHub project and setup guide](https://github.com/GGBond-8080/copyvideo)
-- **GitHub:** [GGBond-8080/copyvideo](https://github.com/GGBond-8080/copyvideo)
 
 ## Android Apps
 

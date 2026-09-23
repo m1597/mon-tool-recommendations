@@ -1,0 +1,939 @@
+\documentclass[lang=cn,newtx,10pt,scheme=chinese,color=blue,titlestyle=hang,openany]{elegantbook}
+\title{MON 常用工具推荐}
+\subtitle{电脑软件、浏览器插件、安卓软件与网站}
+\author{MON}
+\date{2026 年 9 月}
+\version{1.0}
+\usepackage{needspace}
+\usepackage{tikz}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\hypersetup{pdftitle={MON 常用工具完整推荐},pdfauthor={MON},pdfsubject={电脑软件、浏览器插件、安卓软件与网站的功能、优点和使用入口},colorlinks=true,linkcolor=structurecolor,urlcolor=structurecolor}
+\urlstyle{same}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{0.18em}
+\newtcolorbox{toolinfo}{enhanced,colback=structurecolor!3,colframe=structurecolor!40,boxrule=0.45pt,arc=1.2mm,left=2mm,right=2mm,top=1.2mm,bottom=1.2mm,before skip=0.4em,after skip=0.4em}
+\begin{document}
+\hypersetup{pageanchor=false}
+\begin{titlepage}
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture,overlay]
+\clip (current page.south west) rectangle (current page.north east);
+\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth]{../assets/cover/mon-tools-cover.jpg}};
+\fill[black,opacity=0.72] (current page.south west) rectangle ([yshift=5.25cm]current page.south east);
+\node[anchor=west,text=white,font=\fontsize{25}{31}\selectfont\bfseries] at ([xshift=1.55cm,yshift=3.25cm]current page.south west) {MON 常用工具推荐};
+\node[anchor=west,text=white,font=\fontsize{10.5}{14}\selectfont] at ([xshift=1.58cm,yshift=2.35cm]current page.south west) {电脑软件 \textperiodcentered\ 浏览器插件 \textperiodcentered\ 安卓软件 \textperiodcentered\ 网站};
+\node[anchor=west,text=white!78,font=\fontsize{7.2}{10}\selectfont] at ([xshift=1.58cm,yshift=1.35cm]current page.south west) {封面图片由用户提供，原图署名信息保留};
+\end{tikzpicture}
+\null
+\end{titlepage}
+\hypersetup{pageanchor=true}
+\frontmatter
+\thispagestyle{plain}
+\begin{center}{\Huge\bfseries\color{structurecolor}目录}\end{center}
+\vspace{0.2em}
+\begingroup\fontsize{7.2}{8.45}\selectfont\setlength{\parskip}{0pt}\sloppy
+\par\noindent\textcolor{structurecolor}{\bfseries 电脑软件（34 项）}\par
+\noindent\hyperlink{entry-001}{\textbf{01\quad OBS Studio}}\quad --\quad 录屏、直播与场景制作\par
+\noindent\hyperlink{entry-002}{\textbf{02\quad Bandicam}}\quad --\quad Windows 屏幕与游戏录制\par
+\noindent\hyperlink{entry-003}{\textbf{03\quad Snipaste}}\quad --\quad 截图、贴图与标注\par
+\noindent\hyperlink{entry-004}{\textbf{04\quad Typora}}\quad --\quad Markdown 写作与排版\par
+\noindent\hyperlink{entry-005}{\textbf{05\quad Easy PDF}}\quad --\quad PDF 阅读与批注\par
+\noindent\hyperlink{entry-006}{\textbf{06\quad STranslate}}\quad --\quad 划词翻译与 OCR\par
+\noindent\hyperlink{entry-007}{\textbf{07\quad Serpent}}\quad --\quad 数字素材管理\par
+\noindent\hyperlink{entry-008}{\textbf{08\quad draw.io（diagrams.net）}}\quad --\quad 流程图与架构图绘制\par
+\noindent\hyperlink{entry-009}{\textbf{09\quad Watt Toolkit}}\quad --\quad Steam 等游戏平台工具箱\par
+\noindent\hyperlink{entry-010}{\textbf{10\quad CC Switch}}\quad --\quad AI 编程客户端配置切换\par
+\noindent\hyperlink{entry-011}{\textbf{11\quad ChatGPT（Codex）}}\quad --\quad AI 对话、编程与任务执行\par
+\noindent\hyperlink{entry-012}{\textbf{12\quad ZCode}}\quad --\quad AI 编程工作台\par
+\noindent\hyperlink{entry-013}{\textbf{13\quad Geek Uninstaller}}\quad --\quad 软件卸载与残留清理\par
+\noindent\hyperlink{entry-014}{\textbf{14\quad HiBit Uninstaller}}\quad --\quad 批量卸载与残留清理\par
+\noindent\hyperlink{entry-015}{\textbf{15\quad DeskBox}}\quad --\quad Windows 桌面整理\par
+\noindent\hyperlink{entry-016}{\textbf{16\quad TranslucentTB}}\quad --\quad 任务栏透明与外观定制\par
+\noindent\hyperlink{entry-017}{\textbf{17\quad Escrcpy}}\quad --\quad 电脑投屏与控制安卓设备\par
+\noindent\hyperlink{entry-018}{\textbf{18\quad Everything}}\quad --\quad Windows 文件快速搜索\par
+\noindent\hyperlink{entry-019}{\textbf{19\quad QuickLook}}\quad --\quad 空格键快速预览文件\par
+\noindent\hyperlink{entry-020}{\textbf{20\quad PowerToys}}\quad --\quad Windows 效率增强工具集\par
+\noindent\hyperlink{entry-021}{\textbf{21\quad WizTree}}\quad --\quad 磁盘空间分析\par
+\noindent\hyperlink{entry-022}{\textbf{22\quad 火绒安全软件}}\quad --\quad 恶意程序防护与系统工具\par
+\noindent\hyperlink{entry-023}{\textbf{23\quad DeepSeek Harness}}\quad --\quad AI 编程智能体运行环境\par
+\noindent\hyperlink{entry-024}{\textbf{24\quad Clash Verge Rev}}\quad --\quad 跨平台代理与配置管理\par
+\noindent\hyperlink{entry-025}{\textbf{25\quad Neat Download Manager}}\quad --\quad 轻量多线程下载管理\par
+\noindent\hyperlink{entry-026}{\textbf{26\quad Internet Download Manager}}\quad --\quad 浏览器下载接管与加速\par
+\noindent\hyperlink{entry-027}{\textbf{27\quad qBittorrent}}\quad --\quad 开源 BT 下载\par
+\noindent\hyperlink{entry-028}{\textbf{28\quad SakuraFrp 启动器}}\quad --\quad 内网穿透与端口映射\par
+\noindent\hyperlink{entry-029}{\textbf{29\quad foobar2000}}\quad --\quad 本地音乐播放与曲库管理\par
+\noindent\hyperlink{entry-030}{\textbf{30\quad Honeyview}}\quad --\quad 图片与漫画快速浏览\par
+\noindent\hyperlink{entry-031}{\textbf{31\quad PotPlayer（64 位）}}\quad --\quad 本地与网络音视频播放\par
+\noindent\hyperlink{entry-032}{\textbf{32\quad Spotify}}\quad --\quad 音乐与播客流媒体\par
+\noindent\hyperlink{entry-033}{\textbf{33\quad Kazumi}}\quad --\quad 规则驱动的番剧观看\par
+\noindent\hyperlink{entry-034}{\textbf{34\quad Lossless Scaling}}\quad --\quad 游戏缩放与帧生成\par
+\vspace{0.35em}
+\par\noindent\textcolor{structurecolor}{\bfseries 浏览器插件（7 项）}\par
+\noindent\hyperlink{entry-035}{\textbf{35\quad AdGuard 广告拦截器}}\quad --\quad 广告与跟踪器过滤\par
+\noindent\hyperlink{entry-036}{\textbf{36\quad 篡改猴（Tampermonkey）}}\quad --\quad 用户脚本管理与运行\par
+\noindent\hyperlink{entry-037}{\textbf{37\quad 青柠起始页}}\quad --\quad 浏览器新标签页与快捷入口\par
+\noindent\hyperlink{entry-038}{\textbf{38\quad 浮图秀（PhotoShow）}}\quad --\quad 悬停预览网页图片\par
+\noindent\hyperlink{entry-039}{\textbf{39\quad 扩展管理器（Extension Manager）}}\quad --\quad 浏览器扩展集中管理\par
+\noindent\hyperlink{entry-040}{\textbf{40\quad NeatDownloadManager Extension}}\quad --\quad 浏览器下载发送到 NDM\par
+\noindent\hyperlink{entry-041}{\textbf{41\quad IDM Integration Module}}\quad --\quad 浏览器下载发送到 IDM\par
+\vspace{0.35em}
+\par\noindent\textcolor{structurecolor}{\bfseries 安卓软件（8 项）}\par
+\noindent\hyperlink{entry-042}{\textbf{42\quad LocalSend}}\quad --\quad 局域网跨平台文件传输\par
+\noindent\hyperlink{entry-043}{\textbf{43\quad MT 管理器}}\quad --\quad 文件管理与 APK 分析\par
+\noindent\hyperlink{entry-044}{\textbf{44\quad Via 浏览器}}\quad --\quad 轻量移动浏览器\par
+\noindent\hyperlink{entry-045}{\textbf{45\quad LX Music（洛雪音乐）}}\quad --\quad 跨平台音乐播放与歌单管理\par
+\noindent\hyperlink{entry-046}{\textbf{46\quad Shizuku}}\quad --\quad ADB 或 Root 权限桥接\par
+\noindent\hyperlink{entry-047}{\textbf{47\quad GKD}}\quad --\quad 基于规则的界面自动操作\par
+\noindent\hyperlink{entry-048}{\textbf{48\quad 清浊}}\quad --\quad 安卓存储清理\par
+\noindent\hyperlink{entry-049}{\textbf{49\quad Scene}}\quad --\quad 安卓性能监控与调优\par
+\vspace{0.35em}
+\par\noindent\textcolor{structurecolor}{\bfseries 网站（4 项）}\par
+\noindent\hyperlink{entry-050}{\textbf{50\quad Nexus Mods}}\quad --\quad 游戏模组发现与管理\par
+\noindent\hyperlink{entry-051}{\textbf{51\quad GameBanana}}\quad --\quad 游戏模组与创作社区\par
+\noindent\hyperlink{entry-052}{\textbf{52\quad GitHub}}\quad --\quad 代码托管、协作与软件发布\par
+\noindent\hyperlink{entry-053}{\textbf{53\quad Z-Library（谨慎使用）}}\quad --\quad 电子书与文章元数据检索\par
+\vspace{0.35em}
+\vspace{0.35em}
+\noindent 点击名称可跳转到对应条目。笔者只推荐应用较为广泛、适合多数用户的项目；高度专门化、仅服务少数场景的软件与网站不纳入本清单。部分软件收费，请使用官方试用、免费或教育版本，不建议未授权破解版本。
+\endgroup
+\clearpage
+\mainmatter
+\chapter{电脑软件}
+\Needspace{5\baselineskip}
+\hypertarget{entry-001}{}\section{OBS Studio}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/obs-studio.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+OBS Studio 是一款免费、开源、跨平台的录屏与直播软件，适合游戏直播、课程录制、会议演示和多机位内容制作。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] 场景与来源组合、窗口/屏幕/游戏采集、摄像头与音频混流、直播、本地录制、滤镜、转场和插件扩展。
+\item[优点：] 免费无水印；配置自由度高；支持 Windows、macOS 和 Linux；社区与插件生态成熟。
+\item[官网：] \href{https://obsproject.com/}{obsproject.com}
+\item[GitHub：] \href{https://github.com/obsproject/obs-studio}{obsproject/obs-studio}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-002}{}\section{Bandicam}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/bandicam.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+Bandicam 是偏重 Windows 游戏和桌面录制的商业录屏工具，适合希望快速得到高质量成片的用户。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] 屏幕区域、游戏、摄像头和外接设备录制，麦克风混音、实时绘制、鼠标效果、定时录制和截图。
+\item[优点：] 上手门槛低；硬件编码支持完善；录制时即可压缩视频，能较好地兼顾画质、性能和文件体积。
+\item[官网：] \href{https://www.bandicam.com/}{bandicam.com}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-003}{}\section{Snipaste}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/snipaste.jpg}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+Snipaste 是一款以截图和贴图为核心的桌面工具，适合整理参考资料、标注问题和临时对照内容。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] 区域截图、像素级选区、取色、箭头与文字标注，以及将图片、文字或剪贴板内容贴为置顶浮窗。
+\item[优点：] 操作快捷；贴图可调整大小与透明度；个人使用免费；提供 Windows、macOS 和 Linux 版本，商用及高级功能请核对许可。
+\item[官网：] \href{https://www.snipaste.com/}{snipaste.com}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-004}{}\section{Typora}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/typora.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+Typora 是一款专注写作体验的 Markdown 编辑器，用单窗口实时渲染代替传统的“源码 + 预览”双栏界面。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] Markdown 实时预览、表格、代码块、数学公式、Mermaid 图表、大纲、文件树、主题以及多格式导出。
+\item[优点：] 界面干净、所见即所得；中文排版体验好；复杂 Markdown 元素编辑直观。
+\item[官网：] \href{https://typora.io/}{typora.io}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-005}{}\section{Easy PDF}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/easy-pdf.jpg}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+Easy PDF 是 Microsoft Store 上架的 Windows PDF 阅读应用，开发者为 MilesChing，并非微软自行开发的软件。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] PDF 阅读、全文搜索、书签、打印、表单填写，以及高亮、下划线、删除线和手写批注。
+\item[优点：] WinUI 界面简洁；针对大文件阅读和流畅滚动优化；常用阅读与标注功能集中。具体收费和功能以商店当前页面为准。
+\item[官网：] \href{https://apps.microsoft.com/detail/9p02klsbznmn}{Microsoft Store：Easy PDF}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-006}{}\section{STranslate}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/stranslate.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+STranslate 是面向 Windows 的开源翻译与 OCR 工具，适合在阅读外文资料时快速查词、翻译或提取图片文字。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] 划词、截图和剪贴板翻译，OCR 文字识别，多翻译源对比、快捷键和插件扩展。
+\item[优点：] 即开即用、用完即走；可自选翻译服务；界面轻巧；支持通过插件扩展识别与翻译能力。
+\item[官网：] \href{https://stranslate.zggsong.com/}{stranslate.zggsong.com}
+\item[GitHub：] \href{https://github.com/STranslate/STranslate}{STranslate/STranslate}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-007}{}\section{Serpent}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/serpent.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+Serpent 是面向游戏美术、影视后期和平面/动态图形设计师的开源跨平台数字资产管理软件。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] 管理图像、视频、音频、3D 模型和文本资产，支持标签、评分、描述、合集、快速筛选、AI 分析、WebDAV 同步、插件、脚本与 MCP 控制。
+\item[优点：] 能在一个本地资料库中整理多种创作素材；搜索和预览直观；可打开 Eagle、Billfish 资源库；自动化与扩展能力丰富。
+\item[官网：] \href{https://serpent.dolag.work/}{serpent.dolag.work}
+\item[GitHub：] \href{https://github.com/dolag233/Serpent}{dolag233/Serpent}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-008}{}\section{draw.io（diagrams.net）}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/drawio.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+draw.io（diagrams.net）是一款免费、开源的流程图和图表绘制工具，可在网页中使用，也有跨平台桌面版。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] 绘制流程图、架构图、网络拓扑、UML、思维导图和组织结构图，支持模板、图形库、图层、连接线以及 PNG、SVG、PDF 等格式导入导出。
+\item[优点：] 免费且无需注册即可使用；图形库丰富；文件可保存在本地或常见云盘；桌面版可离线工作。
+\item[官网：] \href{https://www.drawio.com/}{drawio.com}
+\item[GitHub：] \href{https://github.com/jgraph/drawio-desktop}{jgraph/drawio-desktop}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-009}{}\section{Watt Toolkit}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/watt-toolkit.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+Watt Toolkit（原 Steam++）是一款免费、开源、跨平台的多功能游戏工具箱，主要服务于 Steam 等游戏平台用户。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] 网络加速、Steam 账号切换、本地令牌管理、游戏库存与成就管理、ASF 集成以及常用游戏平台工具。
+\item[优点：] 常用 Steam 辅助能力集中在一个应用中；界面适合中文用户；支持 Windows、macOS、Linux 和移动端；社区持续维护。
+\item[官网：] \href{https://steampp.net/}{steampp.net}
+\item[GitHub：] \href{https://github.com/BeyondDimension/SteamTools}{BeyondDimension/SteamTools}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-010}{}\section{CC Switch}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/cc-switch.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+CC Switch 是开源的跨平台 AI 编程工具配置管理器，可集中管理 Claude Code、Codex、Gemini CLI、OpenCode 等客户端的服务商和模型配置。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] 添加与切换服务商、管理 API 地址与模型、同步 MCP 配置、管理提示词和技能，并支持配置导入导出与备份。
+\item[优点：] 免去手动编辑多个配置文件；一个界面覆盖多种 AI 编程客户端；切换快速；支持 Windows、macOS 和 Linux。
+\item[官网：] \href{https://ccswitch.io/}{ccswitch.io}
+\item[GitHub：] \href{https://github.com/Hortus-Edenensis/cc-switch}{Hortus-Edenensis/cc-switch}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-011}{}\section{ChatGPT（Codex）}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/chatgpt-codex.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+ChatGPT 桌面应用把对话、项目和 Codex 编程智能体放在同一个工作空间中，适合处理代码、文档和长时间运行的任务。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] 读取和修改项目文件、运行命令与测试、浏览网页、操作受支持的桌面工具、生成文档和图像、并行处理项目以及安排定时任务。
+\item[优点：] 可从需求直接推进到可验证的成果；能保留项目上下文；内置 Git 工作流和审查能力；桌面端便于集中查看任务与产物。
+\item[官网：] \href{https://learn.chatgpt.com/docs/app}{ChatGPT 桌面应用}
+\item[GitHub：] \href{https://github.com/openai/codex}{openai/codex}（开源 Codex CLI）
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-012}{}\section{ZCode}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/zcode.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+ZCode 是智谱 Z.ai 的开源 AI 编程工作台，提供桌面、浏览器和终端入口，面向代码理解、修改与任务协作。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] 在项目中运行编程 Agent、浏览和修改代码、使用终端工具，并通过桌面端、Web 界面或 CLI 管理工作流。
+\item[优点：] 多种入口共用同一编程工作流；项目和 Agent 运行时源码公开；适合希望自定义 AI 编程环境的开发者。
+\item[官网：] \href{https://zcode.z.ai/}{zcode.z.ai}
+\item[GitHub：] \href{https://github.com/zai-org/ZCode}{zai-org/ZCode}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-013}{}\section{Geek Uninstaller}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/geek-uninstaller.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+Geek Uninstaller 是一款轻量的 Windows 软件卸载工具，主要用于移除普通程序、商店应用和残留项目。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] 常规卸载、残留扫描、强制删除损坏的卸载项、注册表/安装目录定位和软件列表导出。
+\item[优点：] 单文件便携、无需安装；启动和扫描速度快；比系统自带入口更方便处理残留和异常条目。
+\item[官网：] \href{https://geekuninstaller.com/}{geekuninstaller.com}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-014}{}\section{HiBit Uninstaller}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/hibit-uninstaller.jpg}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+HiBit Uninstaller 是 Windows 软件卸载和维护工具，适合批量清理程序及其卸载后的残留。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] 常规、批量与强制卸载，扫描残留文件和注册表项，并管理启动项、商店应用与浏览器扩展等。
+\item[优点：] 将多种卸载和维护操作放在同一界面；支持便携使用；处理难卸载的软件较方便。
+\item[官网：] \href{https://www.hibitsoft.ir/Uninstaller.html}{HiBit 官方网站}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-015}{}\section{DeskBox}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/deskbox.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+DeskBox 是一款免费、开源的 Windows 桌面整理工具，用原生风格小组件管理真实文件夹和常用信息。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] 桌面文件分区与自动整理、文件夹映射、文件堆叠、待办事项、快速笔记、搜索、天气和音乐控制。
+\item[优点：] 文件仍保存在普通文件夹中；WinUI 3 界面与 Windows 风格协调；本地优先；支持 x64 与 ARM64。
+\item[官网：] \href{https://deskbox.fun/}{deskbox.fun}
+\item[GitHub：] \href{https://github.com/Tianyu199509/DeskBox}{Tianyu199509/DeskBox}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-016}{}\section{TranslucentTB}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/translucenttb.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+TranslucentTB 是开源的 Windows 任务栏外观工具，能让任务栏呈现透明、半透明或亚克力效果。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] 调整任务栏颜色与透明度，并根据桌面窗口、最大化窗口、开始菜单或搜索界面切换不同外观。
+\item[优点：] 体积轻、资源占用低；外观规则可按状态细调；支持 Windows 10 和 11。
+\item[官网：] \href{https://translucenttb.github.io/}{TranslucentTB 官方网站}
+\item[GitHub：] \href{https://github.com/TranslucentTB/TranslucentTB}{TranslucentTB/TranslucentTB}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-017}{}\section{Escrcpy}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/escrcpy.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+Escrcpy 是基于 scrcpy 的图形化 Android 设备管理工具，让用户通过电脑显示并控制手机。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] USB 或无线 ADB 连接、低延迟投屏与控制、录屏和截图、多设备管理、文件/APK 操作、按键映射和自动化。
+\item[优点：] 将 scrcpy 的高性能能力包装成直观界面；跨平台；无需 Root；适合演示、测试和多设备管理。
+\item[官网：] \href{https://github.com/viarotel-org/escrcpy}{项目主页}
+\item[GitHub：] \href{https://github.com/viarotel-org/escrcpy}{viarotel-org/escrcpy}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-018}{}\section{Everything}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/everything.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+Everything 是 Windows 本地文件名搜索工具，通过快速建立索引实现近乎即时的文件和文件夹查找。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] 文件名实时搜索、过滤与排序、高级搜索语法、正则表达式、书签和结果导出。
+\item[优点：] 索引建立快；搜索响应几乎即时；安装包小、资源占用低；很适合文件数量庞大的磁盘。
+\item[官网：] \href{https://www.voidtools.com/}{voidtools.com}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-019}{}\section{QuickLook}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/quicklook.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+QuickLook 是 QL-Win 开发的开源 Windows 文件预览工具，在资源管理器中选中文件后按空格即可快速查看内容。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] 预览图片、视频、音频、PDF 和文本等文件；使用插件扩展格式支持；通过键盘快速开关预览窗。
+\item[优点：] 不必打开完整应用即可判断文件内容；操作接近 macOS 的“快速查看”；插件生态丰富。
+\item[官网：] \href{https://quicklookapp.vercel.app/}{QuickLook 官方网站}
+\item[GitHub：] \href{https://github.com/QL-Win/QuickLook}{QL-Win/QuickLook}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-020}{}\section{PowerToys}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/powertoys.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+Microsoft PowerToys 是微软维护的开源 Windows 增强工具合集，为系统补充大量效率功能。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] FancyZones 窗口布局、快速启动、键盘映射、批量重命名、颜色拾取、文字提取、图片缩放和窗口置顶等。
+\item[优点：] 一个应用覆盖许多高频小需求；与 Windows 集成自然；模块可单独开关；由微软和社区持续维护。
+\item[官网：] \href{https://learn.microsoft.com/windows/powertoys/}{Microsoft Learn：PowerToys}
+\item[GitHub：] \href{https://github.com/microsoft/PowerToys}{microsoft/PowerToys}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-021}{}\section{WizTree}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/wiztree.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+WizTree 是 Windows 磁盘空间分析器，可以快速找出占用空间最大的文件和目录。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] 目录树和矩形树图、大小/数量排序、文件类型统计、搜索过滤、结果导出和清理辅助。
+\item[优点：] 扫描 NTFS 磁盘非常快；空间占用一目了然；有便携版；适合清理磁盘前快速定位大文件。
+\item[官网：] \href{https://diskanalyzer.com/}{diskanalyzer.com}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-022}{}\section{火绒安全软件}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/huorong.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+火绒安全软件是一款面向 Windows 的终端安全工具，提供恶意程序防护、网络防护和实用系统工具。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] 病毒与木马查杀、实时防护、网络防火墙、漏洞修复、启动项管理、垃圾清理和弹窗拦截。
+\item[优点：] 界面清爽；日常运行相对安静；安全防护与常用系统管理能力集中；规则选项较丰富。
+\item[官网：] \href{https://www.huorong.cn/}{huorong.cn}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-023}{}\section{DeepSeek Harness}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/deepseek-harness.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+DeepSeek Harness 是 DeepSeek 推出的本地优先、可扩展的开源 AI 编程智能体与 Agent 运行环境，目前处于开发者预览阶段。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] 代码读写、Shell 与工具调用、网页检索、技能、子智能体、沙箱、会话追踪和插件化能力组合。
+\item[优点：] “一切皆插件”的架构便于替换和扩展；运行轨迹可记录、恢复、分叉与回放；支持多种运行模式。
+\item[官网：] \href{https://www.deepseek.com/harness/}{deepseek.com/harness}
+\item[GitHub：] \href{https://github.com/deepseek-ai/deepseek-harness}{deepseek-ai/deepseek-harness}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-024}{}\section{Clash Verge Rev}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/clash-verge-rev.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+Clash Verge Rev 是基于 Mihomo 内核和 Tauri 的开源跨平台代理客户端，是原 Clash Verge 的社区延续版本。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] 订阅与配置管理、系统代理、TUN 模式、节点/规则编辑、配置合并与脚本增强、WebDAV 备份同步。
+\item[优点：] 支持 Windows、macOS 和 Linux；界面清晰；配置能力丰富；内置 Mihomo 并持续跟进社区功能。
+\item[官网：] \href{https://www.clashverge.dev/}{clashverge.dev}
+\item[GitHub：] \href{https://github.com/clash-verge-rev/clash-verge-rev}{clash-verge-rev/clash-verge-rev}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-025}{}\section{Neat Download Manager}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/neat-download-manager.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+Neat Download Manager 是面向 Windows 与 macOS 的免费下载管理器，强调轻量、多线程和浏览器接管。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] HTTP/HTTPS/FTP 下载、动态分段、暂停和断点续传、分类、限速、代理、浏览器扩展和 HLS 合并。
+\item[优点：] 安装包小；界面简洁；免费且跨平台；能利用可用带宽，并可恢复因断网或崩溃中断的任务。
+\item[官网：] \href{https://neatdownloadmanager.com/}{neatdownloadmanager.com}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-026}{}\section{Internet Download Manager}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/internet-download-manager.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+Internet Download Manager（IDM）是 Windows 上成熟的商业下载管理器，以浏览器集成和稳定的分段下载著称。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] 浏览器下载接管、动态文件分段、断点续传、批量任务、站点抓取、下载队列、计划任务和限速。
+\item[优点：] 浏览器兼容范围广；中断恢复能力强；队列和定时功能完整；各种下载场景的兼容性较好。
+\item[官网：] \href{https://www.internetdownloadmanager.com/}{internetdownloadmanager.com}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-027}{}\section{qBittorrent}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/qbittorrent.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+qBittorrent 是一款免费、开源、无广告的 BitTorrent 客户端，提供完整且跨平台的下载体验。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] Torrent 与磁力链接、DHT/PEX/LSD、RSS 自动下载、带宽计划、优先级、搜索、种子制作和 Web UI。
+\item[优点：] 免费无广告；主要桌面平台体验一致；资源占用合理；高级网络和任务控制选项齐全。
+\item[官网：] \href{https://www.qbittorrent.org/}{qbittorrent.org}
+\item[GitHub：] \href{https://github.com/qbittorrent/qBittorrent}{qbittorrent/qBittorrent}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-028}{}\section{SakuraFrp 启动器}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/sakurafrp.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+SakuraFrp 启动器是 SakuraFrp 内网穿透服务的客户端，可将内网游戏服务、网站或远程桌面映射到公网节点。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] 隧道创建与启停、TCP/UDP/HTTP(S) 转发、开机自启、日志、远程管理和多平台/容器部署。
+\item[优点：] 中文面板和文档友好；无需公网 IP 即可发布内网服务；节点选择和隧道管理集中。
+\item[官网：] \href{https://www.natfrp.com/}{natfrp.com}
+\item[GitHub：] \href{https://github.com/natfrp}{natfrp}（含文档和部分平台项目；Windows 2.x 启动器源码已归档，3.x 核心不再开源）
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-029}{}\section{foobar2000}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/foobar2000.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+foobar2000 是一款以音频播放、媒体库管理和高度可定制著称的播放器，特别适合本地音乐收藏用户。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] 主流音频格式、无缝播放、ReplayGain、标签编辑、CD 抓轨、格式转换、网络电台、DSP 和组件扩展。
+\item[优点：] 轻量稳定；对大型曲库和元数据管理友好；界面、快捷键和播放链可深度定制；插件生态丰富。
+\item[官网：] \href{https://www.foobar2000.org/}{foobar2000.org}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-030}{}\section{Honeyview}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/honeyview.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+Honeyview 是 Bandisoft 推出的轻量图片浏览器，擅长快速浏览普通图片、动图和压缩包内的漫画图片。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] 多格式看图、幻灯片、EXIF/GPS 信息、旋转与缩放、压缩包直接看图和漫画阅读模式。
+\item[优点：] 启动快、操作简单；无需解压即可连续看图；对漫画和批量图片浏览尤其方便。
+\item[官网：] \href{https://www.bandisoft.com/honeyview/}{Bandisoft Honeyview}（已结束开发，官方后继产品为 BandiView）
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-031}{}\section{PotPlayer（64 位）}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/potplayer.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+PotPlayer 是面向 Windows 的多媒体播放器，拥有广泛的格式支持和细致的播放参数设置。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] 本地/网络音视频、内置解码器、硬件加速、字幕同步、播放列表、画面与声音处理、截图/录制和 360° 视频。
+\item[优点：] 格式兼容性强；高分辨率播放效率好；字幕和滤镜调节丰富；既能开箱即用，也能深度配置。
+\item[官网：] \href{https://potplayer.daum.net/}{potplayer.daum.net}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-032}{}\section{Spotify}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/spotify.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+Spotify 是跨平台流媒体音频服务，提供音乐、播客和部分市场的有声书内容。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] 在线播放、歌单创建与协作、跨设备同步与控制、个性化推荐、Premium 离线下载和年度回顾。
+\item[优点：] 曲库覆盖广；推荐和歌单生态成熟；多种设备之间切换方便；社交分享体验完整。
+\item[官网：] \href{https://www.spotify.com/}{spotify.com}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-033}{}\section{Kazumi}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/kazumi.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+Kazumi 是一款基于自定义规则的开源番剧采集与在线观看应用，由用户自行导入规则连接内容来源。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] 番剧搜索与时间表、规则分享、多源播放、弹幕、追番、倍速、下载、DLNA 和 Anime4K 超分辨率。
+\item[优点：] 覆盖 Android、Windows、macOS、Linux 和 iOS；规则灵活；播放器功能完整；社区活跃。
+\item[官网：] \href{https://kazumi.app/}{kazumi.app}
+\item[GitHub：] \href{https://github.com/Predidit/Kazumi}{Predidit/Kazumi}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-034}{}\section{Lossless Scaling}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/software/lossless-scaling.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+Lossless Scaling 是通过 Steam 提供的 Windows 图像缩放与帧生成工具，可用于缺少原生升频或插帧的游戏和窗口化应用。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] LSFG 帧生成、LS1/FSR/NIS 缩放、整数缩放、Anime4K、游戏配置文件、自动触发和双 GPU 卸载。
+\item[优点：] 对老游戏、模拟器和锁帧游戏兼容性广；不要求游戏原生集成；可灵活平衡画质、负载与流畅度。
+\item[官网：] \href{https://store.steampowered.com/app/993090/Lossless\_Scaling/}{Steam：Lossless Scaling}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\chapter{浏览器插件}
+\Needspace{5\baselineskip}
+\hypertarget{entry-035}{}\section{AdGuard 广告拦截器}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/extensions/adguard.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+AdGuard 广告拦截器是一款跨浏览器的内容过滤扩展，可减少网页广告、跟踪器和恶意页面干扰。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] 屏蔽横幅、弹窗和视频广告，阻止跟踪脚本，提供反钓鱼保护、元素拦截、过滤日志和自定义规则。
+\item[优点：] 默认规则开箱即用；可按网站临时停用；过滤规则和隐私选项丰富；支持 Chrome、Edge、Firefox 等浏览器。
+\item[安装：] \href{https://chromewebstore.google.com/detail/adguard-adblocker/bgnkhhnnamicmpeenaelnjfhikgbkllg}{Chrome 应用商店} · \href{https://adguard.com/zh\_cn/adguard-browser-extension/overview.html}{官方网站}
+\item[GitHub：] \href{https://github.com/AdguardTeam/AdguardBrowserExtension}{AdguardTeam/AdguardBrowserExtension}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-036}{}\section{篡改猴（Tampermonkey）}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/extensions/tampermonkey.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+篡改猴是一款用户脚本管理器，让浏览器可以安装并运行针对特定网页的自定义脚本。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] 安装、编辑、启停和更新用户脚本，按网址匹配运行规则，管理脚本权限、存储、备份与同步。
+\item[优点：] 用户脚本生态庞大；脚本管理集中；编辑器和更新机制完善；可用于给常用网站补充个性化功能。
+\item[安装：] \href{https://www.tampermonkey.net/}{官方网站与浏览器安装入口}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-037}{}\section{青柠起始页}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/extensions/lime-start.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+青柠起始页是一款简洁的中文浏览器新标签页扩展，把搜索、快捷入口和背景美化放在同一页面。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] 多搜索引擎、网站快捷方式与文件夹、便签、静态或动态壁纸、必应每日壁纸和深色模式。
+\item[优点：] 页面清爽、没有多余资讯流；自定义选项丰富；常用网站入口直观；适合替换浏览器默认新标签页。
+\item[安装：] \href{https://chromewebstore.google.com/detail/aajmeahnoefldipnjgodkobfdcpmapno}{Chrome 应用商店} · \href{https://limestart.cn/}{官方网站}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-038}{}\section{浮图秀（PhotoShow）}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/extensions/photoshow.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+浮图秀可以在鼠标悬停于网页缩略图时弹出高清预览，适合快速查看图片而不必逐个打开详情页。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] 悬停查看大图，保存、复制或在新标签页打开图片，并支持旋转、翻转等快捷操作及大量常见网站。
+\item[优点：] 减少反复点开和返回；预览速度快；快捷键操作顺手；支持的网站范围广。
+\item[安装：] \href{https://chromewebstore.google.com/detail/浮图秀/mgpdnhlllbpncjpgokgfogidhoegebod}{Chrome 应用商店}
+\item[GitHub：] \href{https://github.com/Mr-VincentW/PhotoShow}{Mr-VincentW/PhotoShow}（历史源码仓库；Manifest V3 迁移后的商店版本仍在维护，但仓库不再同步更新）
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-039}{}\section{扩展管理器（Extension Manager）}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/extensions/extension-manager.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+Extension Manager 用一个弹出面板集中管理已经安装的浏览器扩展，适合扩展数量较多的用户。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] 搜索、启用和停用扩展，创建分组和批量操作，按网址、浏览器配置、系统或时间编写自动开关规则，并支持扩展清单导入导出。
+\item[优点：] 不必反复进入浏览器扩展页面；自动规则适合工作、娱乐等不同场景；迁移扩展方便；开源且不收集用户隐私数据。
+\item[安装：] \href{https://chromewebstore.google.com/detail/extension-manager/efajbgpnlnobnkgdcgcnclngeolnmggp}{Chrome 应用商店} · \href{https://ext.jgrass.cc/}{官方文档}
+\item[GitHub：] \href{https://github.com/JasonGrass/auto-extension-manager}{JasonGrass/auto-extension-manager}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-040}{}\section{NeatDownloadManager Extension}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/extensions/neat-download-manager-extension.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+NeatDownloadManager Extension 是 Neat Download Manager 桌面程序的浏览器连接组件，用来把网页下载交给桌面下载器处理。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] 捕获浏览器下载链接，将任务发送到 Neat Download Manager，并协助识别网页中的音视频资源。
+\item[优点：] 与桌面端的多线程、断点续传和队列功能衔接自然；浏览器操作简单；适合已经使用 Neat Download Manager 的用户。
+\item[安装：] \href{https://chromewebstore.google.com/detail/neatdownloadmanager-exten/cpcifbdmkopohnnofedkjghjiclmhdah}{Chrome 应用商店} · \href{https://neatdownloadmanager.com/}{桌面程序官网}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-041}{}\section{IDM Integration Module}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/extensions/idm-integration-module.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+IDM Integration Module 是 Internet Download Manager 的官方浏览器集成扩展，负责把浏览器下载交给 IDM。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[功能：] 自动接管文件下载、调用 IDM 下载队列，并在受支持的网页媒体上显示下载面板。
+\item[优点：] 与 IDM 桌面端集成稳定；能利用 IDM 的分段下载、断点续传和计划任务；日常使用几乎不需要额外操作。
+\item[安装：] \href{https://chromewebstore.google.com/detail/idm-integration-module/ngpampappnmepgilojfohadhhmbhlaek}{Chrome 应用商店} · \href{https://www.internetdownloadmanager.com/register/new\_faq/chrome\_extension.html}{官方安装说明}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\chapter{安卓软件}
+\Needspace{5\baselineskip}
+\hypertarget{entry-042}{}\section{LocalSend}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/android/localsend.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+LocalSend 是一款免费、开源的局域网文件传输工具，可以在不同系统的设备之间直接发送文件、文件夹和文本，无需云盘账号。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[平台：] Android、iOS/iPadOS、Windows、macOS、Linux。
+\item[功能：] 自动发现同一局域网中的设备，发送文件、文件夹和文本，通过 HTTPS 加密传输，并可设置接收确认与 PIN 验证。
+\item[优点：] 跨平台覆盖完整；无需登录、互联网或第三方服务器；传输过程不压缩文件；界面简单。
+\item[官网/下载：] \href{https://localsend.org/}{localsend.org}
+\item[GitHub：] \href{https://github.com/localsend/localsend}{localsend/localsend}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-043}{}\section{MT 管理器}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/android/mt-manager.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+MT 管理器是一款面向 Android 高级用户的双窗口文件管理与 APK 分析工具，兼顾日常文件操作和开发、逆向学习场景。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[平台：] Android。
+\item[功能：] 双窗口文件管理、压缩与解压、文本与十六进制编辑、APK 查看和签名、Dex/Arsc/XML 分析、终端、网络存储及插件扩展。
+\item[优点：] 功能集中；双窗口复制移动效率高；对压缩包和 APK 的操作深入；用户手册完整且持续更新。
+\item[官网/下载：] \href{https://mt.cc/}{mt.cc}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-044}{}\section{Via 浏览器}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/android/via.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+Via 是一款强调轻量、速度和自定义的移动浏览器，适合不喜欢资讯流和臃肿功能的用户。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[平台：] Android、iOS。
+\item[功能：] 多搜索引擎、广告过滤、夜间模式、书签与设置同步、网页保存、翻译、桌面模式、用户脚本和首页自定义。
+\item[优点：] 安装体积小；启动和浏览速度快；界面克制；首页、工具栏和网站设置具有较高自定义度。
+\item[官网/下载：] \href{https://www.viayoo.com/}{viayoo.com} · \href{https://play.google.com/store/apps/details?id=mark.via.gp}{Google Play}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-045}{}\section{LX Music（洛雪音乐）}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/android/lx-music.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+LX Music 是免费、开源的跨平台音乐播放器与音乐查找工具，适合管理歌单、本地音乐和自定义音源。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[平台：] Android、Windows、macOS、Linux。
+\item[功能：] 音乐搜索与播放、歌单和收藏管理、歌词、桌面歌词、自定义音源，以及通过自建同步服务同步桌面端和移动端数据。
+\item[优点：] 免费、开源、无广告；桌面端与 Android 体验统一；界面清爽；自定义和同步能力丰富。
+\item[官网/下载：] \href{https://lxmusic.toside.cn/}{官方文档与下载说明}
+\item[GitHub：] \href{https://github.com/lyswhut/lx-music-desktop}{桌面版} · \href{https://github.com/lyswhut/lx-music-mobile}{移动版}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-046}{}\section{Shizuku}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/android/shizuku.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+Shizuku 是一个开源的 Android 权限桥接工具，让支持它的应用通过 ADB 或 Root 启动的服务调用部分系统 API。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[平台：] Android。
+\item[功能：] 通过无线调试、连接电脑执行 ADB，或 Root 启动服务；统一管理已授权应用；向兼容应用提供较高权限的系统接口。
+\item[优点：] 许多高级工具无需各自反复连接电脑；相比直接给所有应用 Root 权限更便于集中授权；开源且文档完善。
+\item[官网/下载：] \href{https://shizuku.rikka.app/}{shizuku.rikka.app}
+\item[GitHub：] \href{https://github.com/RikkaApps/Shizuku}{RikkaApps/Shizuku}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-047}{}\section{GKD}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/android/gkd.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+GKD 是一款开源的 Android 自定义屏幕点击工具，通过无障碍服务、选择器和订阅规则自动处理指定界面上的重复操作。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[平台：] Android。
+\item[功能：] 按应用和界面匹配节点，自动点击符合条件的控件，导入本地或远程规则订阅，并利用快照审查工具调试选择器。
+\item[优点：] 规则可审查、可分享、可按需启停；选择器比固定坐标更精确；适合跳过重复确认和简化固定流程。
+\item[官网/下载：] \href{https://gkd.li/}{gkd.li}
+\item[GitHub：] \href{https://github.com/gkd-kit/gkd}{gkd-kit/gkd}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-048}{}\section{清浊}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/android/qingzhuo.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+清浊是一款面向 Android 存储空间整理的清理工具，通过规则扫描常见缓存、日志和卸载残留。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[平台：] Android。
+\item[功能：] 一键清理、应用通用清理、卸载残留与 APK 安装包清理、重复文件扫描、存储分类分析和相册整理。
+\item[优点：] 扫描项目清楚；清理功能集中但不繁琐；能辅助定位普通文件管理器里不容易发现的空间占用。
+\item[官网/下载：] \href{https://app.mi.com/details?id=com.farplace.qingzhuo}{小米应用商店官方页面}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-049}{}\section{Scene}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/android/scene.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+Scene 是面向 Android 高级用户的系统监控与性能调节工具，可根据设备权限提供不同深度的功能。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[平台：] Android。
+\item[功能：] 查看 CPU、温度、功耗和帧率，配置应用场景与性能策略，并提供应用管理、屏幕参数、电池和系统辅助工具。
+\item[优点：] 监控数据集中；可针对不同应用切换策略；适合分析发热、耗电和掉帧问题；高级选项覆盖较广。
+\item[官网/下载：] \href{http://vtools.omarea.com/}{Scene 官方页面}
+\item[GitHub：] \href{https://github.com/helloklf/vtools}{helloklf/vtools}（公开代码主要对应较早版本，当前版本请以官方发布说明为准）
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\chapter{网站}
+\Needspace{5\baselineskip}
+\hypertarget{entry-050}{}\section{Nexus Mods}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/websites/nexus-mods.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+Nexus Mods 是覆盖大量单机游戏的模组分享与发现平台，适合寻找社区制作的玩法、画面、界面和便利性改造。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[用途：] 浏览、筛选、下载和管理游戏模组，查看作者说明、依赖项、版本兼容性、用户反馈与合集。
+\item[功能：] 游戏专区、分类与搜索、模组页面、图片和视频预览、评论、Collections 合集，以及与 Vortex 管理器的联动。
+\item[优点：] 覆盖游戏多；社区和资料积累成熟；版本、依赖与更新信息相对集中；适合从发现模组一路走到安装管理。
+\item[网址：] \href{https://www.nexusmods.com/}{nexusmods.com}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-051}{}\section{GameBanana}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/websites/gamebanana.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+GameBanana 是老牌游戏改造社区，集中展示由玩家制作的模组、皮肤、地图、声音、工具和教程。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[用途：] 为支持社区改造的游戏寻找外观、关卡、音频和玩法内容，也可发布作品并参与讨论。
+\item[功能：] 按游戏与内容类型浏览、搜索和下载，评分与评论、作品展示、教程、请求和社区交流。
+\item[优点：] 社区创作氛围浓；许多小型或长青游戏拥有独立专区；预览素材和用户反馈便于安装前判断质量。
+\item[网址：] \href{https://gamebanana.com/}{gamebanana.com}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-052}{}\section{GitHub}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/websites/github.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+GitHub 是以 Git 仓库为核心的代码托管与协作平台，也常被开源项目用于发布软件、文档和版本安装包。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[用途：] 托管和查找代码，跟踪版本历史，与他人协作开发，并从项目的 Releases 页面获取正式发布版本。
+\item[功能：] 仓库、分支与提交记录、Issue、Pull Request、代码审查、Releases、Discussions、Actions 和 Pages。
+\item[优点：] 代码与修改历史透明；开源项目集中；协作、自动化和发布工具完整；便于追踪问题、更新与维护状态。
+\item[网址：] \href{https://github.com/}{github.com}
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\Needspace{5\baselineskip}
+\hypertarget{entry-053}{}\section{Z-Library（谨慎使用）}
+\begin{center}
+\includegraphics[width=0.72\textwidth,height=4.8cm,keepaspectratio]{../assets/websites/z-library.png}
+\par{\scriptsize\color{gray}图片来源：对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面}
+\end{center}
+Z-Library 通常被描述为电子书与学术文章的检索和下载服务，目录覆盖面广，但其域名、版权状态与合法性长期存在重大争议。
+\begin{toolinfo}
+\begin{description}[style=multiline,leftmargin=2.65cm,labelwidth=2.15cm,labelsep=0.3cm,itemsep=0.2em,parsep=0pt,topsep=0pt]
+\item[用途：] 按书名、作者、ISBN 或关键词查找书籍和文章的元数据；仅应获取公版、开放许可或自己已获授权的内容。
+\item[功能：] 目录检索、书目详情、格式筛选与个人书单等；实际入口和可用功能会频繁变化。
+\item[优点：] 目录规模和检索维度较丰富，但这并不代表其中每份文件都已获得权利人授权，因此本条目不是无条件使用推荐。
+\item[网址：] \href{https://en.wikipedia.org/wiki/Z-Library}{项目背景与法律风险说明}（出于域名频繁变化、仿冒和法律风险，本清单不提供固定访问域名。）
+\end{description}
+\end{toolinfo}
+\vspace{0.8em}
+\end{document}
