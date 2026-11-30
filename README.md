@@ -6,14 +6,30 @@
 
 > 配图来自对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面，仅用于展示界面与产品特点。
 
-这里整理了我日常使用并愿意推荐的 53 个项目，分为电脑软件、浏览器插件、安卓软件和网站四组。每个条目都包含介绍、主要功能、优点和官方入口；开源项目还会列出 GitHub 仓库。
+这里整理了我日常使用并愿意推荐的 71 个项目，分为电脑软件、浏览器插件、安卓软件和网站四大部分，并细分为 16 个主题分组。每个条目都包含介绍、主要功能、优点和官方入口；开源项目还会列出 GitHub 仓库。
 
 ## 目录
 
-1. [电脑软件](#电脑软件)（34 项）
-2. [浏览器插件](#浏览器插件)（7 项）
-3. [安卓软件](#安卓软件)（8 项）
-4. [网站](#网站)（4 项）
+- [电脑软件](#电脑软件)（48 项）
+  - [影音播放](#影音播放)（7 项）
+  - [录屏与直播](#录屏与直播)（3 项）
+  - [创作与设计](#创作与设计)（3 项）
+  - [文档与效率](#文档与效率)（6 项）
+  - [系统工具](#系统工具)（9 项）
+  - [桌面美化](#桌面美化)（3 项）
+  - [网络与下载](#网络与下载)（6 项）
+  - [AI 与开发](#ai-与开发)（8 项）
+  - [协作与通讯](#协作与通讯)（3 项）
+- [浏览器插件](#浏览器插件)（7 项）
+  - [广告拦截与下载](#广告拦截与下载)（3 项）
+  - [页面与效率](#页面与效率)（4 项）
+- [安卓软件](#安卓软件)（8 项）
+  - [系统与权限](#系统与权限)（5 项）
+  - [浏览、音乐与传输](#浏览音乐与传输)（3 项）
+- [网站](#网站)（8 项）
+  - [AI 服务与技能](#ai-服务与技能)（3 项）
+  - [开发与游戏资源](#开发与游戏资源)（3 项）
+  - [社交与电子书](#社交与电子书)（2 项）
 
 > 选录原则：笔者只推荐应用较为广泛、适合多数用户的软件、浏览器插件、安卓应用和网站；高度专门化、仅服务少数场景的软件与网站不纳入本清单。
 
@@ -23,7 +39,88 @@
 
 ## 电脑软件
 
-### OBS Studio
+电脑软件按用途分为 9 组：影音播放、录屏与直播、创作与设计、文档与效率、系统工具、桌面美化、网络与下载、AI 与开发、协作与通讯。
+
+### 影音播放
+
+#### VLC
+
+![VLC media player 界面](assets/software/vlc.jpg)
+
+VLC 是一款免费、开源的跨平台多媒体播放器，几乎能直接播放所有常见音视频格式和网络流。
+
+- **功能：** 本地音视频播放、网络串流与协议支持、字幕加载与同步、音轨与声道切换、屏幕录制、转码、插件扩展。
+- **优点：** 免费开源、无广告；格式兼容性极强，冷门编码也常能直接播放；支持 Windows、macOS、Linux、Android 和 iOS。
+- **官网：** [videolan.org/vlc](https://www.videolan.org/vlc/)
+- **GitHub：** [videolan/vlc](https://github.com/videolan/vlc)
+
+#### PotPlayer（64 位）
+
+![PotPlayer（64 位） interface](assets/software/potplayer.png)
+
+PotPlayer 是面向 Windows 的多媒体播放器，拥有广泛的格式支持和细致的播放参数设置。
+
+- **功能：** 本地/网络音视频、内置解码器、硬件加速、字幕同步、播放列表、画面与声音处理、截图/录制和 360° 视频。
+- **优点：** 格式兼容性强；高分辨率播放效率好；字幕和滤镜调节丰富；既能开箱即用，也能深度配置。
+- **官网：** [potplayer.daum.net](https://potplayer.daum.net/)
+
+#### foobar2000
+
+![foobar2000 interface](assets/software/foobar2000.png)
+
+foobar2000 是一款以音频播放、媒体库管理和高度可定制著称的播放器，特别适合本地音乐收藏用户。
+
+- **功能：** 主流音频格式、无缝播放、ReplayGain、标签编辑、CD 抓轨、格式转换、网络电台、DSP 和组件扩展。
+- **优点：** 轻量稳定；对大型曲库和元数据管理友好；界面、快捷键和播放链可深度定制；插件生态丰富。
+- **官网：** [foobar2000.org](https://www.foobar2000.org/)
+
+#### Honeyview
+
+![Honeyview interface](assets/software/honeyview.png)
+
+Honeyview 是 Bandisoft 推出的轻量图片浏览器，擅长快速浏览普通图片、动图和压缩包内的漫画图片。
+
+- **功能：** 多格式看图、幻灯片、EXIF/GPS 信息、旋转与缩放、压缩包直接看图和漫画阅读模式。
+- **优点：** 启动快、操作简单；无需解压即可连续看图；对漫画和批量图片浏览尤其方便。
+- **官网：** [Bandisoft Honeyview](https://www.bandisoft.com/honeyview/)（已结束开发，官方后继产品为 BandiView）
+
+#### Spotify
+
+![Spotify interface](assets/software/spotify.png)
+
+Spotify 是跨平台流媒体音频服务，提供音乐、播客和部分市场的有声书内容。
+
+- **功能：** 在线播放、歌单创建与协作、跨设备同步与控制、个性化推荐、Premium 离线下载和年度回顾。
+- **优点：** 曲库覆盖广；推荐和歌单生态成熟；多种设备之间切换方便；社交分享体验完整。
+- **官网：** [spotify.com](https://www.spotify.com/)
+
+#### Kazumi
+
+![Kazumi interface](assets/software/kazumi.png)
+
+Kazumi 是一款基于自定义规则的开源番剧采集与在线观看应用，由用户自行导入规则连接内容来源。
+
+- **功能：** 番剧搜索与时间表、规则分享、多源播放、弹幕、追番、倍速、下载、DLNA 和 Anime4K 超分辨率。
+- **优点：** 覆盖 Android、Windows、macOS、Linux 和 iOS；规则灵活；播放器功能完整；社区活跃。
+- **官网：** [kazumi.app](https://kazumi.app/)
+- **GitHub：** [Predidit/Kazumi](https://github.com/Predidit/Kazumi)
+
+#### AniCh
+
+![AniCh 界面](assets/software/anich.png)
+
+AniCh 是开源的跨平台追番应用，聚合多条在线与 BT 番剧源，并提供弹幕、离线缓存和超分辨率增强。
+
+- **功能：** 多番剧源切换、磁力/BT 播放、弹幕聚合与样式自定义、离线缓存、追番收藏、超分辨率增强、多端安装包。
+- **优点：** 开源免费、无广告；播放器内核独立；支持 Windows、macOS、Linux、Android、iOS 和鸿蒙等平台。
+- **官网/下载：** [GitHub Releases](https://github.com/Sle2p/AniCh/releases)
+- **GitHub：** [Sle2p/AniCh](https://github.com/Sle2p/AniCh)
+
+> 番剧资源来自第三方源，请遵守所在地法律与版权规定，仅将相关功能用于自己有权访问的内容。
+
+### 录屏与直播
+
+#### OBS Studio
 
 ![OBS Studio interface](assets/software/obs-studio.png)
 
@@ -34,7 +131,7 @@ OBS Studio 是一款免费、开源、跨平台的录屏与直播软件，适合
 - **官网：** [obsproject.com](https://obsproject.com/)
 - **GitHub：** [obsproject/obs-studio](https://github.com/obsproject/obs-studio)
 
-### Bandicam
+#### Bandicam
 
 ![Bandicam interface](assets/software/bandicam.png)
 
@@ -44,59 +141,44 @@ Bandicam 是偏重 Windows 游戏和桌面录制的商业录屏工具，适合�
 - **优点：** 上手门槛低；硬件编码支持完善；录制时即可压缩视频，能较好地兼顾画质、性能和文件体积。
 - **官网：** [bandicam.com](https://www.bandicam.com/)
 
-### Snipaste
+#### Lossless Scaling
 
-![Snipaste 界面](assets/software/snipaste.jpg)
+![Lossless Scaling interface](assets/software/lossless-scaling.png)
 
-Snipaste 是一款以截图和贴图为核心的桌面工具，适合整理参考资料、标注问题和临时对照内容。
+Lossless Scaling 是通过 Steam 提供的 Windows 图像缩放与帧生成工具，可用于缺少原生升频或插帧的游戏和窗口化应用。
 
-- **功能：** 区域截图、像素级选区、取色、箭头与文字标注，以及将图片、文字或剪贴板内容贴为置顶浮窗。
-- **优点：** 操作快捷；贴图可调整大小与透明度；个人使用免费；提供 Windows、macOS 和 Linux 版本，商用及高级功能请核对许可。
-- **官网：** [snipaste.com](https://www.snipaste.com/)
+- **功能：** LSFG 帧生成、LS1/FSR/NIS 缩放、整数缩放、Anime4K、游戏配置文件、自动触发和双 GPU 卸载。
+- **优点：** 对老游戏、模拟器和锁帧游戏兼容性广；不要求游戏原生集成；可灵活平衡画质、负载与流畅度。
+- **官网：** [Steam：Lossless Scaling](https://store.steampowered.com/app/993090/Lossless_Scaling/)
 
-### Typora
+### 创作与设计
 
-![Typora interface](assets/software/typora.png)
+#### Blender
 
-Typora 是一款专注写作体验的 Markdown 编辑器，用单窗口实时渲染代替传统的“源码 + 预览”双栏界面。
+![Blender 界面](assets/software/blender.png)
 
-- **功能：** Markdown 实时预览、表格、代码块、数学公式、Mermaid 图表、大纲、文件树、主题以及多格式导出。
-- **优点：** 界面干净、所见即所得；中文排版体验好；复杂 Markdown 元素编辑直观。
-- **官网：** [typora.io](https://typora.io/)
+Blender 是免费、开源的三维创作套件，覆盖建模、雕刻、动画、渲染、合成和视频剪辑，适合从个人练习到小型工作室的完整制作流程。
 
-### Easy PDF
+- **功能：** 多边形建模与雕刻、UV 与材质、骨骼绑定和动画、Cycles/Eevee 渲染、视频剪辑、合成、Python 脚本与插件。
+- **优点：** 功能完整且完全免费；支持 Windows、macOS 和 Linux；社区教程、插件和开源资产丰富；二维动画与三维结合的工作流成熟。
+- **官网：** [blender.org](https://www.blender.org/)
+- **GitHub：** [blender/blender](https://github.com/blender/blender)（官方镜像，主仓库位于 projects.blender.org）
 
-![Easy PDF 界面](assets/software/easy-pdf.jpg)
+> 功能密度高，初学门槛比普通剪辑软件更陡，建议先从一个明确的小项目入手。
 
-Easy PDF 是 Microsoft Store 上架的 Windows PDF 阅读应用，开发者为 MilesChing，并非微软自行开发的软件。
+#### DaVinci Resolve
 
-- **功能：** PDF 阅读、全文搜索、书签、打印、表单填写，以及高亮、下划线、删除线和手写批注。
-- **优点：** WinUI 界面简洁；针对大文件阅读和流畅滚动优化；常用阅读与标注功能集中。具体收费和功能以商店当前页面为准。
-- **官网：** [Microsoft Store：Easy PDF](https://apps.microsoft.com/detail/9p02klsbznmn)
+![DaVinci Resolve 调色页面](assets/software/davinci-resolve.jpg)
 
-### STranslate
+DaVinci Resolve 是 Blackmagic Design 的剪辑、调色、视觉特效和音频后期一体化软件，免费版已经覆盖大多数个人创作需求。
 
-![STranslate 官方界面](assets/software/stranslate.png)
+- **功能：** 时间线剪辑、Fusion 节点特效、专业调色、Fairlight 音频、多机位、代理剪辑、协作与交付。
+- **优点：** 免费版无水印、功能接近完整；调色能力是行业标杆；支持 Windows、macOS 和 Linux；Studio 版一次买断。
+- **官网：** [blackmagicdesign.com](https://www.blackmagicdesign.com/products/davinciresolve)
 
-STranslate 是面向 Windows 的开源翻译与 OCR 工具，适合在阅读外文资料时快速查词、翻译或提取图片文字。
+> 对显卡、显存和硬盘速度有一定要求；长项目建议使用代理文件并预留缓存空间。
 
-- **功能：** 划词、截图和剪贴板翻译，OCR 文字识别，多翻译源对比、快捷键和插件扩展。
-- **优点：** 即开即用、用完即走；可自选翻译服务；界面轻巧；支持通过插件扩展识别与翻译能力。
-- **官网：** [stranslate.zggsong.com](https://stranslate.zggsong.com/)
-- **GitHub：** [STranslate/STranslate](https://github.com/STranslate/STranslate)
-
-### Serpent
-
-![Serpent interface](assets/software/serpent.png)
-
-Serpent 是面向游戏美术、影视后期和平面/动态图形设计师的开源跨平台数字资产管理软件。
-
-- **功能：** 管理图像、视频、音频、3D 模型和文本资产，支持标签、评分、描述、合集、快速筛选、AI 分析、WebDAV 同步、插件、脚本与 MCP 控制。
-- **优点：** 能在一个本地资料库中整理多种创作素材；搜索和预览直观；可打开 Eagle、Billfish 资源库；自动化与扩展能力丰富。
-- **官网：** [serpent.dolag.work](https://serpent.dolag.work/)
-- **GitHub：** [dolag233/Serpent](https://github.com/dolag233/Serpent)
-
-### draw.io（diagrams.net）
+#### draw.io（diagrams.net）
 
 ![draw.io interface](assets/software/drawio.png)
 
@@ -107,104 +189,76 @@ draw.io（diagrams.net）是一款免费、开源的流程图和图表绘制工�
 - **官网：** [drawio.com](https://www.drawio.com/)
 - **GitHub：** [jgraph/drawio-desktop](https://github.com/jgraph/drawio-desktop)
 
-### Watt Toolkit
+### 文档与效率
 
-![Watt Toolkit interface](assets/software/watt-toolkit.png)
+#### Typora
 
-Watt Toolkit（原 Steam++）是一款免费、开源、跨平台的多功能游戏工具箱，主要服务于 Steam 等游戏平台用户。
+![Typora interface](assets/software/typora.png)
 
-- **功能：** 网络加速、Steam 账号切换、本地令牌管理、游戏库存与成就管理、ASF 集成以及常用游戏平台工具。
-- **优点：** 常用 Steam 辅助能力集中在一个应用中；界面适合中文用户；支持 Windows、macOS、Linux 和移动端；社区持续维护。
-- **官网：** [steampp.net](https://steampp.net/)
-- **GitHub：** [BeyondDimension/SteamTools](https://github.com/BeyondDimension/SteamTools)
+Typora 是一款专注写作体验的 Markdown 编辑器，用单窗口实时渲染代替传统的“源码 + 预览”双栏界面。
 
-### CC Switch
+- **功能：** Markdown 实时预览、表格、代码块、数学公式、Mermaid 图表、大纲、文件树、主题以及多格式导出。
+- **优点：** 界面干净、所见即所得；中文排版体验好；复杂 Markdown 元素编辑直观。
+- **官网：** [typora.io](https://typora.io/)
 
-![CC Switch interface](assets/software/cc-switch.png)
+#### Obsidian
 
-CC Switch 是开源的跨平台 AI 编程工具配置管理器，可集中管理 Claude Code、Codex、Gemini CLI、OpenCode 等客户端的服务商和模型配置。
+![Obsidian 界面](assets/software/obsidian.png)
 
-- **功能：** 添加与切换服务商、管理 API 地址与模型、同步 MCP 配置、管理提示词和技能，并支持配置导入导出与备份。
-- **优点：** 免去手动编辑多个配置文件；一个界面覆盖多种 AI 编程客户端；切换快速；支持 Windows、macOS 和 Linux。
-- **官网：** [ccswitch.io](https://ccswitch.io/)
-- **GitHub：** [Hortus-Edenensis/cc-switch](https://github.com/Hortus-Edenensis/cc-switch)
+Obsidian 是基于本地 Markdown 文件的知识库与笔记应用，强调双向链接、关系图谱和插件扩展。
 
-### ChatGPT（Codex）
+- **功能：** Markdown 编辑、双向链接与关系图谱、标签与全文搜索、Canvas 白板、插件与主题、本地文件存储、同步与发布（付费）。
+- **优点：** 笔记以纯文本保存在本地，便于备份和迁移；插件生态丰富；支持 Windows、macOS、Linux、Android 和 iOS；个人使用免费。
+- **官网：** [obsidian.md](https://obsidian.md/)
 
-![ChatGPT Codex interface](assets/software/chatgpt-codex.png)
+> 商用需要购买授权；官方同步与发布为付费服务，也可以用第三方同步盘自行同步。
 
-ChatGPT 桌面应用把对话、项目和 Codex 编程智能体放在同一个工作空间中，适合处理代码、文档和长时间运行的任务。
+#### STranslate
 
-- **功能：** 读取和修改项目文件、运行命令与测试、浏览网页、操作受支持的桌面工具、生成文档和图像、并行处理项目以及安排定时任务。
-- **优点：** 可从需求直接推进到可验证的成果；能保留项目上下文；内置 Git 工作流和审查能力；桌面端便于集中查看任务与产物。
-- **官网：** [ChatGPT 桌面应用](https://learn.chatgpt.com/docs/app)
-- **GitHub：** [openai/codex](https://github.com/openai/codex)（开源 Codex CLI）
+![STranslate 官方界面](assets/software/stranslate.png)
 
-### ZCode
+STranslate 是面向 Windows 的开源翻译与 OCR 工具，适合在阅读外文资料时快速查词、翻译或提取图片文字。
 
-![ZCode 界面](assets/software/zcode.png)
+- **功能：** 划词、截图和剪贴板翻译，OCR 文字识别，多翻译源对比、快捷键和插件扩展。
+- **优点：** 即开即用、用完即走；可自选翻译服务；界面轻巧；支持通过插件扩展识别与翻译能力。
+- **官网：** [stranslate.zggsong.com](https://stranslate.zggsong.com/)
+- **GitHub：** [STranslate/STranslate](https://github.com/STranslate/STranslate)
 
-ZCode 是智谱 Z.ai 的开源 AI 编程工作台，提供桌面、浏览器和终端入口，面向代码理解、修改与任务协作。
+#### Easy PDF
 
-- **功能：** 在项目中运行编程 Agent、浏览和修改代码、使用终端工具，并通过桌面端、Web 界面或 CLI 管理工作流。
-- **优点：** 多种入口共用同一编程工作流；项目和 Agent 运行时源码公开；适合希望自定义 AI 编程环境的开发者。
-- **官网：** [zcode.z.ai](https://zcode.z.ai/)
-- **GitHub：** [zai-org/ZCode](https://github.com/zai-org/ZCode)
+![Easy PDF 界面](assets/software/easy-pdf.jpg)
 
-### Geek Uninstaller
+Easy PDF 是 Microsoft Store 上架的 Windows PDF 阅读应用，开发者为 MilesChing，并非微软自行开发的软件。
 
-![Geek Uninstaller interface](assets/software/geek-uninstaller.png)
+- **功能：** PDF 阅读、全文搜索、书签、打印、表单填写，以及高亮、下划线、删除线和手写批注。
+- **优点：** WinUI 界面简洁；针对大文件阅读和流畅滚动优化；常用阅读与标注功能集中。具体收费和功能以商店当前页面为准。
+- **官网：** [Microsoft Store：Easy PDF](https://apps.microsoft.com/detail/9p02klsbznmn)
 
-Geek Uninstaller 是一款轻量的 Windows 软件卸载工具，主要用于移除普通程序、商店应用和残留项目。
+#### Snipaste
 
-- **功能：** 常规卸载、残留扫描、强制删除损坏的卸载项、注册表/安装目录定位和软件列表导出。
-- **优点：** 单文件便携、无需安装；启动和扫描速度快；比系统自带入口更方便处理残留和异常条目。
-- **官网：** [geekuninstaller.com](https://geekuninstaller.com/)
+![Snipaste 界面](assets/software/snipaste.jpg)
 
-### HiBit Uninstaller
+Snipaste 是一款以截图和贴图为核心的桌面工具，适合整理参考资料、标注问题和临时对照内容。
 
-![HiBit Uninstaller 界面](assets/software/hibit-uninstaller.jpg)
+- **功能：** 区域截图、像素级选区、取色、箭头与文字标注，以及将图片、文字或剪贴板内容贴为置顶浮窗。
+- **优点：** 操作快捷；贴图可调整大小与透明度；个人使用免费；提供 Windows、macOS 和 Linux 版本，商用及高级功能请核对许可。
+- **官网：** [snipaste.com](https://www.snipaste.com/)
 
-HiBit Uninstaller 是 Windows 软件卸载和维护工具，适合批量清理程序及其卸载后的残留。
+#### Wispr Flow
 
-- **功能：** 常规、批量与强制卸载，扫描残留文件和注册表项，并管理启动项、商店应用与浏览器扩展等。
-- **优点：** 将多种卸载和维护操作放在同一界面；支持便携使用；处理难卸载的软件较方便。
-- **官网：** [HiBit 官方网站](https://www.hibitsoft.ir/Uninstaller.html)
+![Wispr Flow 界面](assets/software/wispr-flow.jpg)
 
-### DeskBox
+Wispr Flow 是语音听写工具，把口述内容实时转成带标点和排版的文字，可在各类输入框中直接使用。
 
-![DeskBox interface](assets/software/deskbox.png)
+- **功能：** 全局语音输入、自动标点与润色、按应用调整语气、多语言识别、快捷键与命令。
+- **优点：** 减少键盘输入，适合长文口述和快速记录；成文较自然；支持 Windows 和 macOS；可在聊天、邮件和文档等场景通用。
+- **官网：** [wisprflow.ai](https://wisprflow.ai/)
 
-DeskBox 是一款免费、开源的 Windows 桌面整理工具，用原生风格小组件管理真实文件夹和常用信息。
+> 提供免费额度与付费订阅，具体价格和平台支持以官网为准；语音数据如何处理请阅读其隐私说明。
 
-- **功能：** 桌面文件分区与自动整理、文件夹映射、文件堆叠、待办事项、快速笔记、搜索、天气和音乐控制。
-- **优点：** 文件仍保存在普通文件夹中；WinUI 3 界面与 Windows 风格协调；本地优先；支持 x64 与 ARM64。
-- **官网：** [deskbox.fun](https://deskbox.fun/)
-- **GitHub：** [Tianyu199509/DeskBox](https://github.com/Tianyu199509/DeskBox)
+### 系统工具
 
-### TranslucentTB
-
-![TranslucentTB 效果](assets/software/translucenttb.png)
-
-TranslucentTB 是开源的 Windows 任务栏外观工具，能让任务栏呈现透明、半透明或亚克力效果。
-
-- **功能：** 调整任务栏颜色与透明度，并根据桌面窗口、最大化窗口、开始菜单或搜索界面切换不同外观。
-- **优点：** 体积轻、资源占用低；外观规则可按状态细调；支持 Windows 10 和 11。
-- **官网：** [TranslucentTB 官方网站](https://translucenttb.github.io/)
-- **GitHub：** [TranslucentTB/TranslucentTB](https://github.com/TranslucentTB/TranslucentTB)
-
-### Escrcpy
-
-![Escrcpy interface](assets/software/escrcpy.png)
-
-Escrcpy 是基于 scrcpy 的图形化 Android 设备管理工具，让用户通过电脑显示并控制手机。
-
-- **功能：** USB 或无线 ADB 连接、低延迟投屏与控制、录屏和截图、多设备管理、文件/APK 操作、按键映射和自动化。
-- **优点：** 将 scrcpy 的高性能能力包装成直观界面；跨平台；无需 Root；适合演示、测试和多设备管理。
-- **官网：** [项目主页](https://github.com/viarotel-org/escrcpy)
-- **GitHub：** [viarotel-org/escrcpy](https://github.com/viarotel-org/escrcpy)
-
-### Everything
+#### Everything
 
 ![Everything interface](assets/software/everything.png)
 
@@ -214,7 +268,7 @@ Everything 是 Windows 本地文件名搜索工具，通过快速建立索引实
 - **优点：** 索引建立快；搜索响应几乎即时；安装包小、资源占用低；很适合文件数量庞大的磁盘。
 - **官网：** [voidtools.com](https://www.voidtools.com/)
 
-### QuickLook
+#### QuickLook
 
 ![QuickLook 界面](assets/software/quicklook.png)
 
@@ -225,7 +279,17 @@ QuickLook 是 QL-Win 开发的开源 Windows 文件预览工具，在资源管�
 - **官网：** [QuickLook 官方网站](https://quicklookapp.vercel.app/)
 - **GitHub：** [QL-Win/QuickLook](https://github.com/QL-Win/QuickLook)
 
-### PowerToys
+#### WizTree
+
+![WizTree interface](assets/software/wiztree.png)
+
+WizTree 是 Windows 磁盘空间分析器，可以快速找出占用空间最大的文件和目录。
+
+- **功能：** 目录树和矩形树图、大小/数量排序、文件类型统计、搜索过滤、结果导出和清理辅助。
+- **优点：** 扫描 NTFS 磁盘非常快；空间占用一目了然；有便携版；适合清理磁盘前快速定位大文件。
+- **官网：** [diskanalyzer.com](https://diskanalyzer.com/)
+
+#### PowerToys
 
 ![PowerToys interface](assets/software/powertoys.png)
 
@@ -236,17 +300,30 @@ Microsoft PowerToys 是微软维护的开源 Windows 增强工具合集，为系
 - **官网：** [Microsoft Learn：PowerToys](https://learn.microsoft.com/windows/powertoys/)
 - **GitHub：** [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
 
-### WizTree
+#### 图吧工具箱
 
-![WizTree interface](assets/software/wiztree.png)
+![图吧工具箱界面](assets/software/tuba-toolbox.png)
 
-WizTree 是 Windows 磁盘空间分析器，可以快速找出占用空间最大的文件和目录。
+图吧工具箱（图拉丁吧工具箱）是面向 Windows 的绿色硬件检测与验机工具合集，把 CPU-Z、GPU-Z、CrystalDiskInfo、FurMark 等常用工具集中到一个入口。
 
-- **功能：** 目录树和矩形树图、大小/数量排序、文件类型统计、搜索过滤、结果导出和清理辅助。
-- **优点：** 扫描 NTFS 磁盘非常快；空间占用一目了然；有便携版；适合清理磁盘前快速定位大文件。
-- **官网：** [diskanalyzer.com](https://diskanalyzer.com/)
+- **功能：** 硬件信息总览、CPU/显卡/内存/硬盘/屏幕检测、烤机与稳定性测试、跑分、系统维护和小工具合集。
+- **优点：** 免安装、无广告捆绑；装机验机和二手交易核对参数很方便；工具版本集中更新，省去逐个下载。
+- **官网：** [tbtool.cn](https://www.tbtool.cn/)
 
-### 火绒安全软件
+> 只从官方发布页下载，避免被搜索引擎里的仿冒站或“高速下载”捆绑包替换；部分检测工具会触发杀毒软件误报。
+
+#### Escrcpy
+
+![Escrcpy interface](assets/software/escrcpy.png)
+
+Escrcpy 是基于 scrcpy 的图形化 Android 设备管理工具，让用户通过电脑显示并控制手机。
+
+- **功能：** USB 或无线 ADB 连接、低延迟投屏与控制、录屏和截图、多设备管理、文件/APK 操作、按键映射和自动化。
+- **优点：** 将 scrcpy 的高性能能力包装成直观界面；跨平台；无需 Root；适合演示、测试和多设备管理。
+- **官网：** [项目主页](https://github.com/viarotel-org/escrcpy)
+- **GitHub：** [viarotel-org/escrcpy](https://github.com/viarotel-org/escrcpy)
+
+#### 火绒安全软件
 
 ![火绒安全软件 6.0 官方界面](assets/software/huorong.png)
 
@@ -258,39 +335,65 @@ WizTree 是 Windows 磁盘空间分析器，可以快速找出占用空间最大
 
 > 配图取自[火绒官方 6.0 产品说明](https://www.huorong.cn/document/info/productions/1655)。
 
-### DeepSeek Harness
+#### Geek Uninstaller
 
-![DeepSeek Harness interface](assets/software/deepseek-harness.png)
+![Geek Uninstaller interface](assets/software/geek-uninstaller.png)
 
-DeepSeek Harness 是 DeepSeek 推出的本地优先、可扩展的开源 AI 编程智能体与 Agent 运行环境，目前处于开发者预览阶段。
+Geek Uninstaller 是一款轻量的 Windows 软件卸载工具，主要用于移除普通程序、商店应用和残留项目。
 
-- **功能：** 代码读写、Shell 与工具调用、网页检索、技能、子智能体、沙箱、会话追踪和插件化能力组合。
-- **优点：** “一切皆插件”的架构便于替换和扩展；运行轨迹可记录、恢复、分叉与回放；支持多种运行模式。
-- **官网：** [deepseek.com/harness](https://www.deepseek.com/harness/)
-- **GitHub：** [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)
+- **功能：** 常规卸载、残留扫描、强制删除损坏的卸载项、注册表/安装目录定位和软件列表导出。
+- **优点：** 单文件便携、无需安装；启动和扫描速度快；比系统自带入口更方便处理残留和异常条目。
+- **官网：** [geekuninstaller.com](https://geekuninstaller.com/)
 
-### Clash Verge Rev
+#### HiBit Uninstaller
 
-![Clash Verge Rev interface](assets/software/clash-verge-rev.png)
+![HiBit Uninstaller 界面](assets/software/hibit-uninstaller.jpg)
 
-Clash Verge Rev 是基于 Mihomo 内核和 Tauri 的开源跨平台代理客户端，是原 Clash Verge 的社区延续版本。
+HiBit Uninstaller 是 Windows 软件卸载和维护工具，适合批量清理程序及其卸载后的残留。
 
-- **功能：** 订阅与配置管理、系统代理、TUN 模式、节点/规则编辑、配置合并与脚本增强、WebDAV 备份同步。
-- **优点：** 支持 Windows、macOS 和 Linux；界面清晰；配置能力丰富；内置 Mihomo 并持续跟进社区功能。
-- **官网：** [clashverge.dev](https://www.clashverge.dev/)
-- **GitHub：** [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev)
+- **功能：** 常规、批量与强制卸载，扫描残留文件和注册表项，并管理启动项、商店应用与浏览器扩展等。
+- **优点：** 将多种卸载和维护操作放在同一界面；支持便携使用；处理难卸载的软件较方便。
+- **官网：** [HiBit 官方网站](https://www.hibitsoft.ir/Uninstaller.html)
 
-### Neat Download Manager
+### 桌面美化
 
-![Neat Download Manager interface](assets/software/neat-download-manager.png)
+#### Wallpaper Engine
 
-Neat Download Manager 是面向 Windows 与 macOS 的免费下载管理器，强调轻量、多线程和浏览器接管。
+![Wallpaper Engine 界面](assets/software/wallpaper-engine.jpg)
 
-- **功能：** HTTP/HTTPS/FTP 下载、动态分段、暂停和断点续传、分类、限速、代理、浏览器扩展和 HLS 合并。
-- **优点：** 安装包小；界面简洁；免费且跨平台；能利用可用带宽，并可恢复因断网或崩溃中断的任务。
-- **官网：** [neatdownloadmanager.com](https://neatdownloadmanager.com/)
+Wallpaper Engine 是 Steam 上的动态壁纸软件，支持视频、网页、3D 场景和交互式壁纸，并可通过创意工坊订阅作品。
 
-### Internet Download Manager
+- **功能：** 动态与交互壁纸、Steam 创意工坊订阅、播放列表与规则、多屏与性能设置、壁纸编辑器。
+- **优点：** 壁纸资源量大、更新方便；性能和暂停规则可调；适合桌面美化和展示。
+- **官网：** [Steam：Wallpaper Engine](https://store.steampowered.com/app/431960/Wallpaper_Engine/)
+
+> 为 Windows 付费软件；动态壁纸会增加显卡和内存占用，笔记本上建议配置暂停规则。
+
+#### TranslucentTB
+
+![TranslucentTB 效果](assets/software/translucenttb.png)
+
+TranslucentTB 是开源的 Windows 任务栏外观工具，能让任务栏呈现透明、半透明或亚克力效果。
+
+- **功能：** 调整任务栏颜色与透明度，并根据桌面窗口、最大化窗口、开始菜单或搜索界面切换不同外观。
+- **优点：** 体积轻、资源占用低；外观规则可按状态细调；支持 Windows 10 和 11。
+- **官网：** [TranslucentTB 官方网站](https://translucenttb.github.io/)
+- **GitHub：** [TranslucentTB/TranslucentTB](https://github.com/TranslucentTB/TranslucentTB)
+
+#### DeskBox
+
+![DeskBox interface](assets/software/deskbox.png)
+
+DeskBox 是一款免费、开源的 Windows 桌面整理工具，用原生风格小组件管理真实文件夹和常用信息。
+
+- **功能：** 桌面文件分区与自动整理、文件夹映射、文件堆叠、待办事项、快速笔记、搜索、天气和音乐控制。
+- **优点：** 文件仍保存在普通文件夹中；WinUI 3 界面与 Windows 风格协调；本地优先；支持 x64 与 ARM64。
+- **官网：** [deskbox.fun](https://deskbox.fun/)
+- **GitHub：** [Tianyu199509/DeskBox](https://github.com/Tianyu199509/DeskBox)
+
+### 网络与下载
+
+#### Internet Download Manager
 
 ![Internet Download Manager interface](assets/software/internet-download-manager.png)
 
@@ -300,7 +403,17 @@ Internet Download Manager（IDM）是 Windows 上成熟的商业下载管理器�
 - **优点：** 浏览器兼容范围广；中断恢复能力强；队列和定时功能完整；各种下载场景的兼容性较好。
 - **官网：** [internetdownloadmanager.com](https://www.internetdownloadmanager.com/)
 
-### qBittorrent
+#### Neat Download Manager
+
+![Neat Download Manager interface](assets/software/neat-download-manager.png)
+
+Neat Download Manager 是面向 Windows 与 macOS 的免费下载管理器，强调轻量、多线程和浏览器接管。
+
+- **功能：** HTTP/HTTPS/FTP 下载、动态分段、暂停和断点续传、分类、限速、代理、浏览器扩展和 HLS 合并。
+- **优点：** 安装包小；界面简洁；免费且跨平台；能利用可用带宽，并可恢复因断网或崩溃中断的任务。
+- **官网：** [neatdownloadmanager.com](https://neatdownloadmanager.com/)
+
+#### qBittorrent
 
 ![qBittorrent interface](assets/software/qbittorrent.png)
 
@@ -311,7 +424,29 @@ qBittorrent 是一款免费、开源、无广告的 BitTorrent 客户端，提�
 - **官网：** [qbittorrent.org](https://www.qbittorrent.org/)
 - **GitHub：** [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent)
 
-### SakuraFrp 启动器
+#### Clash Verge Rev
+
+![Clash Verge Rev interface](assets/software/clash-verge-rev.png)
+
+Clash Verge Rev 是基于 Mihomo 内核和 Tauri 的开源跨平台代理客户端，是原 Clash Verge 的社区延续版本。
+
+- **功能：** 订阅与配置管理、系统代理、TUN 模式、节点/规则编辑、配置合并与脚本增强、WebDAV 备份同步。
+- **优点：** 支持 Windows、macOS 和 Linux；界面清晰；配置能力丰富；内置 Mihomo 并持续跟进社区功能。
+- **官网：** [clashverge.dev](https://www.clashverge.dev/)
+- **GitHub：** [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev)
+
+#### Watt Toolkit
+
+![Watt Toolkit interface](assets/software/watt-toolkit.png)
+
+Watt Toolkit（原 Steam++）是一款免费、开源、跨平台的多功能游戏工具箱，主要服务于 Steam 等游戏平台用户。
+
+- **功能：** 网络加速、Steam 账号切换、本地令牌管理、游戏库存与成就管理、ASF 集成以及常用游戏平台工具。
+- **优点：** 常用 Steam 辅助能力集中在一个应用中；界面适合中文用户；支持 Windows、macOS、Linux 和移动端；社区持续维护。
+- **官网：** [steampp.net](https://steampp.net/)
+- **GitHub：** [BeyondDimension/SteamTools](https://github.com/BeyondDimension/SteamTools)
+
+#### SakuraFrp 启动器
 
 ![SakuraFrp 启动器 interface](assets/software/sakurafrp.png)
 
@@ -322,66 +457,139 @@ SakuraFrp 启动器是 SakuraFrp 内网穿透服务的客户端，可将内网�
 - **官网：** [natfrp.com](https://www.natfrp.com/)
 - **GitHub：** [natfrp](https://github.com/natfrp)（含文档和部分平台项目；Windows 2.x 启动器源码已归档，3.x 核心不再开源）
 
-### foobar2000
+### AI 与开发
 
-![foobar2000 interface](assets/software/foobar2000.png)
+#### ChatGPT（Codex）
 
-foobar2000 是一款以音频播放、媒体库管理和高度可定制著称的播放器，特别适合本地音乐收藏用户。
+![ChatGPT Codex interface](assets/software/chatgpt-codex.png)
 
-- **功能：** 主流音频格式、无缝播放、ReplayGain、标签编辑、CD 抓轨、格式转换、网络电台、DSP 和组件扩展。
-- **优点：** 轻量稳定；对大型曲库和元数据管理友好；界面、快捷键和播放链可深度定制；插件生态丰富。
-- **官网：** [foobar2000.org](https://www.foobar2000.org/)
+ChatGPT 桌面应用把对话、项目和 Codex 编程智能体放在同一个工作空间中，适合处理代码、文档和长时间运行的任务。
 
-### Honeyview
+- **功能：** 读取和修改项目文件、运行命令与测试、浏览网页、操作受支持的桌面工具、生成文档和图像、并行处理项目以及安排定时任务。
+- **优点：** 可从需求直接推进到可验证的成果；能保留项目上下文；内置 Git 工作流和审查能力；桌面端便于集中查看任务与产物。
+- **官网：** [ChatGPT 桌面应用](https://learn.chatgpt.com/docs/app)
+- **GitHub：** [openai/codex](https://github.com/openai/codex)（开源 Codex CLI）
 
-![Honeyview interface](assets/software/honeyview.png)
+#### DeepSeek Harness
 
-Honeyview 是 Bandisoft 推出的轻量图片浏览器，擅长快速浏览普通图片、动图和压缩包内的漫画图片。
+![DeepSeek Harness interface](assets/software/deepseek-harness.png)
 
-- **功能：** 多格式看图、幻灯片、EXIF/GPS 信息、旋转与缩放、压缩包直接看图和漫画阅读模式。
-- **优点：** 启动快、操作简单；无需解压即可连续看图；对漫画和批量图片浏览尤其方便。
-- **官网：** [Bandisoft Honeyview](https://www.bandisoft.com/honeyview/)（已结束开发，官方后继产品为 BandiView）
+DeepSeek Harness 是 DeepSeek 推出的本地优先、可扩展的开源 AI 编程智能体与 Agent 运行环境，目前处于开发者预览阶段。
 
-### PotPlayer（64 位）
+- **功能：** 代码读写、Shell 与工具调用、网页检索、技能、子智能体、沙箱、会话追踪和插件化能力组合。
+- **优点：** “一切皆插件”的架构便于替换和扩展；运行轨迹可记录、恢复、分叉与回放；支持多种运行模式。
+- **官网：** [deepseek.com/harness](https://www.deepseek.com/harness/)
+- **GitHub：** [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)
 
-![PotPlayer（64 位） interface](assets/software/potplayer.png)
+#### ZCode
 
-PotPlayer 是面向 Windows 的多媒体播放器，拥有广泛的格式支持和细致的播放参数设置。
+![ZCode 界面](assets/software/zcode.png)
 
-- **功能：** 本地/网络音视频、内置解码器、硬件加速、字幕同步、播放列表、画面与声音处理、截图/录制和 360° 视频。
-- **优点：** 格式兼容性强；高分辨率播放效率好；字幕和滤镜调节丰富；既能开箱即用，也能深度配置。
-- **官网：** [potplayer.daum.net](https://potplayer.daum.net/)
+ZCode 是智谱 Z.ai 的开源 AI 编程工作台，提供桌面、浏览器和终端入口，面向代码理解、修改与任务协作。
 
-### Spotify
+- **功能：** 在项目中运行编程 Agent、浏览和修改代码、使用终端工具，并通过桌面端、Web 界面或 CLI 管理工作流。
+- **优点：** 多种入口共用同一编程工作流；项目和 Agent 运行时源码公开；适合希望自定义 AI 编程环境的开发者。
+- **官网：** [zcode.z.ai](https://zcode.z.ai/)
+- **GitHub：** [zai-org/ZCode](https://github.com/zai-org/ZCode)
 
-![Spotify interface](assets/software/spotify.png)
+#### CC Switch
 
-Spotify 是跨平台流媒体音频服务，提供音乐、播客和部分市场的有声书内容。
+![CC Switch interface](assets/software/cc-switch.png)
 
-- **功能：** 在线播放、歌单创建与协作、跨设备同步与控制、个性化推荐、Premium 离线下载和年度回顾。
-- **优点：** 曲库覆盖广；推荐和歌单生态成熟；多种设备之间切换方便；社交分享体验完整。
-- **官网：** [spotify.com](https://www.spotify.com/)
+CC Switch 是开源的跨平台 AI 编程工具配置管理器，可集中管理 Claude Code、Codex、Gemini CLI、OpenCode 等客户端的服务商和模型配置。
 
-### Kazumi
+- **功能：** 添加与切换服务商、管理 API 地址与模型、同步 MCP 配置、管理提示词和技能，并支持配置导入导出与备份。
+- **优点：** 免去手动编辑多个配置文件；一个界面覆盖多种 AI 编程客户端；切换快速；支持 Windows、macOS 和 Linux。
+- **官网：** [ccswitch.io](https://ccswitch.io/)
+- **GitHub：** [Hortus-Edenensis/cc-switch](https://github.com/Hortus-Edenensis/cc-switch)
 
-![Kazumi interface](assets/software/kazumi.png)
+#### Serpent
 
-Kazumi 是一款基于自定义规则的开源番剧采集与在线观看应用，由用户自行导入规则连接内容来源。
+![Serpent interface](assets/software/serpent.png)
 
-- **功能：** 番剧搜索与时间表、规则分享、多源播放、弹幕、追番、倍速、下载、DLNA 和 Anime4K 超分辨率。
-- **优点：** 覆盖 Android、Windows、macOS、Linux 和 iOS；规则灵活；播放器功能完整；社区活跃。
-- **官网：** [kazumi.app](https://kazumi.app/)
-- **GitHub：** [Predidit/Kazumi](https://github.com/Predidit/Kazumi)
+Serpent 是面向游戏美术、影视后期和平面/动态图形设计师的开源跨平台数字资产管理软件。
 
-### Lossless Scaling
+- **功能：** 管理图像、视频、音频、3D 模型和文本资产，支持标签、评分、描述、合集、快速筛选、AI 分析、WebDAV 同步、插件、脚本与 MCP 控制。
+- **优点：** 能在一个本地资料库中整理多种创作素材；搜索和预览直观；可打开 Eagle、Billfish 资源库；自动化与扩展能力丰富。
+- **官网：** [serpent.dolag.work](https://serpent.dolag.work/)
+- **GitHub：** [dolag233/Serpent](https://github.com/dolag233/Serpent)
 
-![Lossless Scaling interface](assets/software/lossless-scaling.png)
+#### ComfyUI
 
-Lossless Scaling 是通过 Steam 提供的 Windows 图像缩放与帧生成工具，可用于缺少原生升频或插帧的游戏和窗口化应用。
+![ComfyUI 工作流界面](assets/software/comfyui.png)
 
-- **功能：** LSFG 帧生成、LS1/FSR/NIS 缩放、整数缩放、Anime4K、游戏配置文件、自动触发和双 GPU 卸载。
-- **优点：** 对老游戏、模拟器和锁帧游戏兼容性广；不要求游戏原生集成；可灵活平衡画质、负载与流畅度。
-- **官网：** [Steam：Lossless Scaling](https://store.steampowered.com/app/993090/Lossless_Scaling/)
+ComfyUI 是基于节点工作流的 AI 图像与视频生成工具，用可复用的流程连接模型、采样器、ControlNet 和后处理。
+
+- **功能：** 节点式工作流、图像与视频生成、模型和 LoRA 管理、自定义节点、API 调用、批量任务。
+- **优点：** 开源免费；工作流可保存、复用和分享；社区节点生态丰富；本地运行，数据可控；支持 Windows、macOS 和 Linux。
+- **官网：** [comfy.org](https://www.comfy.org/)
+- **GitHub：** [comfyanonymous/ComfyUI](https://github.com/comfyanonymous/ComfyUI)
+
+> 本地生成对显卡显存有要求；节点和模型组合有一定学习成本，建议先从小工作流开始。
+
+#### n8n
+
+![n8n 工作流界面](assets/software/n8n.png)
+
+n8n 是源码开放的工作流自动化平台，用可视化节点把 API、数据库、消息服务和 AI 模型连接成自动化流程，支持自托管。
+
+- **功能：** 可视化节点编排、定时与 Webhook 触发、数百种服务集成、代码节点、AI/LLM 节点、自托管与云版本。
+- **优点：** 可自托管，数据和流程留在自己环境；集成覆盖面广；适合把重复的同步、通知和内容处理自动化。
+- **官网：** [n8n.io](https://n8n.io/)
+- **GitHub：** [n8n-io/n8n](https://github.com/n8n-io/n8n)
+
+> 采用 fair-code 许可，商用与再分发前请阅读授权条款；自托管需要自行维护服务器、备份和升级。
+
+#### VMware Workstation
+
+![VMware Workstation 图标](assets/software/vmware-workstation.png)
+
+VMware Workstation 是桌面虚拟机软件，可以在一台电脑上创建和运行多个隔离的操作系统，适合开发测试、系统体验和软件兼容性验证。
+
+- **功能：** 创建与克隆虚拟机、快照与回滚、虚拟网络、USB 与显卡加速、远程连接、多系统并行。
+- **优点：** 成熟稳定；快照回滚方便；个人使用已免费；支持 Windows 和 Linux 宿主机；适合搭建隔离环境和测试新系统。
+- **官网：** [vmware.com](https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion)
+
+> 个人免费，商用仍需授权；宿主机内存和硬盘要留足余量，运行虚拟机前建议关闭占用较高的程序。
+
+### 协作与通讯
+
+#### Slack
+
+![Slack 界面](assets/software/slack.jpg)
+
+Slack 是以频道和线程为核心的团队协作与即时通讯平台，适合团队沟通、项目协作和外部伙伴联络。
+
+- **功能：** 频道与私信、线程回复、文件共享、语音与视频通话、Canvas、工作流自动化、应用与机器人集成。
+- **优点：** 信息按频道和线程组织，检索清晰；集成生态成熟；支持 Windows、macOS、Linux、Android、iOS 和网页版。
+- **官网：** [slack.com](https://slack.com/)
+
+> 免费版有消息历史和集成数量限制，团队长期使用通常需要付费方案。
+
+#### Telegram
+
+![Telegram 桌面端界面](assets/software/telegram.png)
+
+Telegram 是跨平台即时通讯应用，以云端同步、超大群组/频道和机器人生态著称。
+
+- **功能：** 云同步聊天、群组与频道、大文件传输、私密聊天（端到端加密需手动开启）、机器人、多端同时登录。
+- **优点：** 多端消息同步顺畅；频道和群组容量大；桌面客户端开源；支持 Windows、macOS、Linux、Android、iOS 和网页版。
+- **官网：** [telegram.org](https://telegram.org/)
+- **GitHub：** [telegramdesktop/tdesktop](https://github.com/telegramdesktop/tdesktop)
+
+> 仅“私密聊天”提供端到端加密；谨慎点击陌生链接和文件，并遵守所在地法律与平台规则。
+
+#### Discord
+
+![Discord 界面](assets/software/discord.jpg)
+
+Discord 是面向社区的语音、视频和文字聊天平台，广泛用于游戏、开源项目和学习社群。
+
+- **功能：** 服务器与频道、语音和视频通话、屏幕共享、私信、机器人、活动与 Stage、跨设备同步。
+- **优点：** 语音稳定、社群组织方便；免费版功能已够日常使用；支持 Windows、macOS、Linux、Android、iOS 和网页版。
+- **官网：** [discord.com](https://discord.com/)
+
+> 公开服务器内容复杂，注意隐私与诈骗风险；部分地区和网络环境下语音连接可能不稳定。
 
 ## 浏览器插件
 
@@ -389,7 +597,9 @@ Lossless Scaling 是通过 Steam 提供的 Windows 图像缩放与帧生成工�
 
 > 安装前请核对扩展发布者、权限和隐私说明，并尽量使用官方商店或项目仓库。视频下载功能仅用于自己创作、已获授权或平台允许下载的内容；不要用于规避会员、付费或地区限制。
 
-### AdGuard 广告拦截器
+### 广告拦截与下载
+
+#### AdGuard 广告拦截器
 
 ![AdGuard 广告拦截器界面](assets/extensions/adguard.png)
 
@@ -400,49 +610,7 @@ AdGuard 广告拦截器是一款跨浏览器的内容过滤扩展，可减少网
 - **安装：** [Chrome 应用商店](https://chromewebstore.google.com/detail/adguard-adblocker/bgnkhhnnamicmpeenaelnjfhikgbkllg) · [官方网站](https://adguard.com/zh_cn/adguard-browser-extension/overview.html)
 - **GitHub：** [AdguardTeam/AdguardBrowserExtension](https://github.com/AdguardTeam/AdguardBrowserExtension)
 
-### 篡改猴（Tampermonkey）
-
-![篡改猴界面](assets/extensions/tampermonkey.png)
-
-篡改猴是一款用户脚本管理器，让浏览器可以安装并运行针对特定网页的自定义脚本。
-
-- **功能：** 安装、编辑、启停和更新用户脚本，按网址匹配运行规则，管理脚本权限、存储、备份与同步。
-- **优点：** 用户脚本生态庞大；脚本管理集中；编辑器和更新机制完善；可用于给常用网站补充个性化功能。
-- **安装：** [官方网站与浏览器安装入口](https://www.tampermonkey.net/)
-
-### 青柠起始页
-
-![青柠起始页界面](assets/extensions/lime-start.png)
-
-青柠起始页是一款简洁的中文浏览器新标签页扩展，把搜索、快捷入口和背景美化放在同一页面。
-
-- **功能：** 多搜索引擎、网站快捷方式与文件夹、便签、静态或动态壁纸、必应每日壁纸和深色模式。
-- **优点：** 页面清爽、没有多余资讯流；自定义选项丰富；常用网站入口直观；适合替换浏览器默认新标签页。
-- **安装：** [Chrome 应用商店](https://chromewebstore.google.com/detail/aajmeahnoefldipnjgodkobfdcpmapno) · [官方网站](https://limestart.cn/)
-
-### 浮图秀（PhotoShow）
-
-![浮图秀界面](assets/extensions/photoshow.png)
-
-浮图秀可以在鼠标悬停于网页缩略图时弹出高清预览，适合快速查看图片而不必逐个打开详情页。
-
-- **功能：** 悬停查看大图，保存、复制或在新标签页打开图片，并支持旋转、翻转等快捷操作及大量常见网站。
-- **优点：** 减少反复点开和返回；预览速度快；快捷键操作顺手；支持的网站范围广。
-- **安装：** [Chrome 应用商店](https://chromewebstore.google.com/detail/浮图秀/mgpdnhlllbpncjpgokgfogidhoegebod)
-- **GitHub：** [Mr-VincentW/PhotoShow](https://github.com/Mr-VincentW/PhotoShow)（历史源码仓库；Manifest V3 迁移后的商店版本仍在维护，但仓库不再同步更新）
-
-### 扩展管理器（Extension Manager）
-
-![扩展管理器界面](assets/extensions/extension-manager.png)
-
-Extension Manager 用一个弹出面板集中管理已经安装的浏览器扩展，适合扩展数量较多的用户。
-
-- **功能：** 搜索、启用和停用扩展，创建分组和批量操作，按网址、浏览器配置、系统或时间编写自动开关规则，并支持扩展清单导入导出。
-- **优点：** 不必反复进入浏览器扩展页面；自动规则适合工作、娱乐等不同场景；迁移扩展方便；开源且不收集用户隐私数据。
-- **安装：** [Chrome 应用商店](https://chromewebstore.google.com/detail/extension-manager/efajbgpnlnobnkgdcgcnclngeolnmggp) · [官方文档](https://ext.jgrass.cc/)
-- **GitHub：** [JasonGrass/auto-extension-manager](https://github.com/JasonGrass/auto-extension-manager)
-
-### NeatDownloadManager Extension
+#### NeatDownloadManager Extension
 
 ![NeatDownloadManager Extension 界面](assets/extensions/neat-download-manager-extension.png)
 
@@ -454,7 +622,7 @@ NeatDownloadManager Extension 是 Neat Download Manager 桌面程序的浏览器
 
 > 使用前需要先安装并运行 Neat Download Manager 桌面程序，扩展本身不是独立下载器。
 
-### IDM Integration Module
+#### IDM Integration Module
 
 ![IDM Integration Module 界面](assets/extensions/idm-integration-module.png)
 
@@ -466,25 +634,59 @@ IDM Integration Module 是 Internet Download Manager 的官方浏览器集成扩
 
 > 使用前需要先安装 Internet Download Manager 桌面程序；请只从 IDM 官方说明链接进入商店，避免安装仿冒扩展。
 
+### 页面与效率
+
+#### 篡改猴（Tampermonkey）
+
+![篡改猴界面](assets/extensions/tampermonkey.png)
+
+篡改猴是一款用户脚本管理器，让浏览器可以安装并运行针对特定网页的自定义脚本。
+
+- **功能：** 安装、编辑、启停和更新用户脚本，按网址匹配运行规则，管理脚本权限、存储、备份与同步。
+- **优点：** 用户脚本生态庞大；脚本管理集中；编辑器和更新机制完善；可用于给常用网站补充个性化功能。
+- **安装：** [官方网站与浏览器安装入口](https://www.tampermonkey.net/)
+
+#### 青柠起始页
+
+![青柠起始页界面](assets/extensions/lime-start.png)
+
+青柠起始页是一款简洁的中文浏览器新标签页扩展，把搜索、快捷入口和背景美化放在同一页面。
+
+- **功能：** 多搜索引擎、网站快捷方式与文件夹、便签、静态或动态壁纸、必应每日壁纸和深色模式。
+- **优点：** 页面清爽、没有多余资讯流；自定义选项丰富；常用网站入口直观；适合替换浏览器默认新标签页。
+- **安装：** [Chrome 应用商店](https://chromewebstore.google.com/detail/aajmeahnoefldipnjgodkobfdcpmapno) · [官方网站](https://limestart.cn/)
+
+#### 浮图秀（PhotoShow）
+
+![浮图秀界面](assets/extensions/photoshow.png)
+
+浮图秀可以在鼠标悬停于网页缩略图时弹出高清预览，适合快速查看图片而不必逐个打开详情页。
+
+- **功能：** 悬停查看大图，保存、复制或在新标签页打开图片，并支持旋转、翻转等快捷操作及大量常见网站。
+- **优点：** 减少反复点开和返回；预览速度快；快捷键操作顺手；支持的网站范围广。
+- **安装：** [Chrome 应用商店](https://chromewebstore.google.com/detail/浮图秀/mgpdnhlllbpncjpgokgfogidhoegebod)
+- **GitHub：** [Mr-VincentW/PhotoShow](https://github.com/Mr-VincentW/PhotoShow)（历史源码仓库；Manifest V3 迁移后的商店版本仍在维护，但仓库不再同步更新）
+
+#### 扩展管理器（Extension Manager）
+
+![扩展管理器界面](assets/extensions/extension-manager.png)
+
+Extension Manager 用一个弹出面板集中管理已经安装的浏览器扩展，适合扩展数量较多的用户。
+
+- **功能：** 搜索、启用和停用扩展，创建分组和批量操作，按网址、浏览器配置、系统或时间编写自动开关规则，并支持扩展清单导入导出。
+- **优点：** 不必反复进入浏览器扩展页面；自动规则适合工作、娱乐等不同场景；迁移扩展方便；开源且不收集用户隐私数据。
+- **安装：** [Chrome 应用商店](https://chromewebstore.google.com/detail/extension-manager/efajbgpnlnobnkgdcgcnclngeolnmggp) · [官方文档](https://ext.jgrass.cc/)
+- **GitHub：** [JasonGrass/auto-extension-manager](https://github.com/JasonGrass/auto-extension-manager)
+
 ## 安卓软件
 
 这里整理了 8 款安卓软件。部分软件同时提供 Windows、macOS、iOS 或 Linux 版本，每个条目都单独标明平台。
 
 > 文件修改、无障碍、ADB、Shizuku、Root 和系统调优功能可能影响数据或设备稳定性，操作前请备份重要资料并确认自己理解相关权限。
 
-### LocalSend
+### 系统与权限
 
-![LocalSend 安卓界面](assets/android/localsend.png)
-
-LocalSend 是一款免费、开源的局域网文件传输工具，可以在不同系统的设备之间直接发送文件、文件夹和文本，无需云盘账号。
-
-- **平台：** Android、iOS/iPadOS、Windows、macOS、Linux。
-- **功能：** 自动发现同一局域网中的设备，发送文件、文件夹和文本，通过 HTTPS 加密传输，并可设置接收确认与 PIN 验证。
-- **优点：** 跨平台覆盖完整；无需登录、互联网或第三方服务器；传输过程不压缩文件；界面简单。
-- **官网/下载：** [localsend.org](https://localsend.org/)
-- **GitHub：** [localsend/localsend](https://github.com/localsend/localsend)
-
-### MT 管理器
+#### MT 管理器
 
 ![MT 管理器界面](assets/android/mt-manager.png)
 
@@ -497,32 +699,7 @@ MT 管理器是一款面向 Android 高级用户的双窗口文件管理与 APK 
 
 > 修改 APK、应用资源或他人程序时，请确保文件属于你本人或已获得明确授权，并遵守软件许可和当地法律。
 
-### Via 浏览器
-
-![Via 浏览器界面](assets/android/via.png)
-
-Via 是一款强调轻量、速度和自定义的移动浏览器，适合不喜欢资讯流和臃肿功能的用户。
-
-- **平台：** Android、iOS。
-- **功能：** 多搜索引擎、广告过滤、夜间模式、书签与设置同步、网页保存、翻译、桌面模式、用户脚本和首页自定义。
-- **优点：** 安装体积小；启动和浏览速度快；界面克制；首页、工具栏和网站设置具有较高自定义度。
-- **官网/下载：** [viayoo.com](https://www.viayoo.com/) · [Google Play](https://play.google.com/store/apps/details?id=mark.via.gp)
-
-### LX Music（洛雪音乐）
-
-![LX Music 界面](assets/android/lx-music.png)
-
-LX Music 是免费、开源的跨平台音乐播放器与音乐查找工具，适合管理歌单、本地音乐和自定义音源。
-
-- **平台：** Android、Windows、macOS、Linux。
-- **功能：** 音乐搜索与播放、歌单和收藏管理、歌词、桌面歌词、自定义音源，以及通过自建同步服务同步桌面端和移动端数据。
-- **优点：** 免费、开源、无广告；桌面端与 Android 体验统一；界面清爽；自定义和同步能力丰富。
-- **官网/下载：** [官方文档与下载说明](https://lxmusic.toside.cn/)
-- **GitHub：** [桌面版](https://github.com/lyswhut/lx-music-desktop) · [移动版](https://github.com/lyswhut/lx-music-mobile)
-
-> 项目本身不等于音乐版权授权。请只接入合法音源，并在内容授权允许的范围内播放或下载。
-
-### Shizuku
+#### Shizuku
 
 ![Shizuku 界面](assets/android/shizuku.png)
 
@@ -536,7 +713,7 @@ Shizuku 是一个开源的 Android 权限桥接工具，让支持它的应用通
 
 > Shizuku 不会自动赋予所有 Root 能力，ADB 权限也会随系统版本和设备而不同。只授权可信应用，并在执行系统级操作前确认后果。
 
-### GKD
+#### GKD
 
 ![GKD 图标](assets/android/gkd.png)
 
@@ -550,7 +727,7 @@ GKD 是一款开源的 Android 自定义屏幕点击工具，通过无障碍服�
 
 > GKD 默认不提供具体规则。无障碍权限能够读取界面并执行点击，请只使用可信订阅，安装前查看规则内容和适用范围。
 
-### 清浊
+#### 清浊
 
 ![清浊界面](assets/android/qingzhuo.png)
 
@@ -563,7 +740,7 @@ GKD 是一款开源的 Android 自定义屏幕点击工具，通过无障碍服�
 
 > 清理前应检查待删除清单，并为照片、聊天附件和工作文件保留备份；不要把“扫描到”直接等同于“可以安全删除”。
 
-### Scene
+#### Scene
 
 ![Scene 界面](assets/android/scene.png)
 
@@ -577,39 +754,97 @@ Scene 是面向 Android 高级用户的系统监控与性能调节工具，可�
 
 > ADB、Shizuku 和 Root 模式能开放不同功能。修改频率、温控、充电或系统参数存在不稳定、过热、耗电和数据风险；不了解某个选项时请保持默认值。
 
+### 浏览、音乐与传输
+
+#### Via 浏览器
+
+![Via 浏览器界面](assets/android/via.png)
+
+Via 是一款强调轻量、速度和自定义的移动浏览器，适合不喜欢资讯流和臃肿功能的用户。
+
+- **平台：** Android、iOS。
+- **功能：** 多搜索引擎、广告过滤、夜间模式、书签与设置同步、网页保存、翻译、桌面模式、用户脚本和首页自定义。
+- **优点：** 安装体积小；启动和浏览速度快；界面克制；首页、工具栏和网站设置具有较高自定义度。
+- **官网/下载：** [viayoo.com](https://www.viayoo.com/) · [Google Play](https://play.google.com/store/apps/details?id=mark.via.gp)
+
+#### LX Music（洛雪音乐）
+
+![LX Music 界面](assets/android/lx-music.png)
+
+LX Music 是免费、开源的跨平台音乐播放器与音乐查找工具，适合管理歌单、本地音乐和自定义音源。
+
+- **平台：** Android、Windows、macOS、Linux。
+- **功能：** 音乐搜索与播放、歌单和收藏管理、歌词、桌面歌词、自定义音源，以及通过自建同步服务同步桌面端和移动端数据。
+- **优点：** 免费、开源、无广告；桌面端与 Android 体验统一；界面清爽；自定义和同步能力丰富。
+- **官网/下载：** [官方文档与下载说明](https://lxmusic.toside.cn/)
+- **GitHub：** [桌面版](https://github.com/lyswhut/lx-music-desktop) · [移动版](https://github.com/lyswhut/lx-music-mobile)
+
+> 项目本身不等于音乐版权授权。请只接入合法音源，并在内容授权允许的范围内播放或下载。
+
+#### LocalSend
+
+![LocalSend 安卓界面](assets/android/localsend.png)
+
+LocalSend 是一款免费、开源的局域网文件传输工具，可以在不同系统的设备之间直接发送文件、文件夹和文本，无需云盘账号。
+
+- **平台：** Android、iOS/iPadOS、Windows、macOS、Linux。
+- **功能：** 自动发现同一局域网中的设备，发送文件、文件夹和文本，通过 HTTPS 加密传输，并可设置接收确认与 PIN 验证。
+- **优点：** 跨平台覆盖完整；无需登录、互联网或第三方服务器；传输过程不压缩文件；界面简单。
+- **官网/下载：** [localsend.org](https://localsend.org/)
+- **GitHub：** [localsend/localsend](https://github.com/localsend/localsend)
+
 ## 网站
 
-这里整理了 4 个用途较广的网站，涵盖游戏模组、开发协作与数字文献检索。
+这里整理了 8 个用途较广的网站，涵盖 AI 服务、开发协作、游戏模组、社交与数字文献检索。
 
 > 使用网站前请核对域名、账号安全、服务条款和当地法律。下载模组、代码、电子书或论文时，请确认来源可信并拥有相应的访问和使用权。
 
-### Nexus Mods
+### AI 服务与技能
 
-![Nexus Mods 网站标识](assets/websites/nexus-mods.png)
+#### OpenRouter
 
-Nexus Mods 是覆盖大量单机游戏的模组分享与发现平台，适合寻找社区制作的玩法、画面、界面和便利性改造。
+![OpenRouter 网站标识](assets/websites/openrouter.png)
 
-- **用途：** 浏览、筛选、下载和管理游戏模组，查看作者说明、依赖项、版本兼容性、用户反馈与合集。
-- **功能：** 游戏专区、分类与搜索、模组页面、图片和视频预览、评论、Collections 合集，以及与 Vortex 管理器的联动。
-- **优点：** 覆盖游戏多；社区和资料积累成熟；版本、依赖与更新信息相对集中；适合从发现模组一路走到安装管理。
-- **网址：** [nexusmods.com](https://www.nexusmods.com/)
+OpenRouter 是聚合多家大模型服务商的统一调用平台，用一个账号和一套接口就能访问不同厂商的模型。
 
-> 安装模组前请备份存档，核对游戏版本和依赖，并遵守作者许可及游戏发行商的联机规则。
+- **用途：** 对比和调用多家大模型，按任务选择模型与价格档位。
+- **功能：** 统一 OpenAI 兼容接口、模型路由与自动回退、价格与上下文对比、用量统计、部分免费模型、团队密钥管理。
+- **优点：** 免去逐家申请和切换 SDK；便于用同一提示词横向测试模型；按量计费，账单集中。
+- **网址：** [openrouter.ai](https://openrouter.ai/)
 
-### GameBanana
+> 这是第三方聚合服务，可用模型、价格、数据策略和地区限制以平台实时说明为准。
 
-![GameBanana 网站预览](assets/websites/gamebanana.png)
+#### Civitai（C 站）
 
-GameBanana 是老牌游戏改造社区，集中展示由玩家制作的模组、皮肤、地图、声音、工具和教程。
+![Civitai 网站标识](assets/websites/civitai.png)
 
-- **用途：** 为支持社区改造的游戏寻找外观、关卡、音频和玩法内容，也可发布作品并参与讨论。
-- **功能：** 按游戏与内容类型浏览、搜索和下载，评分与评论、作品展示、教程、请求和社区交流。
-- **优点：** 社区创作氛围浓；许多小型或长青游戏拥有独立专区；预览素材和用户反馈便于安装前判断质量。
-- **网址：** [gamebanana.com](https://gamebanana.com/)
+Civitai 是 AI 绘画模型、LoRA、工作流和作品的分享社区，常被中文用户称为“C 站”。
 
-> 社区上传内容并不等于官方背书；下载前应核对作者、更新时间、文件说明与授权范围。
+- **用途：** 查找和下载 Stable Diffusion 等生态的模型、LoRA 与工作流，参考他人作品和生成参数。
+- **功能：** 模型与 LoRA 检索、示例图与参数、在线生成（Buzz）、教程与讨论、API、站点源码开源。
+- **优点：** 模型资源集中，示例参数便于复现；社区活跃、更新快；可按基础模型和用途筛选。
+- **网址：** [civitai.com](https://civitai.com/)
+- **GitHub：** [civitai/civitai](https://github.com/civitai/civitai)
 
-### GitHub
+> 下载模型前核对许可、来源和文件安全；部分内容需要登录或年龄确认，请遵守平台规则和当地法律。
+
+#### skills.sh
+
+![skills.sh 网站标识](assets/websites/skills-sh.jpeg)
+
+skills.sh 是 Agent Skills（智能体技能包）的目录与排行站点，配套命令行工具用于搜索、比较和安装技能。
+
+- **用途：** 发现和安装可复用的 Agent Skills，比较不同技能的使用量与维护情况。
+- **功能：** 技能排行榜与搜索、安装量与仓库信息、一行命令安装（`npx skills add <owner/repo>`）、公开的技能审计信息。
+- **优点：** 把分散在 GitHub 的技能集中起来；按实际安装量排序，便于筛选；CLI 开源可审查。
+- **网址：** [skills.sh](https://skills.sh/)
+- **GitHub：** [vercel-labs/skills](https://github.com/vercel-labs/skills)
+
+> 技能本质上是会执行的指令和脚本，安装前请阅读来源仓库与权限说明，只安装可信来源。
+
+### 开发与游戏资源
+
+#### GitHub
 
 ![GitHub 标识](assets/websites/github.png)
 
@@ -622,7 +857,48 @@ GitHub 是以 Git 仓库为核心的代码托管与协作平台，也常被开�
 
 > GitHub 只是托管平台，仓库或附件不一定安全、官方或持续维护；请核对所有者、Release 来源、签名或校验值。
 
-### Z-Library（谨慎使用）
+#### Nexus Mods
+
+![Nexus Mods 网站标识](assets/websites/nexus-mods.png)
+
+Nexus Mods 是覆盖大量单机游戏的模组分享与发现平台，适合寻找社区制作的玩法、画面、界面和便利性改造。
+
+- **用途：** 浏览、筛选、下载和管理游戏模组，查看作者说明、依赖项、版本兼容性、用户反馈与合集。
+- **功能：** 游戏专区、分类与搜索、模组页面、图片和视频预览、评论、Collections 合集，以及与 Vortex 管理器的联动。
+- **优点：** 覆盖游戏多；社区和资料积累成熟；版本、依赖与更新信息相对集中；适合从发现模组一路走到安装管理。
+- **网址：** [nexusmods.com](https://www.nexusmods.com/)
+
+> 安装模组前请备份存档，核对游戏版本和依赖，并遵守作者许可及游戏发行商的联机规则。
+
+#### GameBanana
+
+![GameBanana 网站预览](assets/websites/gamebanana.png)
+
+GameBanana 是老牌游戏改造社区，集中展示由玩家制作的模组、皮肤、地图、声音、工具和教程。
+
+- **用途：** 为支持社区改造的游戏寻找外观、关卡、音频和玩法内容，也可发布作品并参与讨论。
+- **功能：** 按游戏与内容类型浏览、搜索和下载，评分与评论、作品展示、教程、请求和社区交流。
+- **优点：** 社区创作氛围浓；许多小型或长青游戏拥有独立专区；预览素材和用户反馈便于安装前判断质量。
+- **网址：** [gamebanana.com](https://gamebanana.com/)
+
+> 社区上传内容并不等于官方背书；下载前应核对作者、更新时间、文件说明与授权范围。
+
+### 社交与电子书
+
+#### X（推特）
+
+![X 网站标识](assets/websites/x.png)
+
+X（原 Twitter）是以短帖、转发和实时讨论为核心的社交平台，适合跟踪新闻、创作者和公共话题。
+
+- **用途：** 关注账号与话题，获取实时信息、观点和创作者动态。
+- **功能：** 发帖、转帖、回复、关注列表、搜索与趋势、私信、Spaces 语音直播、列表与书签。
+- **优点：** 信息传播速度快，公共事件和行业讨论集中；网页和移动端都能使用。
+- **网址：** [x.com](https://x.com/)
+
+> 平台内容质量参差，注意甄别信息真伪与账号可信度；部分地区访问受限，请遵守当地法规。
+
+#### Z-Library（谨慎使用）
 
 ![Z-Library 历史页面预览](assets/websites/z-library.png)
 

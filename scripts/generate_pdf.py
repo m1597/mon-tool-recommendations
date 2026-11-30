@@ -32,7 +32,7 @@ def validate_source() -> int:
     if r"\maketitle" not in source or r"\tableofcontents" not in source:
         raise SystemExit("TeX 必须使用 ElegantBook 原生封面和目录。")
 
-    readme_names = re.findall(r"^### (.+)$", README.read_text(encoding="utf-8"), re.MULTILINE)
+    readme_names = re.findall(r"^#### (.+)$", README.read_text(encoding="utf-8"), re.MULTILINE)
     tex_names = re.findall(r"^\s*\\hypertarget\{entry-\d+\}\{\}\\section\[[^\n]+?\]\{(.+)\}$", source, re.MULTILINE)
     if tex_names != readme_names:
         raise SystemExit("TeX 与中文 README 的条目或顺序不一致；请同步编辑模板 .tex。")

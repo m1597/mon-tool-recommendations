@@ -6,14 +6,30 @@
 
 > Images come from each project's official website, official app store, official account, GitHub page, or a neutral reference page and are included only to illustrate its interface and purpose.
 
-This guide collects 53 projects I use or recommend, organized into desktop software, browser extensions, Android apps, and websites. Each entry includes an overview, key features, advantages, and an official link; open-source projects also include their GitHub repository.
+This guide collects 71 projects I use or recommend, organized into desktop software, browser extensions, Android apps, and websites across 16 thematic groups. Each entry includes an overview, key features, advantages, and an official link; open-source projects also include their GitHub repository.
 
 ## Contents
 
-1. [Desktop Software](#desktop-software) (34 entries)
-2. [Browser Extensions](#browser-extensions) (7 entries)
-3. [Android Apps](#android-apps) (8 entries)
-4. [Websites](#websites) (4 entries)
+- [Desktop Software](#desktop-software) (48 entries)
+  - [Media Playback](#media-playback) (7 entries)
+  - [Screen Recording and Streaming](#screen-recording-and-streaming) (3 entries)
+  - [Creation and Design](#creation-and-design) (3 entries)
+  - [Documents and Productivity](#documents-and-productivity) (6 entries)
+  - [System Utilities](#system-utilities) (9 entries)
+  - [Desktop Customization](#desktop-customization) (3 entries)
+  - [Network and Downloads](#network-and-downloads) (6 entries)
+  - [AI and Development](#ai-and-development) (8 entries)
+  - [Collaboration and Communication](#collaboration-and-communication) (3 entries)
+- [Browser Extensions](#browser-extensions) (7 entries)
+  - [Ad Blocking and Downloads](#ad-blocking-and-downloads) (3 entries)
+  - [Page and Productivity](#page-and-productivity) (4 entries)
+- [Android Apps](#android-apps) (8 entries)
+  - [System and Permissions](#system-and-permissions) (5 entries)
+  - [Browsing, Music and Transfer](#browsing-music-and-transfer) (3 entries)
+- [Websites](#websites) (8 entries)
+  - [AI Services and Skills](#ai-services-and-skills) (3 entries)
+  - [Development and Game Resources](#development-and-game-resources) (3 entries)
+  - [Social and E-books](#social-and-e-books) (2 entries)
 
 > Selection principle: the author recommends only broadly useful software, browser extensions, Android apps, and websites that suit many users. Highly specialized tools and websites serving narrow scenarios are outside this list.
 
@@ -23,7 +39,88 @@ This guide collects 53 projects I use or recommend, organized into desktop softw
 
 ## Desktop Software
 
-### OBS Studio
+Desktop software is split into nine groups by purpose: media playback, screen recording and streaming, creation and design, documents and productivity, system utilities, desktop customization, network and downloads, AI and development, and collaboration and communication.
+
+### Media Playback
+
+#### VLC
+
+![VLC media player interface](assets/software/vlc.jpg)
+
+VLC is a free, open-source, cross-platform media player that plays almost every common audio and video format and network stream.
+
+- **Features:** Local audio and video playback, network streaming protocols, subtitle loading and sync, audio track switching, screen recording, transcoding, and plug-in extensions.
+- **Advantages:** Free, open source, and ad-free; outstanding format compatibility, including obscure codecs; available on Windows, macOS, Linux, Android, and iOS.
+- **Website:** [videolan.org/vlc](https://www.videolan.org/vlc/)
+- **GitHub:** [videolan/vlc](https://github.com/videolan/vlc)
+
+#### PotPlayer (64-bit)
+
+![PotPlayer (64-bit) interface](assets/software/potplayer.png)
+
+PotPlayer is a Windows media player with broad format compatibility and highly detailed playback controls.
+
+- **Features:** Local/network media, built-in codecs, hardware acceleration, subtitle synchronization, playlists, processing, capture, and 360° video.
+- **Advantages:** Excellent format support; efficient high-resolution playback; extensive subtitle and filter controls; supports deep customization.
+- **Website:** [potplayer.daum.net](https://potplayer.daum.net/)
+
+#### foobar2000
+
+![foobar2000 interface](assets/software/foobar2000.png)
+
+foobar2000 is an audio player known for local-library management and deep customization, especially useful for large personal music collections.
+
+- **Features:** Mainstream audio formats, gapless playback, ReplayGain, tag editing, CD ripping, conversion, internet radio, DSP, and components.
+- **Advantages:** Lightweight and stable; excellent metadata management; highly customizable interface, shortcuts, and playback chain; rich ecosystem.
+- **Website:** [foobar2000.org](https://www.foobar2000.org/)
+
+#### Honeyview
+
+![Honeyview interface](assets/software/honeyview.png)
+
+Honeyview is a lightweight image viewer from Bandisoft, particularly good at browsing images, animations, and comics inside archives.
+
+- **Features:** Multi-format viewing, slideshows, EXIF/GPS data, rotation and zoom, direct archive viewing, and comic-reading mode.
+- **Advantages:** Starts quickly and is easy to use; browses images without extraction; convenient for comics and large image sets.
+- **Website:** [Bandisoft Honeyview](https://www.bandisoft.com/honeyview/) (development has ended; BandiView is the official successor)
+
+#### Spotify
+
+![Spotify interface](assets/software/spotify.png)
+
+Spotify is a cross-platform streaming service for music, podcasts, and audiobooks in supported markets.
+
+- **Features:** Online playback, personal/collaborative playlists, cross-device control, recommendations, Premium offline downloads, and yearly summaries.
+- **Advantages:** Broad catalog; mature recommendation and playlist ecosystem; seamless switching between devices; strong sharing features.
+- **Website:** [spotify.com](https://www.spotify.com/)
+
+#### Kazumi
+
+![Kazumi interface](assets/software/kazumi.png)
+
+Kazumi is an open-source anime discovery and streaming application driven by user-supplied collection rules.
+
+- **Features:** Search and schedules, rule sharing, multiple sources, danmaku, watchlists, history, speed control, downloads, DLNA, and Anime4K.
+- **Advantages:** Supports Android, Windows, macOS, Linux, and iOS; flexible rules; capable integrated player; active community.
+- **Website:** [kazumi.app](https://kazumi.app/)
+- **GitHub:** [Predidit/Kazumi](https://github.com/Predidit/Kazumi)
+
+#### AniCh
+
+![AniCh interface](assets/software/anich.png)
+
+AniCh is an open-source, cross-platform anime tracker and player that aggregates multiple online and BitTorrent sources, with danmaku, offline caching, and super-resolution enhancement.
+
+- **Features:** Multiple source switching, magnet/BitTorrent playback, aggregated danmaku with style controls, offline cache, watch lists, super-resolution, and installers for many platforms.
+- **Advantages:** Open source, free, and ad-free; a standalone player core; Windows, macOS, Linux, Android, iOS, and HarmonyOS builds.
+- **Website/Download:** [GitHub Releases](https://github.com/Sle2p/AniCh/releases)
+- **GitHub:** [Sle2p/AniCh](https://github.com/Sle2p/AniCh)
+
+> Anime sources come from third parties; follow local law and copyright rules and use the app only for content you are entitled to access.
+
+### Screen Recording and Streaming
+
+#### OBS Studio
 
 ![OBS Studio interface](assets/software/obs-studio.png)
 
@@ -34,7 +131,7 @@ OBS Studio is a free, open-source, cross-platform application for screen recordi
 - **Website:** [obsproject.com](https://obsproject.com/)
 - **GitHub:** [obsproject/obs-studio](https://github.com/obsproject/obs-studio)
 
-### Bandicam
+#### Bandicam
 
 ![Bandicam interface](assets/software/bandicam.png)
 
@@ -44,59 +141,44 @@ Bandicam is a commercial screen recorder focused on Windows desktop and game cap
 - **Advantages:** Easy to learn; strong hardware-encoding support; balances quality, performance, and file size through real-time compression.
 - **Website:** [bandicam.com](https://www.bandicam.com/)
 
-### Snipaste
+#### Lossless Scaling
 
-![Snipaste interface](assets/software/snipaste.jpg)
+![Lossless Scaling interface](assets/software/lossless-scaling.png)
 
-Snipaste is a desktop snipping and pinning tool for collecting references, annotating issues, and comparing on-screen material.
+Lossless Scaling is a Windows scaling and frame-generation utility distributed through Steam for games and windowed applications.
 
-- **Features:** Region capture, pixel-precise selection, color picking, arrows and text annotations, and pinning images, text, or clipboard content as floating windows.
-- **Advantages:** Fast workflow; resizable, translucent pinned windows; free for personal use; Windows, macOS, and Linux editions are available. Check the license for business and advanced use.
-- **Website:** [snipaste.com](https://www.snipaste.com/)
+- **Features:** LSFG frame generation, LS1/FSR/NIS scaling, integer scaling, Anime4K, game profiles, automatic activation, and dual-GPU offloading.
+- **Advantages:** Broad compatibility with older games, emulators, and frame-limited titles; no native game integration required; flexible quality/performance tradeoffs.
+- **Website:** [Lossless Scaling on Steam](https://store.steampowered.com/app/993090/Lossless_Scaling/)
 
-### Typora
+### Creation and Design
 
-![Typora interface](assets/software/typora.png)
+#### Blender
 
-Typora is a Markdown editor built around a focused, single-pane live-preview experience instead of separate source and preview panes.
+![Blender interface](assets/software/blender.png)
 
-- **Features:** Live Markdown rendering, tables, code blocks, math, Mermaid diagrams, outlines, file trees, themes, and multi-format export.
-- **Advantages:** Clean and distraction-free; intuitive editing of complex Markdown; polished CJK typography; excellent for notes and documentation.
-- **Website:** [typora.io](https://typora.io/)
+Blender is a free, open-source 3D creation suite covering modeling, sculpting, animation, rendering, compositing, and video editing, from personal practice to small-studio production.
 
-### Easy PDF
+- **Features:** Polygon modeling and sculpting, UV and materials, rigging and animation, Cycles/Eevee rendering, video editing, compositing, Python scripting, and add-ons.
+- **Advantages:** Complete feature set and completely free; Windows, macOS, and Linux; mature community tutorials, add-ons, and assets; strong 2D/3D hybrid workflows.
+- **Website:** [blender.org](https://www.blender.org/)
+- **GitHub:** [blender/blender](https://github.com/blender/blender) (official mirror; main repository at projects.blender.org)
 
-![Easy PDF interface](assets/software/easy-pdf.jpg)
+> The feature density is high, so the learning curve is steeper than that of an ordinary video editor.
 
-Easy PDF is a Windows PDF reader listed in Microsoft Store. Its publisher is MilesChing; it is not a Microsoft-developed application.
+#### DaVinci Resolve
 
-- **Features:** PDF reading, full-text search, bookmarks, printing, form filling, highlights, underlines, strikethroughs, and ink annotations.
-- **Advantages:** Clean WinUI interface; optimized for smooth reading of large files; frequently used reading and markup tools in one place. Check the current Store listing for pricing and features.
-- **Website:** [Microsoft Store: Easy PDF](https://apps.microsoft.com/detail/9p02klsbznmn)
+![DaVinci Resolve color page](assets/software/davinci-resolve.jpg)
 
-### STranslate
+DaVinci Resolve is Blackmagic Design's all-in-one editing, color grading, visual effects, and audio post-production application; the free edition covers most personal projects.
 
-![Official STranslate interface](assets/software/stranslate.png)
+- **Features:** Timeline editing, Fusion node-based effects, professional color grading, Fairlight audio, multicam, proxy editing, collaboration, and delivery.
+- **Advantages:** The free edition is watermark-free and close to complete; color tools are an industry benchmark; Windows, macOS, and Linux; Studio is a one-time purchase.
+- **Website:** [blackmagicdesign.com](https://www.blackmagicdesign.com/products/davinciresolve)
 
-STranslate is an open-source Windows translation and OCR utility for quickly looking up foreign text or extracting words from images.
+> It has meaningful GPU, VRAM, and storage requirements; use proxy media and reserve cache space for long projects.
 
-- **Features:** Selection, screenshot, and clipboard translation; OCR; comparison across translation providers; hotkeys; and plugins.
-- **Advantages:** Opens quickly and stays out of the way; lets users choose translation services; lightweight interface; extensible recognition and translation features.
-- **Website:** [stranslate.zggsong.com](https://stranslate.zggsong.com/)
-- **GitHub:** [STranslate/STranslate](https://github.com/STranslate/STranslate)
-
-### Serpent
-
-![Serpent interface](assets/software/serpent.png)
-
-Serpent is an open-source, cross-platform digital asset manager for game artists, VFX professionals, and graphic and motion designers.
-
-- **Features:** Manages images, video, audio, 3D models, and text assets with tags, ratings, descriptions, collections, fast filtering, AI analysis, WebDAV sync, plugins, scripts, and MCP control.
-- **Advantages:** Organizes many creative formats in one local library; provides clear search and previews; opens Eagle and Billfish libraries; offers strong automation and extension options.
-- **Website:** [serpent.dolag.work](https://serpent.dolag.work/)
-- **GitHub:** [dolag233/Serpent](https://github.com/dolag233/Serpent)
-
-### draw.io (diagrams.net)
+#### draw.io (diagrams.net)
 
 ![draw.io interface](assets/software/drawio.png)
 
@@ -107,104 +189,76 @@ draw.io, also known as diagrams.net, is a free, open-source diagramming applicat
 - **Website:** [drawio.com](https://www.drawio.com/)
 - **GitHub:** [jgraph/drawio-desktop](https://github.com/jgraph/drawio-desktop)
 
-### Watt Toolkit
+### Documents and Productivity
 
-![Watt Toolkit interface](assets/software/watt-toolkit.png)
+#### Typora
 
-Watt Toolkit, formerly Steam++, is a free, open-source, cross-platform toolbox built primarily for users of Steam and other gaming platforms.
+![Typora interface](assets/software/typora.png)
 
-- **Features:** Network acceleration, Steam account switching, local token management, game inventory and achievement tools, ASF integration, and utilities for popular gaming platforms.
-- **Advantages:** Combines frequent Steam-related tasks in one application; approachable interface; supports Windows, macOS, Linux, and mobile platforms; actively maintained by its community.
-- **Website:** [steampp.net](https://steampp.net/)
-- **GitHub:** [BeyondDimension/SteamTools](https://github.com/BeyondDimension/SteamTools)
+Typora is a Markdown editor built around a focused, single-pane live-preview experience instead of separate source and preview panes.
 
-### CC Switch
+- **Features:** Live Markdown rendering, tables, code blocks, math, Mermaid diagrams, outlines, file trees, themes, and multi-format export.
+- **Advantages:** Clean and distraction-free; intuitive editing of complex Markdown; polished CJK typography; excellent for notes and documentation.
+- **Website:** [typora.io](https://typora.io/)
 
-![CC Switch interface](assets/software/cc-switch.png)
+#### Obsidian
 
-CC Switch is an open-source, cross-platform configuration manager for AI coding tools including Claude Code, Codex, Gemini CLI, and OpenCode.
+![Obsidian interface](assets/software/obsidian.png)
 
-- **Features:** Adds and switches providers, manages API endpoints and models, synchronizes MCP configuration, manages prompts and skills, and supports configuration import, export, and backup.
-- **Advantages:** Avoids manually editing multiple configuration files; covers several coding agents in one interface; switches quickly; supports Windows, macOS, and Linux.
-- **Website:** [ccswitch.io](https://ccswitch.io/)
-- **GitHub:** [Hortus-Edenensis/cc-switch](https://github.com/Hortus-Edenensis/cc-switch)
+Obsidian is a local Markdown-based knowledge base and note-taking app built around backlinks, the graph view, and plug-ins.
 
-### ChatGPT (Codex)
+- **Features:** Markdown editing, backlinks and graph view, tags and full-text search, Canvas whiteboards, plug-ins and themes, local file storage, and paid Sync/Publish services.
+- **Advantages:** Notes stay as plain text on your device, easy to back up and migrate; rich plug-in ecosystem; Windows, macOS, Linux, Android, and iOS; free for personal use.
+- **Website:** [obsidian.md](https://obsidian.md/)
 
-![ChatGPT Codex interface](assets/software/chatgpt-codex.png)
+> A commercial license is required for business use; official Sync and Publish are paid, while third-party sync folders also work.
 
-The ChatGPT desktop app brings conversations, projects, and the Codex coding agent into one workspace for code, documents, and long-running tasks.
+#### STranslate
 
-- **Features:** Reads and edits project files, runs commands and tests, browses the web, works with supported desktop tools, creates documents and images, handles projects in parallel, and schedules tasks.
-- **Advantages:** Moves from a request to verified output; preserves project context; integrates Git workflows and review; keeps tasks and artifacts together in a desktop workspace.
-- **Website:** [ChatGPT desktop app](https://learn.chatgpt.com/docs/app)
-- **GitHub:** [openai/codex](https://github.com/openai/codex) (open-source Codex CLI)
+![Official STranslate interface](assets/software/stranslate.png)
 
-### ZCode
+STranslate is an open-source Windows translation and OCR utility for quickly looking up foreign text or extracting words from images.
 
-![ZCode interface](assets/software/zcode.png)
+- **Features:** Selection, screenshot, and clipboard translation; OCR; comparison across translation providers; hotkeys; and plugins.
+- **Advantages:** Opens quickly and stays out of the way; lets users choose translation services; lightweight interface; extensible recognition and translation features.
+- **Website:** [stranslate.zggsong.com](https://stranslate.zggsong.com/)
+- **GitHub:** [STranslate/STranslate](https://github.com/STranslate/STranslate)
 
-ZCode is Z.ai's open-source AI coding workspace with desktop, browser, and terminal interfaces for understanding and changing code.
+#### Easy PDF
 
-- **Features:** Runs coding agents in projects, browses and edits code, uses terminal tools, and manages workflows from a desktop app, web interface, or CLI.
-- **Advantages:** Multiple interfaces for one coding workflow; publicly available project and agent-runtime source; suitable for developers who want a customizable AI coding environment.
-- **Website:** [zcode.z.ai](https://zcode.z.ai/)
-- **GitHub:** [zai-org/ZCode](https://github.com/zai-org/ZCode)
+![Easy PDF interface](assets/software/easy-pdf.jpg)
 
-### Geek Uninstaller
+Easy PDF is a Windows PDF reader listed in Microsoft Store. Its publisher is MilesChing; it is not a Microsoft-developed application.
 
-![Geek Uninstaller interface](assets/software/geek-uninstaller.png)
+- **Features:** PDF reading, full-text search, bookmarks, printing, form filling, highlights, underlines, strikethroughs, and ink annotations.
+- **Advantages:** Clean WinUI interface; optimized for smooth reading of large files; frequently used reading and markup tools in one place. Check the current Store listing for pricing and features.
+- **Website:** [Microsoft Store: Easy PDF](https://apps.microsoft.com/detail/9p02klsbznmn)
 
-Geek Uninstaller is a lightweight Windows utility for removing desktop programs, Microsoft Store apps, and leftover files or entries.
+#### Snipaste
 
-- **Features:** Standard uninstall, leftover scanning, forced removal, registry/install-folder access, and software-list export.
-- **Advantages:** Portable single-file application; starts and scans quickly; more convenient than the built-in Windows list for troublesome software.
-- **Website:** [geekuninstaller.com](https://geekuninstaller.com/)
+![Snipaste interface](assets/software/snipaste.jpg)
 
-### HiBit Uninstaller
+Snipaste is a desktop snipping and pinning tool for collecting references, annotating issues, and comparing on-screen material.
 
-![HiBit Uninstaller interface](assets/software/hibit-uninstaller.jpg)
+- **Features:** Region capture, pixel-precise selection, color picking, arrows and text annotations, and pinning images, text, or clipboard content as floating windows.
+- **Advantages:** Fast workflow; resizable, translucent pinned windows; free for personal use; Windows, macOS, and Linux editions are available. Check the license for business and advanced use.
+- **Website:** [snipaste.com](https://www.snipaste.com/)
 
-HiBit Uninstaller is a Windows software removal and maintenance utility for uninstalling programs and cleaning up leftovers.
+#### Wispr Flow
 
-- **Features:** Standard, batch, and forced uninstallation; leftover file and registry scans; startup, Store app, and browser-extension management.
-- **Advantages:** Combines removal and maintenance tasks in one interface; portable option available; useful for difficult-to-remove applications.
-- **Website:** [HiBit official website](https://www.hibitsoft.ir/Uninstaller.html)
+![Wispr Flow interface](assets/software/wispr-flow.jpg)
 
-### DeskBox
+Wispr Flow is a voice dictation tool that turns speech into punctuated, formatted text in real time and works across applications.
 
-![DeskBox interface](assets/software/deskbox.png)
+- **Features:** Global voice input, automatic punctuation and cleanup, per-app tone adjustment, multilingual recognition, and shortcuts and commands.
+- **Advantages:** Reduces keyboard input for long-form dictation and quick notes; natural output; Windows and macOS support; works in chat, email, and document fields.
+- **Website:** [wisprflow.ai](https://wisprflow.ai/)
 
-DeskBox is a free, open-source Windows desktop organizer that uses native-feeling widgets to manage real folders and everyday information.
+> A free tier and paid subscription are available; check the official site for current pricing and platform support, and read the privacy policy for voice data handling.
 
-- **Features:** Desktop file zones, automatic organization, folder mapping, file stacks, to-dos, quick notes, search, weather, and media controls.
-- **Advantages:** Keeps files in normal folders; fits the Windows 10/11 visual style; local-first; supports x64 and ARM64.
-- **Website:** [deskbox.fun](https://deskbox.fun/)
-- **GitHub:** [Tianyu199509/DeskBox](https://github.com/Tianyu199509/DeskBox)
+### System Utilities
 
-### TranslucentTB
-
-![TranslucentTB effect](assets/software/translucenttb.png)
-
-TranslucentTB is an open-source Windows taskbar customization tool that can make the taskbar clear, translucent, or acrylic-style.
-
-- **Features:** Adjusts taskbar colors and transparency, with different appearances for open or maximized windows, the Start menu, and Search.
-- **Advantages:** Lightweight and low resource use; per-state appearance rules; supports Windows 10 and 11.
-- **Website:** [TranslucentTB official website](https://translucenttb.github.io/)
-- **GitHub:** [TranslucentTB/TranslucentTB](https://github.com/TranslucentTB/TranslucentTB)
-
-### Escrcpy
-
-![Escrcpy interface](assets/software/escrcpy.png)
-
-Escrcpy is a graphical Android device manager built on scrcpy, making it easier to display and control phones from a computer.
-
-- **Features:** USB/wireless ADB, low-latency mirroring and control, recording, screenshots, multi-device management, file/APK operations, mapping, and automation.
-- **Advantages:** Wraps scrcpy's performance in an approachable interface; cross-platform; requires no root access; useful for demos, testing, and device management.
-- **Website:** [Project homepage](https://github.com/viarotel-org/escrcpy)
-- **GitHub:** [viarotel-org/escrcpy](https://github.com/viarotel-org/escrcpy)
-
-### Everything
+#### Everything
 
 ![Everything interface](assets/software/everything.png)
 
@@ -214,7 +268,7 @@ Everything is a local filename search utility for Windows that builds a fast ind
 - **Advantages:** Extremely fast indexing and results; small installer; low resource usage; ideal for disks containing very large numbers of files.
 - **Website:** [voidtools.com](https://www.voidtools.com/)
 
-### QuickLook
+#### QuickLook
 
 ![QuickLook interface](assets/software/quicklook.png)
 
@@ -225,7 +279,17 @@ QuickLook is QL-Win's open-source file-preview tool for Windows: select a file i
 - **Website:** [QuickLook official website](https://quicklookapp.vercel.app/)
 - **GitHub:** [QL-Win/QuickLook](https://github.com/QL-Win/QuickLook)
 
-### PowerToys
+#### WizTree
+
+![WizTree interface](assets/software/wiztree.png)
+
+WizTree is a Windows disk-space analyzer designed to quickly identify the files and folders using the most storage.
+
+- **Features:** Folder tree and treemap views, size and count sorting, file-type statistics, filtering, result export, and cleanup assistance.
+- **Advantages:** Exceptionally fast NTFS scanning; makes disk usage easy to understand; portable edition available; excellent before cleanup.
+- **Website:** [diskanalyzer.com](https://diskanalyzer.com/)
+
+#### PowerToys
 
 ![PowerToys interface](assets/software/powertoys.png)
 
@@ -236,17 +300,30 @@ Microsoft PowerToys is an open-source suite of Windows enhancements maintained b
 - **Website:** [Microsoft Learn: PowerToys](https://learn.microsoft.com/windows/powertoys/)
 - **GitHub:** [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
 
-### WizTree
+#### Tuba Toolbox
 
-![WizTree interface](assets/software/wiztree.png)
+![Tuba Toolbox interface](assets/software/tuba-toolbox.png)
 
-WizTree is a Windows disk-space analyzer designed to quickly identify the files and folders using the most storage.
+Tuba Toolbox (图吧工具箱) is a portable Windows collection of hardware inspection and system-check tools, bundling CPU-Z, GPU-Z, CrystalDiskInfo, FurMark, and many others behind one launcher.
 
-- **Features:** Folder tree and treemap views, size and count sorting, file-type statistics, filtering, result export, and cleanup assistance.
-- **Advantages:** Exceptionally fast NTFS scanning; makes disk usage easy to understand; portable edition available; excellent before cleanup.
-- **Website:** [diskanalyzer.com](https://diskanalyzer.com/)
+- **Features:** Hardware overview, CPU/GPU/memory/disk/screen checks, stress testing, benchmarks, system maintenance, and a large set of small utilities.
+- **Advantages:** Portable and free of ads or bundleware; convenient for validating a new build or a second-hand purchase; tool versions update together instead of being downloaded one by one.
+- **Website:** [tbtool.cn](https://www.tbtool.cn/)
 
-### Huorong Internet Security
+> Download only from the official release site; search results often contain impostor sites and bundled "fast download" packages. Some diagnostic tools may trigger antivirus false positives.
+
+#### Escrcpy
+
+![Escrcpy interface](assets/software/escrcpy.png)
+
+Escrcpy is a graphical Android device manager built on scrcpy, making it easier to display and control phones from a computer.
+
+- **Features:** USB/wireless ADB, low-latency mirroring and control, recording, screenshots, multi-device management, file/APK operations, mapping, and automation.
+- **Advantages:** Wraps scrcpy's performance in an approachable interface; cross-platform; requires no root access; useful for demos, testing, and device management.
+- **Website:** [Project homepage](https://github.com/viarotel-org/escrcpy)
+- **GitHub:** [viarotel-org/escrcpy](https://github.com/viarotel-org/escrcpy)
+
+#### Huorong Internet Security
 
 ![Official Huorong 6.0 interface](assets/software/huorong.png)
 
@@ -258,39 +335,65 @@ Huorong is a Windows endpoint-security application combining malware protection,
 
 > Image source: [Huorong's official 6.0 product guide](https://www.huorong.cn/document/info/productions/1655).
 
-### DeepSeek Harness
+#### Geek Uninstaller
 
-![DeepSeek Harness interface](assets/software/deepseek-harness.png)
+![Geek Uninstaller interface](assets/software/geek-uninstaller.png)
 
-DeepSeek Harness is DeepSeek's local-first, extensible, open-source coding agent and agent runtime, currently in developer preview.
+Geek Uninstaller is a lightweight Windows utility for removing desktop programs, Microsoft Store apps, and leftover files or entries.
 
-- **Features:** Code reading and editing, shell and tool use, web search, skills, subagents, sandboxes, session tracing, and plugin composition.
-- **Advantages:** Its “everything is a plugin” design is extensible; traces can be resumed, forked, searched, and replayed; multiple runtime modes support experimentation.
-- **Website:** [deepseek.com/harness](https://www.deepseek.com/harness/)
-- **GitHub:** [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)
+- **Features:** Standard uninstall, leftover scanning, forced removal, registry/install-folder access, and software-list export.
+- **Advantages:** Portable single-file application; starts and scans quickly; more convenient than the built-in Windows list for troublesome software.
+- **Website:** [geekuninstaller.com](https://geekuninstaller.com/)
 
-### Clash Verge Rev
+#### HiBit Uninstaller
 
-![Clash Verge Rev interface](assets/software/clash-verge-rev.png)
+![HiBit Uninstaller interface](assets/software/hibit-uninstaller.jpg)
 
-Clash Verge Rev is an open-source, cross-platform proxy client based on Mihomo and Tauri, continuing the original Clash Verge project.
+HiBit Uninstaller is a Windows software removal and maintenance utility for uninstalling programs and cleaning up leftovers.
 
-- **Features:** Subscription/profile management, system proxy, TUN mode, visual node/rule editing, merge and script enhancements, and WebDAV backup.
-- **Advantages:** Supports Windows, macOS, and Linux; offers a clear interface and powerful configuration; follows community development closely.
-- **Website:** [clashverge.dev](https://www.clashverge.dev/)
-- **GitHub:** [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev)
+- **Features:** Standard, batch, and forced uninstallation; leftover file and registry scans; startup, Store app, and browser-extension management.
+- **Advantages:** Combines removal and maintenance tasks in one interface; portable option available; useful for difficult-to-remove applications.
+- **Website:** [HiBit official website](https://www.hibitsoft.ir/Uninstaller.html)
 
-### Neat Download Manager
+### Desktop Customization
 
-![Neat Download Manager interface](assets/software/neat-download-manager.png)
+#### Wallpaper Engine
 
-Neat Download Manager is a free download manager for Windows and macOS emphasizing lightweight design, segmented downloads, and browser integration.
+![Wallpaper Engine interface](assets/software/wallpaper-engine.jpg)
 
-- **Features:** HTTP/HTTPS/FTP, dynamic segmentation, pause/resume, categories, bandwidth limits, proxies, browser extensions, and HLS merging.
-- **Advantages:** Small installer and simple interface; free and cross-platform; uses available bandwidth efficiently and recovers interrupted downloads.
-- **Website:** [neatdownloadmanager.com](https://neatdownloadmanager.com/)
+Wallpaper Engine is a Steam app for animated wallpapers, supporting video, web, 3D, and interactive wallpaper types, with Workshop subscriptions.
 
-### Internet Download Manager
+- **Features:** Animated and interactive wallpapers, Steam Workshop subscriptions, playlists and rules, multi-monitor and performance settings, and a wallpaper editor.
+- **Advantages:** A huge wallpaper library with easy updates; fine-grained performance and pause rules; well suited to desktop personalization and display setups.
+- **Website:** [Steam: Wallpaper Engine](https://store.steampowered.com/app/431960/Wallpaper_Engine/)
+
+> Paid Windows software; animated wallpapers increase GPU and memory usage, so configure pause rules on laptops.
+
+#### TranslucentTB
+
+![TranslucentTB effect](assets/software/translucenttb.png)
+
+TranslucentTB is an open-source Windows taskbar customization tool that can make the taskbar clear, translucent, or acrylic-style.
+
+- **Features:** Adjusts taskbar colors and transparency, with different appearances for open or maximized windows, the Start menu, and Search.
+- **Advantages:** Lightweight and low resource use; per-state appearance rules; supports Windows 10 and 11.
+- **Website:** [TranslucentTB official website](https://translucenttb.github.io/)
+- **GitHub:** [TranslucentTB/TranslucentTB](https://github.com/TranslucentTB/TranslucentTB)
+
+#### DeskBox
+
+![DeskBox interface](assets/software/deskbox.png)
+
+DeskBox is a free, open-source Windows desktop organizer that uses native-feeling widgets to manage real folders and everyday information.
+
+- **Features:** Desktop file zones, automatic organization, folder mapping, file stacks, to-dos, quick notes, search, weather, and media controls.
+- **Advantages:** Keeps files in normal folders; fits the Windows 10/11 visual style; local-first; supports x64 and ARM64.
+- **Website:** [deskbox.fun](https://deskbox.fun/)
+- **GitHub:** [Tianyu199509/DeskBox](https://github.com/Tianyu199509/DeskBox)
+
+### Network and Downloads
+
+#### Internet Download Manager
 
 ![Internet Download Manager interface](assets/software/internet-download-manager.png)
 
@@ -300,7 +403,17 @@ Internet Download Manager (IDM) is a mature commercial Windows download manager 
 - **Advantages:** Broad browser compatibility; reliable interruption recovery; complete queue and scheduling tools; strong website compatibility.
 - **Website:** [internetdownloadmanager.com](https://www.internetdownloadmanager.com/)
 
-### qBittorrent
+#### Neat Download Manager
+
+![Neat Download Manager interface](assets/software/neat-download-manager.png)
+
+Neat Download Manager is a free download manager for Windows and macOS emphasizing lightweight design, segmented downloads, and browser integration.
+
+- **Features:** HTTP/HTTPS/FTP, dynamic segmentation, pause/resume, categories, bandwidth limits, proxies, browser extensions, and HLS merging.
+- **Advantages:** Small installer and simple interface; free and cross-platform; uses available bandwidth efficiently and recovers interrupted downloads.
+- **Website:** [neatdownloadmanager.com](https://neatdownloadmanager.com/)
+
+#### qBittorrent
 
 ![qBittorrent interface](assets/software/qbittorrent.png)
 
@@ -311,7 +424,29 @@ qBittorrent is a free, open-source, ad-free BitTorrent client with a complete an
 - **Website:** [qbittorrent.org](https://www.qbittorrent.org/)
 - **GitHub:** [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent)
 
-### SakuraFrp Launcher
+#### Clash Verge Rev
+
+![Clash Verge Rev interface](assets/software/clash-verge-rev.png)
+
+Clash Verge Rev is an open-source, cross-platform proxy client based on Mihomo and Tauri, continuing the original Clash Verge project.
+
+- **Features:** Subscription/profile management, system proxy, TUN mode, visual node/rule editing, merge and script enhancements, and WebDAV backup.
+- **Advantages:** Supports Windows, macOS, and Linux; offers a clear interface and powerful configuration; follows community development closely.
+- **Website:** [clashverge.dev](https://www.clashverge.dev/)
+- **GitHub:** [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev)
+
+#### Watt Toolkit
+
+![Watt Toolkit interface](assets/software/watt-toolkit.png)
+
+Watt Toolkit, formerly Steam++, is a free, open-source, cross-platform toolbox built primarily for users of Steam and other gaming platforms.
+
+- **Features:** Network acceleration, Steam account switching, local token management, game inventory and achievement tools, ASF integration, and utilities for popular gaming platforms.
+- **Advantages:** Combines frequent Steam-related tasks in one application; approachable interface; supports Windows, macOS, Linux, and mobile platforms; actively maintained by its community.
+- **Website:** [steampp.net](https://steampp.net/)
+- **GitHub:** [BeyondDimension/SteamTools](https://github.com/BeyondDimension/SteamTools)
+
+#### SakuraFrp Launcher
 
 ![SakuraFrp Launcher interface](assets/software/sakurafrp.png)
 
@@ -322,66 +457,139 @@ SakuraFrp Launcher is the client for the SakuraFrp tunneling service, exposing i
 - **Website:** [natfrp.com](https://www.natfrp.com/)
 - **GitHub:** [natfrp](https://github.com/natfrp) (documentation and selected platform projects; Windows 2.x source is archived and the 3.x core is no longer open source)
 
-### foobar2000
+### AI and Development
 
-![foobar2000 interface](assets/software/foobar2000.png)
+#### ChatGPT (Codex)
 
-foobar2000 is an audio player known for local-library management and deep customization, especially useful for large personal music collections.
+![ChatGPT Codex interface](assets/software/chatgpt-codex.png)
 
-- **Features:** Mainstream audio formats, gapless playback, ReplayGain, tag editing, CD ripping, conversion, internet radio, DSP, and components.
-- **Advantages:** Lightweight and stable; excellent metadata management; highly customizable interface, shortcuts, and playback chain; rich ecosystem.
-- **Website:** [foobar2000.org](https://www.foobar2000.org/)
+The ChatGPT desktop app brings conversations, projects, and the Codex coding agent into one workspace for code, documents, and long-running tasks.
 
-### Honeyview
+- **Features:** Reads and edits project files, runs commands and tests, browses the web, works with supported desktop tools, creates documents and images, handles projects in parallel, and schedules tasks.
+- **Advantages:** Moves from a request to verified output; preserves project context; integrates Git workflows and review; keeps tasks and artifacts together in a desktop workspace.
+- **Website:** [ChatGPT desktop app](https://learn.chatgpt.com/docs/app)
+- **GitHub:** [openai/codex](https://github.com/openai/codex) (open-source Codex CLI)
 
-![Honeyview interface](assets/software/honeyview.png)
+#### DeepSeek Harness
 
-Honeyview is a lightweight image viewer from Bandisoft, particularly good at browsing images, animations, and comics inside archives.
+![DeepSeek Harness interface](assets/software/deepseek-harness.png)
 
-- **Features:** Multi-format viewing, slideshows, EXIF/GPS data, rotation and zoom, direct archive viewing, and comic-reading mode.
-- **Advantages:** Starts quickly and is easy to use; browses images without extraction; convenient for comics and large image sets.
-- **Website:** [Bandisoft Honeyview](https://www.bandisoft.com/honeyview/) (development has ended; BandiView is the official successor)
+DeepSeek Harness is DeepSeek's local-first, extensible, open-source coding agent and agent runtime, currently in developer preview.
 
-### PotPlayer (64-bit)
+- **Features:** Code reading and editing, shell and tool use, web search, skills, subagents, sandboxes, session tracing, and plugin composition.
+- **Advantages:** Its “everything is a plugin” design is extensible; traces can be resumed, forked, searched, and replayed; multiple runtime modes support experimentation.
+- **Website:** [deepseek.com/harness](https://www.deepseek.com/harness/)
+- **GitHub:** [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)
 
-![PotPlayer (64-bit) interface](assets/software/potplayer.png)
+#### ZCode
 
-PotPlayer is a Windows media player with broad format compatibility and highly detailed playback controls.
+![ZCode interface](assets/software/zcode.png)
 
-- **Features:** Local/network media, built-in codecs, hardware acceleration, subtitle synchronization, playlists, processing, capture, and 360° video.
-- **Advantages:** Excellent format support; efficient high-resolution playback; extensive subtitle and filter controls; supports deep customization.
-- **Website:** [potplayer.daum.net](https://potplayer.daum.net/)
+ZCode is Z.ai's open-source AI coding workspace with desktop, browser, and terminal interfaces for understanding and changing code.
 
-### Spotify
+- **Features:** Runs coding agents in projects, browses and edits code, uses terminal tools, and manages workflows from a desktop app, web interface, or CLI.
+- **Advantages:** Multiple interfaces for one coding workflow; publicly available project and agent-runtime source; suitable for developers who want a customizable AI coding environment.
+- **Website:** [zcode.z.ai](https://zcode.z.ai/)
+- **GitHub:** [zai-org/ZCode](https://github.com/zai-org/ZCode)
 
-![Spotify interface](assets/software/spotify.png)
+#### CC Switch
 
-Spotify is a cross-platform streaming service for music, podcasts, and audiobooks in supported markets.
+![CC Switch interface](assets/software/cc-switch.png)
 
-- **Features:** Online playback, personal/collaborative playlists, cross-device control, recommendations, Premium offline downloads, and yearly summaries.
-- **Advantages:** Broad catalog; mature recommendation and playlist ecosystem; seamless switching between devices; strong sharing features.
-- **Website:** [spotify.com](https://www.spotify.com/)
+CC Switch is an open-source, cross-platform configuration manager for AI coding tools including Claude Code, Codex, Gemini CLI, and OpenCode.
 
-### Kazumi
+- **Features:** Adds and switches providers, manages API endpoints and models, synchronizes MCP configuration, manages prompts and skills, and supports configuration import, export, and backup.
+- **Advantages:** Avoids manually editing multiple configuration files; covers several coding agents in one interface; switches quickly; supports Windows, macOS, and Linux.
+- **Website:** [ccswitch.io](https://ccswitch.io/)
+- **GitHub:** [Hortus-Edenensis/cc-switch](https://github.com/Hortus-Edenensis/cc-switch)
 
-![Kazumi interface](assets/software/kazumi.png)
+#### Serpent
 
-Kazumi is an open-source anime discovery and streaming application driven by user-supplied collection rules.
+![Serpent interface](assets/software/serpent.png)
 
-- **Features:** Search and schedules, rule sharing, multiple sources, danmaku, watchlists, history, speed control, downloads, DLNA, and Anime4K.
-- **Advantages:** Supports Android, Windows, macOS, Linux, and iOS; flexible rules; capable integrated player; active community.
-- **Website:** [kazumi.app](https://kazumi.app/)
-- **GitHub:** [Predidit/Kazumi](https://github.com/Predidit/Kazumi)
+Serpent is an open-source, cross-platform digital asset manager for game artists, VFX professionals, and graphic and motion designers.
 
-### Lossless Scaling
+- **Features:** Manages images, video, audio, 3D models, and text assets with tags, ratings, descriptions, collections, fast filtering, AI analysis, WebDAV sync, plugins, scripts, and MCP control.
+- **Advantages:** Organizes many creative formats in one local library; provides clear search and previews; opens Eagle and Billfish libraries; offers strong automation and extension options.
+- **Website:** [serpent.dolag.work](https://serpent.dolag.work/)
+- **GitHub:** [dolag233/Serpent](https://github.com/dolag233/Serpent)
 
-![Lossless Scaling interface](assets/software/lossless-scaling.png)
+#### ComfyUI
 
-Lossless Scaling is a Windows scaling and frame-generation utility distributed through Steam for games and windowed applications.
+![ComfyUI workflow interface](assets/software/comfyui.png)
 
-- **Features:** LSFG frame generation, LS1/FSR/NIS scaling, integer scaling, Anime4K, game profiles, automatic activation, and dual-GPU offloading.
-- **Advantages:** Broad compatibility with older games, emulators, and frame-limited titles; no native game integration required; flexible quality/performance tradeoffs.
-- **Website:** [Lossless Scaling on Steam](https://store.steampowered.com/app/993090/Lossless_Scaling/)
+ComfyUI is a node-based workflow tool for AI image and video generation, connecting models, samplers, ControlNet, and post-processing into reusable graphs.
+
+- **Features:** Node-based workflows, image and video generation, model and LoRA management, custom nodes, API access, and batch jobs.
+- **Advantages:** Open source and free; workflows can be saved, reused, and shared; a large custom-node ecosystem; local execution keeps data under control; Windows, macOS, and Linux.
+- **Website:** [comfy.org](https://www.comfy.org/)
+- **GitHub:** [comfyanonymous/ComfyUI](https://github.com/comfyanonymous/ComfyUI)
+
+> Local generation has GPU memory requirements, and node/model combinations take some learning; start with a small workflow.
+
+#### n8n
+
+![n8n workflow interface](assets/software/n8n.png)
+
+n8n is a source-available workflow automation platform that connects APIs, databases, messaging services, and AI models through visual nodes, with self-hosting support.
+
+- **Features:** Visual node editing, schedule and webhook triggers, hundreds of integrations, code nodes, AI/LLM nodes, and self-hosted or cloud deployments.
+- **Advantages:** Self-hosting keeps data and workflows in your own environment; broad integration coverage; well suited to automating repetitive sync, notification, and content tasks.
+- **Website:** [n8n.io](https://n8n.io/)
+- **GitHub:** [n8n-io/n8n](https://github.com/n8n-io/n8n)
+
+> It uses a fair-code license; read the terms before commercial use or redistribution. Self-hosting requires maintaining the server, backups, and upgrades.
+
+#### VMware Workstation
+
+![VMware Workstation icon](assets/software/vmware-workstation.png)
+
+VMware Workstation is desktop virtualization software for running multiple isolated operating systems on one computer, useful for development, testing, and trying new systems.
+
+- **Features:** Create and clone VMs, snapshots and rollback, virtual networks, USB and GPU acceleration, remote connections, and parallel systems.
+- **Advantages:** Mature and stable; snapshots make rollback easy; free for personal use; Windows and Linux hosts; well suited to isolated environments and OS testing.
+- **Website:** [vmware.com](https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion)
+
+> Free for personal use but still licensed for commercial use; leave enough host memory and disk space and close heavy applications before running VMs.
+
+### Collaboration and Communication
+
+#### Slack
+
+![Slack interface](assets/software/slack.jpg)
+
+Slack is a channel- and thread-based team collaboration and messaging platform for internal communication, project work, and external partners.
+
+- **Features:** Channels and DMs, threaded replies, file sharing, voice and video calls, Canvas, workflow automation, and app/bot integrations.
+- **Advantages:** Conversations stay organized by channel and thread and are easy to search; mature integration ecosystem; Windows, macOS, Linux, Android, iOS, and web.
+- **Website:** [slack.com](https://slack.com/)
+
+> The free plan limits message history and integrations; long-term team use usually requires a paid plan.
+
+#### Telegram
+
+![Telegram desktop interface](assets/software/telegram.png)
+
+Telegram is a cross-platform messaging app known for cloud sync, very large groups and channels, and a bot ecosystem.
+
+- **Features:** Cloud-synced chats, groups and channels, large file transfers, secret chats (end-to-end encryption must be enabled manually), bots, and multiple logged-in devices.
+- **Advantages:** Smooth multi-device sync; large channel and group capacity; the desktop client is open source; Windows, macOS, Linux, Android, iOS, and web.
+- **Website:** [telegram.org](https://telegram.org/)
+- **GitHub:** [telegramdesktop/tdesktop](https://github.com/telegramdesktop/tdesktop)
+
+> Only "Secret Chats" are end-to-end encrypted by default; be careful with unknown links and files, and follow local law and platform rules.
+
+#### Discord
+
+![Discord interface](assets/software/discord.jpg)
+
+Discord is a community-oriented voice, video, and text chat platform widely used for gaming, open-source projects, and study groups.
+
+- **Features:** Servers and channels, voice and video calls, screen sharing, DMs, bots, Events and Stage, and cross-device sync.
+- **Advantages:** Reliable voice and easy community organization; the free plan covers everyday use; Windows, macOS, Linux, Android, iOS, and web.
+- **Website:** [discord.com](https://discord.com/)
+
+> Public servers carry privacy and scam risks; voice connections can be unstable in some regions and networks.
 
 ## Browser Extensions
 
@@ -389,7 +597,9 @@ This section covers seven practical extensions for Chrome, Edge, and other Chrom
 
 > Before installing, verify the publisher, permissions, and privacy notice, and prefer the official store or project repository. Download video only when you created it, have permission, or the platform allows it; do not bypass membership, payment, or regional restrictions.
 
-### AdGuard AdBlocker
+### Ad Blocking and Downloads
+
+#### AdGuard AdBlocker
 
 ![AdGuard AdBlocker interface](assets/extensions/adguard.png)
 
@@ -400,49 +610,7 @@ AdGuard AdBlocker is a cross-browser content-filtering extension that reduces ad
 - **Install:** [Chrome Web Store](https://chromewebstore.google.com/detail/adguard-adblocker/bgnkhhnnamicmpeenaelnjfhikgbkllg) · [Official website](https://adguard.com/en/adguard-browser-extension/overview.html)
 - **GitHub:** [AdguardTeam/AdguardBrowserExtension](https://github.com/AdguardTeam/AdguardBrowserExtension)
 
-### Tampermonkey
-
-![Tampermonkey interface](assets/extensions/tampermonkey.png)
-
-Tampermonkey is a userscript manager that lets the browser install and run custom scripts for particular websites.
-
-- **Features:** Installs, edits, enables, disables, and updates userscripts; matches scripts to URLs; manages permissions, storage, backups, and synchronization.
-- **Advantages:** A large userscript ecosystem; centralized script management; a capable editor and updater; useful for adding personal improvements to frequently used sites.
-- **Install:** [Official website and browser links](https://www.tampermonkey.net/)
-
-### Lime Start Page
-
-![Lime Start Page interface](assets/extensions/lime-start.png)
-
-Lime Start Page is a clean new-tab extension that combines search, shortcuts, and background customization on one page.
-
-- **Features:** Multiple search engines, website shortcuts and folders, notes, static or animated wallpapers, Bing daily images, and dark mode.
-- **Advantages:** A clean page without a noisy news feed; plentiful customization; clear access to frequent sites; a pleasant replacement for the default new-tab page.
-- **Install:** [Chrome Web Store](https://chromewebstore.google.com/detail/aajmeahnoefldipnjgodkobfdcpmapno) · [Official website](https://limestart.cn/)
-
-### PhotoShow
-
-![PhotoShow interface](assets/extensions/photoshow.png)
-
-PhotoShow displays a high-resolution preview when the pointer hovers over a thumbnail, avoiding repeated trips to image detail pages.
-
-- **Features:** Hover to enlarge images; save, copy, or open them in a new tab; rotate or flip previews; supports many popular websites.
-- **Advantages:** Fewer clicks and back-navigation; quick previews; convenient keyboard shortcuts; broad website coverage.
-- **Install:** [Chrome Web Store](https://chromewebstore.google.com/detail/photoshow/mgpdnhlllbpncjpgokgfogidhoegebod)
-- **GitHub:** [Mr-VincentW/PhotoShow](https://github.com/Mr-VincentW/PhotoShow) (historical source repository; the store build is still maintained after its Manifest V3 migration, but this repository is no longer kept in sync)
-
-### Extension Manager
-
-![Extension Manager interface](assets/extensions/extension-manager.png)
-
-Extension Manager provides one compact panel for controlling installed browser extensions, especially useful when many are installed.
-
-- **Features:** Search, enable, and disable extensions; create groups and batch actions; automate toggles by URL, browser profile, operating system, or time; import and export extension lists.
-- **Advantages:** Avoids repeated visits to the browser's extension page; automation rules fit work and entertainment contexts; easy migration; open source and does not collect user data.
-- **Install:** [Chrome Web Store](https://chromewebstore.google.com/detail/extension-manager/efajbgpnlnobnkgdcgcnclngeolnmggp) · [Official documentation](https://ext.jgrass.cc/)
-- **GitHub:** [JasonGrass/auto-extension-manager](https://github.com/JasonGrass/auto-extension-manager)
-
-### NeatDownloadManager Extension
+#### NeatDownloadManager Extension
 
 ![NeatDownloadManager Extension interface](assets/extensions/neat-download-manager-extension.png)
 
@@ -454,7 +622,7 @@ NeatDownloadManager Extension connects the browser to the Neat Download Manager 
 
 > The Neat Download Manager desktop application must be installed and running; the extension is not a standalone downloader.
 
-### IDM Integration Module
+#### IDM Integration Module
 
 ![IDM Integration Module interface](assets/extensions/idm-integration-module.png)
 
@@ -466,25 +634,59 @@ IDM Integration Module is Internet Download Manager's official browser extension
 
 > Install Internet Download Manager first. Follow IDM's official setup page to the store so that you do not install an imitation extension.
 
+### Page and Productivity
+
+#### Tampermonkey
+
+![Tampermonkey interface](assets/extensions/tampermonkey.png)
+
+Tampermonkey is a userscript manager that lets the browser install and run custom scripts for particular websites.
+
+- **Features:** Installs, edits, enables, disables, and updates userscripts; matches scripts to URLs; manages permissions, storage, backups, and synchronization.
+- **Advantages:** A large userscript ecosystem; centralized script management; a capable editor and updater; useful for adding personal improvements to frequently used sites.
+- **Install:** [Official website and browser links](https://www.tampermonkey.net/)
+
+#### Lime Start Page
+
+![Lime Start Page interface](assets/extensions/lime-start.png)
+
+Lime Start Page is a clean new-tab extension that combines search, shortcuts, and background customization on one page.
+
+- **Features:** Multiple search engines, website shortcuts and folders, notes, static or animated wallpapers, Bing daily images, and dark mode.
+- **Advantages:** A clean page without a noisy news feed; plentiful customization; clear access to frequent sites; a pleasant replacement for the default new-tab page.
+- **Install:** [Chrome Web Store](https://chromewebstore.google.com/detail/aajmeahnoefldipnjgodkobfdcpmapno) · [Official website](https://limestart.cn/)
+
+#### PhotoShow
+
+![PhotoShow interface](assets/extensions/photoshow.png)
+
+PhotoShow displays a high-resolution preview when the pointer hovers over a thumbnail, avoiding repeated trips to image detail pages.
+
+- **Features:** Hover to enlarge images; save, copy, or open them in a new tab; rotate or flip previews; supports many popular websites.
+- **Advantages:** Fewer clicks and back-navigation; quick previews; convenient keyboard shortcuts; broad website coverage.
+- **Install:** [Chrome Web Store](https://chromewebstore.google.com/detail/photoshow/mgpdnhlllbpncjpgokgfogidhoegebod)
+- **GitHub:** [Mr-VincentW/PhotoShow](https://github.com/Mr-VincentW/PhotoShow) (historical source repository; the store build is still maintained after its Manifest V3 migration, but this repository is no longer kept in sync)
+
+#### Extension Manager
+
+![Extension Manager interface](assets/extensions/extension-manager.png)
+
+Extension Manager provides one compact panel for controlling installed browser extensions, especially useful when many are installed.
+
+- **Features:** Search, enable, and disable extensions; create groups and batch actions; automate toggles by URL, browser profile, operating system, or time; import and export extension lists.
+- **Advantages:** Avoids repeated visits to the browser's extension page; automation rules fit work and entertainment contexts; easy migration; open source and does not collect user data.
+- **Install:** [Chrome Web Store](https://chromewebstore.google.com/detail/extension-manager/efajbgpnlnobnkgdcgcnclngeolnmggp) · [Official documentation](https://ext.jgrass.cc/)
+- **GitHub:** [JasonGrass/auto-extension-manager](https://github.com/JasonGrass/auto-extension-manager)
+
 ## Android Apps
 
 This section covers eight Android apps. Some also offer Windows, macOS, iOS, or Linux versions, and every entry explicitly lists its supported platforms.
 
 > File modification, Accessibility, ADB, Shizuku, root, and system-tuning features can affect data or device stability. Back up important data and understand the requested permissions before proceeding.
 
-### LocalSend
+### System and Permissions
 
-![LocalSend Android interface](assets/android/localsend.png)
-
-LocalSend is a free, open-source local-network transfer tool that sends files, folders, and text directly between devices without a cloud account.
-
-- **Platforms:** Android, iOS/iPadOS, Windows, macOS, and Linux.
-- **Features:** Discovers devices on the same LAN, sends files, folders, and text over encrypted HTTPS connections, and supports confirmation and PIN verification.
-- **Advantages:** Excellent cross-platform coverage; no account, Internet connection, or third-party server required; no file recompression; simple interface.
-- **Website/Download:** [localsend.org](https://localsend.org/)
-- **GitHub:** [localsend/localsend](https://github.com/localsend/localsend)
-
-### MT Manager
+#### MT Manager
 
 ![MT Manager interface](assets/android/mt-manager.png)
 
@@ -497,32 +699,7 @@ MT Manager is a dual-pane Android file manager and APK analysis tool for power u
 
 > Modify APKs, application resources, or third-party programs only when you own the files or have explicit permission, and follow software licenses and local law.
 
-### Via Browser
-
-![Via Browser interface](assets/android/via.png)
-
-Via is a mobile browser focused on a small footprint, speed, and customization, suitable for users who dislike news feeds and feature bloat.
-
-- **Platforms:** Android and iOS.
-- **Features:** Multiple search engines, ad filtering, night mode, bookmark and settings sync, saved pages, translation, desktop mode, userscripts, and customizable home pages.
-- **Advantages:** Tiny installation; quick startup and browsing; restrained interface; flexible home-page, toolbar, and per-site settings.
-- **Website/Download:** [viayoo.com](https://www.viayoo.com/) · [Google Play](https://play.google.com/store/apps/details?id=mark.via.gp)
-
-### LX Music
-
-![LX Music interface](assets/android/lx-music.png)
-
-LX Music is a free, open-source, cross-platform music player and discovery tool for playlists, local libraries, and custom music sources.
-
-- **Platforms:** Android, Windows, macOS, and Linux.
-- **Features:** Music search and playback, playlists and favorites, lyrics and desktop lyrics, custom sources, and self-hosted synchronization between desktop and mobile.
-- **Advantages:** Free, open source, and ad-free; consistent desktop and Android experience; clean interface; extensive customization and synchronization options.
-- **Website/Download:** [Official documentation and downloads](https://lxmusic.toside.cn/)
-- **GitHub:** [Desktop](https://github.com/lyswhut/lx-music-desktop) · [Mobile](https://github.com/lyswhut/lx-music-mobile)
-
-> The project itself does not grant music rights. Connect only lawful sources and play or download content only when authorized.
-
-### Shizuku
+#### Shizuku
 
 ![Shizuku interface](assets/android/shizuku.png)
 
@@ -536,7 +713,7 @@ Shizuku is an open-source Android permission bridge that lets compatible apps ca
 
 > Shizuku does not automatically provide every root capability, and ADB permissions differ by device and Android version. Authorize only trusted apps and understand system-level actions before running them.
 
-### GKD
+#### GKD
 
 ![GKD icon](assets/android/gkd.png)
 
@@ -550,7 +727,7 @@ GKD is an open-source Android screen-action tool that combines Accessibility, se
 
 > GKD does not include specific rules by default. Accessibility can read interfaces and perform taps, so use trusted subscriptions only and inspect their scope before enabling them.
 
-### Qingzhuo
+#### Qingzhuo
 
 ![Qingzhuo interface](assets/android/qingzhuo.png)
 
@@ -563,7 +740,7 @@ Qingzhuo is an Android storage-cleaning tool that uses rules to scan common cach
 
 > Review every deletion list and keep backups of photos, chat attachments, and work files. “Detected” does not automatically mean “safe to delete.”
 
-### Scene
+#### Scene
 
 ![Scene interface](assets/android/scene.png)
 
@@ -577,39 +754,97 @@ Scene is an Android system-monitoring and performance-tuning toolbox for power u
 
 > ADB, Shizuku, and root modes expose different functions. Frequency, thermal, charging, and system changes can cause instability, overheating, battery drain, or data loss; keep defaults when you do not understand an option.
 
+### Browsing, Music and Transfer
+
+#### Via Browser
+
+![Via Browser interface](assets/android/via.png)
+
+Via is a mobile browser focused on a small footprint, speed, and customization, suitable for users who dislike news feeds and feature bloat.
+
+- **Platforms:** Android and iOS.
+- **Features:** Multiple search engines, ad filtering, night mode, bookmark and settings sync, saved pages, translation, desktop mode, userscripts, and customizable home pages.
+- **Advantages:** Tiny installation; quick startup and browsing; restrained interface; flexible home-page, toolbar, and per-site settings.
+- **Website/Download:** [viayoo.com](https://www.viayoo.com/) · [Google Play](https://play.google.com/store/apps/details?id=mark.via.gp)
+
+#### LX Music
+
+![LX Music interface](assets/android/lx-music.png)
+
+LX Music is a free, open-source, cross-platform music player and discovery tool for playlists, local libraries, and custom music sources.
+
+- **Platforms:** Android, Windows, macOS, and Linux.
+- **Features:** Music search and playback, playlists and favorites, lyrics and desktop lyrics, custom sources, and self-hosted synchronization between desktop and mobile.
+- **Advantages:** Free, open source, and ad-free; consistent desktop and Android experience; clean interface; extensive customization and synchronization options.
+- **Website/Download:** [Official documentation and downloads](https://lxmusic.toside.cn/)
+- **GitHub:** [Desktop](https://github.com/lyswhut/lx-music-desktop) · [Mobile](https://github.com/lyswhut/lx-music-mobile)
+
+> The project itself does not grant music rights. Connect only lawful sources and play or download content only when authorized.
+
+#### LocalSend
+
+![LocalSend Android interface](assets/android/localsend.png)
+
+LocalSend is a free, open-source local-network transfer tool that sends files, folders, and text directly between devices without a cloud account.
+
+- **Platforms:** Android, iOS/iPadOS, Windows, macOS, and Linux.
+- **Features:** Discovers devices on the same LAN, sends files, folders, and text over encrypted HTTPS connections, and supports confirmation and PIN verification.
+- **Advantages:** Excellent cross-platform coverage; no account, Internet connection, or third-party server required; no file recompression; simple interface.
+- **Website/Download:** [localsend.org](https://localsend.org/)
+- **GitHub:** [localsend/localsend](https://github.com/localsend/localsend)
+
 ## Websites
 
-This section covers four broadly useful websites for game mods, software collaboration, and digital-publication discovery.
+This section covers eight broadly useful websites: AI services and skills, development and game resources, social platforms, and digital literature.
 
 > Before using a site, verify its domain, account security, terms, and local law. Download mods, code, books, or papers only when the source is trustworthy and you have the right to access and use the content.
 
-### Nexus Mods
+### AI Services and Skills
 
-![Nexus Mods logo](assets/websites/nexus-mods.png)
+#### OpenRouter
 
-Nexus Mods is a mod discovery and sharing platform spanning many single-player games, with community-made gameplay, visual, interface, and quality-of-life changes.
+![OpenRouter logo](assets/websites/openrouter.png)
 
-- **Use:** Browse, filter, download, and manage game mods while checking author notes, dependencies, version compatibility, feedback, and collections.
-- **Features:** Game hubs, categories and search, mod pages, image and video previews, comments, Collections, and integration with the Vortex manager.
-- **Advantages:** Broad game coverage; mature community knowledge; version, dependency, and update details in one place; a practical path from discovery to management.
-- **Website:** [nexusmods.com](https://www.nexusmods.com/)
+OpenRouter is a unified gateway to models from many providers, letting one account and one API key reach models across vendors.
 
-> Back up saves before installing mods, check game versions and dependencies, and follow both the author's license and the publisher's multiplayer rules.
+- **Use:** Compare and call models from multiple providers, choosing a model and price tier per task.
+- **Features:** OpenAI-compatible API, model routing and fallback, price and context comparison, usage tracking, some free models, and team key management.
+- **Advantages:** No need to sign up with every vendor or swap SDKs; easy comparison of the same prompt across models; metered billing with one consolidated bill.
+- **Website:** [openrouter.ai](https://openrouter.ai/)
 
-### GameBanana
+> This is a third-party aggregator; available models, pricing, data policies, and regional restrictions follow the platform's current terms.
 
-![GameBanana preview](assets/websites/gamebanana.png)
+#### Civitai
 
-GameBanana is a long-running game-modding community for player-made mods, skins, maps, sounds, tools, and tutorials.
+![Civitai logo](assets/websites/civitai.png)
 
-- **Use:** Find cosmetic, level, audio, and gameplay content for moddable games, publish creations, and join community discussions.
-- **Features:** Browsing and search by game or content type, downloads, ratings, comments, showcases, tutorials, requests, and community posts.
-- **Advantages:** Strong creator community; dedicated hubs for many smaller or long-lived games; previews and user feedback help assess a download first.
-- **Website:** [gamebanana.com](https://gamebanana.com/)
+Civitai is a community for sharing AI art models, LoRAs, workflows, and generated works, often called "C站" by Chinese users.
 
-> Community uploads are not an official endorsement. Check the creator, update date, file notes, and license before downloading.
+- **Use:** Find and download Stable Diffusion models, LoRAs, and workflows, and study example images and generation parameters.
+- **Features:** Model and LoRA search, example images with parameters, online generation (Buzz), tutorials and discussion, an API, and an open-source site.
+- **Advantages:** A large concentration of models; example parameters make results easier to reproduce; active and fast-moving community; filtering by base model and purpose.
+- **Website:** [civitai.com](https://civitai.com/)
+- **GitHub:** [civitai/civitai](https://github.com/civitai/civitai)
 
-### GitHub
+> Check licenses, provenance, and file safety before downloading models; some content requires login or age confirmation. Follow platform rules and local law.
+
+#### skills.sh
+
+![skills.sh logo](assets/websites/skills-sh.jpeg)
+
+skills.sh is a directory and leaderboard for Agent Skills, with a companion CLI for finding, comparing, and installing skills.
+
+- **Use:** Discover and install reusable Agent Skills, and compare usage and maintenance across skill repositories.
+- **Features:** Skill rankings and search, install counts and repository details, one-line installation (`npx skills add <owner/repo>`), and public skill audit information.
+- **Advantages:** Pulls scattered GitHub skills into one catalog; ranks by real install counts; the CLI is open source and reviewable.
+- **Website:** [skills.sh](https://skills.sh/)
+- **GitHub:** [vercel-labs/skills](https://github.com/vercel-labs/skills)
+
+> A skill is executable instructions and scripts; read the source repository and permissions before installing, and only install from trusted sources.
+
+### Development and Game Resources
+
+#### GitHub
 
 ![GitHub logo](assets/websites/github.png)
 
@@ -622,7 +857,48 @@ GitHub is a Git-based code hosting and collaboration platform, and many open-sou
 
 > GitHub is a hosting platform: a repository or attachment is not automatically safe, official, or maintained. Verify the owner, release source, signature, or checksum.
 
-### Z-Library (Use with Caution)
+#### Nexus Mods
+
+![Nexus Mods logo](assets/websites/nexus-mods.png)
+
+Nexus Mods is a mod discovery and sharing platform spanning many single-player games, with community-made gameplay, visual, interface, and quality-of-life changes.
+
+- **Use:** Browse, filter, download, and manage game mods while checking author notes, dependencies, version compatibility, feedback, and collections.
+- **Features:** Game hubs, categories and search, mod pages, image and video previews, comments, Collections, and integration with the Vortex manager.
+- **Advantages:** Broad game coverage; mature community knowledge; version, dependency, and update details in one place; a practical path from discovery to management.
+- **Website:** [nexusmods.com](https://www.nexusmods.com/)
+
+> Back up saves before installing mods, check game versions and dependencies, and follow both the author's license and the publisher's multiplayer rules.
+
+#### GameBanana
+
+![GameBanana preview](assets/websites/gamebanana.png)
+
+GameBanana is a long-running game-modding community for player-made mods, skins, maps, sounds, tools, and tutorials.
+
+- **Use:** Find cosmetic, level, audio, and gameplay content for moddable games, publish creations, and join community discussions.
+- **Features:** Browsing and search by game or content type, downloads, ratings, comments, showcases, tutorials, requests, and community posts.
+- **Advantages:** Strong creator community; dedicated hubs for many smaller or long-lived games; previews and user feedback help assess a download first.
+- **Website:** [gamebanana.com](https://gamebanana.com/)
+
+> Community uploads are not an official endorsement. Check the creator, update date, file notes, and license before downloading.
+
+### Social and E-books
+
+#### X (Twitter)
+
+![X logo](assets/websites/x.png)
+
+X (formerly Twitter) is a social platform built around short posts, reposts, and real-time discussion, useful for following news, creators, and public conversations.
+
+- **Use:** Follow accounts and topics for real-time information, opinions, and creator updates.
+- **Features:** Posts, reposts, replies, follow lists, search and trends, DMs, Spaces, lists, and bookmarks.
+- **Advantages:** Fast information spread and a dense public conversation around events and industries; available on web and mobile.
+- **Website:** [x.com](https://x.com/)
+
+> Content quality varies; verify claims and account credibility. Access is restricted in some regions, so follow local regulations.
+
+#### Z-Library (Use with Caution)
 
 ![Historical Z-Library page preview](assets/websites/z-library.png)
 
