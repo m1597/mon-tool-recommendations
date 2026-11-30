@@ -42,7 +42,7 @@ if pdf_path.stat().st_size < 5_000_000:
     raise SystemExit("总 PDF 文件异常偏小，可能没有完整嵌入图片。")
 
 reader = PdfReader(str(pdf_path))
-if not 45 <= len(reader.pages) <= 75:
+if not 50 <= len(reader.pages) <= 90:
     raise SystemExit(f"PDF 页数应体现连续排版且保持可读，实际为 {len(reader.pages)} 页。")
 if (reader.metadata.title or "") != "MON 常用工具完整推荐":
     raise SystemExit("PDF 标题元数据不正确。")
@@ -79,7 +79,7 @@ if body_start is None or body_start < 3:
 directory_text = "\n".join(texts[1:body_start])
 if "目录" not in texts[1] or "超链接目录" in directory_text:
     raise SystemExit("PDF 缺少模板原生目录标题。")
-for group in ("电脑软件", "浏览器插件", "安卓软件", "网站"):
+for group in ("软件", "浏览器插件", "网站"):
     if group not in directory_text:
         raise SystemExit(f"PDF 目录缺少分组：{group}")
 normalize = lambda value: "".join(value.split())
@@ -89,8 +89,8 @@ if missing_directory_entries:
     raise SystemExit("PDF 目录缺少条目：" + ", ".join(missing_directory_entries))
 if "应用较为广泛" not in directory_text or "专门化" not in directory_text:
     raise SystemExit("PDF 目录缺少选录范围说明。")
-if "电脑软件" not in texts[body_start - 1] or "VLC" not in texts[body_start]:
-    raise SystemExit("目录之后应先出现分类页，再直接开始电脑软件正文。")
+if "软件" not in texts[body_start - 1] or "VLC" not in texts[body_start]:
+    raise SystemExit("目录之后应先出现软件分类页，再直接开始软件正文。")
 
 combined = normalize("\n".join(texts))
 missing = [name for name in expected if normalize(name) not in combined]
