@@ -6,29 +6,30 @@
 
 > 配图来自对应项目的官方网站、官方应用商店、官方账号、GitHub 或中立资料页面，仅用于展示界面与产品特点。
 
-这里整理了我日常使用并愿意推荐的 75 个项目，分为软件、浏览器插件和网站三大部分，并细分为 16 个主题分组。每个条目都标注支持平台，并包含介绍、主要功能、优点和官方入口；开源项目还会列出仓库。
+这里整理了我日常使用并愿意推荐的 84 个项目，分为软件、浏览器插件和网站三大部分，并细分为 17 个主题分组。每个条目都标注支持平台，并包含介绍、主要功能、优点和官方入口；开源项目还会列出仓库。
 
 ## 目录
 
-- [软件](#软件)（60 项）
-  - [影音播放](#影音播放)（8 项）
+- [软件](#软件)（64 项）
+  - [影音播放](#影音播放)（9 项）
   - [录屏与直播](#录屏与直播)（3 项）
   - [创作与设计](#创作与设计)（4 项）
   - [文档与效率](#文档与效率)（6 项）
-  - [系统维护与清理](#系统维护与清理)（9 项）
+  - [系统维护与清理](#系统维护与清理)（10 项）
   - [设备与权限](#设备与权限)（7 项）
-  - [桌面美化](#桌面美化)（3 项）
-  - [网络与下载](#网络与下载)（6 项）
+  - [桌面美化](#桌面美化)（4 项）
+  - [网络与下载](#网络与下载)（7 项）
   - [浏览与传输](#浏览与传输)（2 项）
   - [AI 与开发](#ai-与开发)（9 项）
   - [协作与通讯](#协作与通讯)（3 项）
 - [浏览器插件](#浏览器插件)（7 项）
   - [广告拦截与下载](#广告拦截与下载)（3 项）
   - [页面与效率](#页面与效率)（4 项）
-- [网站](#网站)（8 项）
-  - [AI 服务与技能](#ai-服务与技能)（3 项）
-  - [开发与游戏资源](#开发与游戏资源)（3 项）
-  - [社交与电子书](#社交与电子书)（2 项）
+- [网站](#网站)（13 项）
+  - [AI 服务与技能](#ai-服务与技能)（4 项）
+  - [开发与游戏资源](#开发与游戏资源)（4 项）
+  - [智能家居](#智能家居)（2 项）
+  - [社交与内容](#社交与内容)（3 项）
 
 > 选录原则：笔者只推荐应用较为广泛、适合多数用户的软件、浏览器插件、安卓应用和网站；高度专门化、仅服务少数场景的软件与网站不纳入本清单。
 
@@ -137,6 +138,20 @@ LX Music 是免费、开源的跨平台音乐播放器与音乐查找工具，�
 - **GitHub：** [桌面版](https://github.com/lyswhut/lx-music-desktop) · [移动版](https://github.com/lyswhut/lx-music-mobile)
 
 > 项目本身不等于音乐版权授权。请只接入合法音源，并在内容授权允许的范围内播放或下载。
+
+#### VideoCaptioner
+
+![VideoCaptioner 界面](assets/software/videocaptioner.png)
+
+VideoCaptioner（卡卡字幕助手）是开源的 AI 视频字幕工具，把语音识别、断句、校正和翻译整合到一条流程里。
+
+- **平台：** Windows（源码可跨平台）
+- **功能：** 批量语音转录、智能断句与校正、LLM 翻译与双语字幕、字幕烧录、字幕文件导出、Whisper 模型选择。
+- **优点：** 开源免费；中文界面；可接本地或在线 LLM；适合课程、会议和视频翻译。
+- **官网/下载：** [GitHub Releases](https://github.com/WEIFENG2333/VideoCaptioner)
+- **GitHub：** [WEIFENG2333/VideoCaptioner](https://github.com/WEIFENG2333/VideoCaptioner)
+
+> 语音识别和翻译质量取决于模型与音源；处理他人视频前请确认授权。
 
 ### 录屏与直播
 
@@ -410,6 +425,18 @@ HiBit Uninstaller 是 Windows 软件卸载和维护工具，适合批量清理�
 - **优点：** 将多种卸载和维护操作放在同一界面；支持便携使用；处理难卸载的软件较方便。
 - **官网：** [HiBit 官方网站](https://www.hibitsoft.ir/Uninstaller.html)
 
+#### EarTrumpet
+
+![EarTrumpet 界面](assets/software/eartrumpet.png)
+
+EarTrumpet 是开源的 Windows 音量控制工具，可以为每个应用单独调节音量，并快速切换输出设备。
+
+- **平台：** Windows 10/11
+- **功能：** 按应用调节音量与静音、切换默认输出设备、托盘快速控制、深色主题、键盘快捷键。
+- **优点：** 开源免费；比系统音量混音器更直观；多设备切换方便；可从 Microsoft Store 或 GitHub 安装。
+- **官网/下载：** [Microsoft Store](https://apps.microsoft.com/detail/9nblggh5162s)
+- **GitHub：** [File-New-Project/EarTrumpet](https://github.com/File-New-Project/EarTrumpet)
+
 ### 设备与权限
 
 #### Escrcpy
@@ -546,6 +573,20 @@ DeskBox 是一款免费、开源的 Windows 桌面整理工具，用原生风格
 - **官网：** [deskbox.fun](https://deskbox.fun/)
 - **GitHub：** [Tianyu199509/DeskBox](https://github.com/Tianyu199509/DeskBox)
 
+#### ExplorerPatcher
+
+![ExplorerPatcher 设置界面](assets/software/explorerpatcher.png)
+
+ExplorerPatcher 是开源的 Windows 任务栏与界面自定义工具，可在 Windows 11 上恢复部分 Windows 10 的操作习惯。
+
+- **平台：** Windows 10/11
+- **功能：** 任务栏样式与位置、开始菜单样式、Alt+Tab、文件资源管理器、系统托盘、窗口行为等选项。
+- **优点：** 开源免费；选项细致；适合不习惯 Windows 11 改动的用户；可随时恢复默认。
+- **官网/下载：** [GitHub Releases](https://github.com/valinet/ExplorerPatcher)
+- **GitHub：** [valinet/ExplorerPatcher](https://github.com/valinet/ExplorerPatcher)
+
+> Windows 功能更新后可能需要重新安装或等待适配；修改系统界面组件前建议创建还原点。
+
 ### 网络与下载
 
 #### Internet Download Manager
@@ -617,6 +658,19 @@ SakuraFrp 启动器是 SakuraFrp 内网穿透服务的客户端，可将内网�
 - **优点：** 中文面板和文档友好；无需公网 IP 即可发布内网服务；节点选择和隧道管理集中。
 - **官网：** [natfrp.com](https://www.natfrp.com/)
 - **GitHub：** [natfrp](https://github.com/natfrp)（含文档和部分平台项目；Windows 2.x 启动器源码已归档，3.x 核心不再开源）
+
+#### Xshell 与 Xftp
+
+![Xshell 界面](assets/software/xshell.png)
+
+Xshell 和 Xftp 是 NetSarang 的 SSH 终端与 SFTP 文件传输客户端，常配合管理 Linux 服务器和网络设备。
+
+- **平台：** Windows
+- **功能：** SSH1/SSH2 与 SFTP、多标签会话、会话管理、端口转发、脚本、同步浏览、断点续传。
+- **优点：** 界面成熟、中文支持好；Xshell 与 Xftp 配合顺畅；家庭和学校用户可免费使用。
+- **官网：** [Xshell](https://www.netsarang.com/en/xshell/) · [Xftp](https://www.netsarang.com/en/xftp/)
+
+> 免费授权仅限家庭和学校场景，商业使用需要购买许可；下载请认准官方网站。
 
 ### 浏览与传输
 
@@ -898,7 +952,7 @@ Extension Manager 用一个弹出面板集中管理已经安装的浏览器扩�
 
 ## 网站
 
-这里整理了 8 个用途较广的网站，涵盖 AI 服务、开发协作、游戏模组、社交与数字文献检索。
+这里整理了 13 个用途较广的网站，涵盖 AI 服务、开发协作、游戏模组、社交与数字文献检索。
 
 > 使用网站前请核对域名、账号安全、服务条款和当地法律。下载模组、代码、电子书或论文时，请确认来源可信并拥有相应的访问和使用权。
 
@@ -948,6 +1002,20 @@ skills.sh 是 Agent Skills（智能体技能包）的目录与排行站点，配
 
 > 技能本质上是会执行的指令和脚本，安装前请阅读来源仓库与权限说明，只安装可信来源。
 
+#### SiliconFlow（硅基流动）
+
+![SiliconFlow 界面](assets/websites/siliconflow.png)
+
+SiliconFlow（硅基流动）是国内的 AI 模型 API 平台，聚合多种开源与商用模型，提供 OpenAI 兼容接口。
+
+- **平台：** Web、API
+- **用途：** 用一个接口调用多家模型，按任务比较价格和效果。
+- **功能：** 模型广场、文本/图像/语音/视频模型、OpenAI 兼容 API、按量计费、免费额度、用量统计。
+- **优点：** 国内访问方便；价格透明；兼容常见 SDK；适合快速做模型对比和产品接入。
+- **网址：** [siliconflow.cn](https://www.siliconflow.cn/)
+
+> 第三方平台，模型可用性、价格和数据策略以官网实时说明为准。
+
 ### 开发与游戏资源
 
 #### GitHub
@@ -992,7 +1060,53 @@ GameBanana 是老牌游戏改造社区，集中展示由玩家制作的模组、
 
 > 社区上传内容并不等于官方背书；下载前应核对作者、更新时间、文件说明与授权范围。
 
-### 社交与电子书
+#### 立创开源硬件平台
+
+![立创开源硬件平台界面](assets/websites/oshwhub.png)
+
+立创开源硬件平台（OSHWHub）是中文开源硬件项目社区，集中分享原理图、PCB、BOM 和可复刻的电子项目。
+
+- **平台：** Web
+- **用途：** 查找开源硬件项目、参考电路与 PCB 设计，复刻或二次开发。
+- **功能：** 项目浏览与搜索、原理图/PCB 预览、BOM、工程附件、评论与复刻、与立创 EDA 衔接。
+- **优点：** 中文社区活跃；项目可直接用于学习和 DIY；适合电子、嵌入式和物联网方向。
+- **网址：** [oshwhub.com](https://oshwhub.com/)
+
+> 复刻前核对器件型号、供电与安全要求；开源许可和作者声明需要遵守。
+
+### 智能家居
+
+#### Home Assistant
+
+![Home Assistant 界面](assets/websites/home-assistant.png)
+
+Home Assistant 是开源的本地智能家居平台，把不同品牌的设备、传感器和自动化集中到一个界面里。
+
+- **平台：** Web（自托管）
+- **用途：** 统一管理智能家居设备，编写自动化，并在本地保留数据。
+- **功能：** 数千种设备集成、仪表盘、自动化与脚本、场景、语音助手、移动端通知、本地 API。
+- **优点：** 开源、本地优先；跨品牌整合能力强；自动化自由度高；可运行在树莓派、NAS、迷你主机或 Docker。
+- **网址：** [home-assistant.io](https://www.home-assistant.io/)
+- **GitHub：** [home-assistant/core](https://github.com/home-assistant/core)
+
+> 需要自行维护服务器和备份；接入云端设备前先确认账号、隐私和局域网控制能力。
+
+#### Homebridge
+
+![Homebridge 界面](assets/websites/homebridge.png)
+
+Homebridge 是轻量的 Node.js 桥接服务，把不支持 HomeKit 的智能设备接入 Apple“家庭”App。
+
+- **平台：** Web（自托管）
+- **用途：** 让非 HomeKit 设备出现在 iPhone、iPad 和 Mac 的家庭 App 中。
+- **功能：** 插件生态、设备桥接、配对码、配置界面、日志、开机自启。
+- **优点：** 开源免费；插件覆盖广；资源占用低；适合已有 Apple 家庭生态的用户。
+- **网址：** [homebridge.io](https://homebridge.io/)
+- **GitHub：** [homebridge/homebridge](https://github.com/homebridge/homebridge)
+
+> 插件质量参差不齐，安装前查看维护状态和权限；桥接服务需要长期在线的设备。
+
+### 社交与内容
 
 #### X（推特）
 
@@ -1007,6 +1121,20 @@ X（原 Twitter）是以短帖、转发和实时讨论为核心的社交平台�
 - **网址：** [x.com](https://x.com/)
 
 > 平台内容质量参差，注意甄别信息真伪与账号可信度；部分地区访问受限，请遵守当地法规。
+
+#### Pixiv
+
+![Pixiv 网站标识](assets/websites/pixiv.png)
+
+Pixiv 是日本的大型插画与创作社区，聚集了大量画师、插画、漫画和短篇作品。
+
+- **平台：** Web、Android、iOS
+- **用途：** 浏览插画、关注画师、收藏作品，寻找绘画与设计灵感。
+- **功能：** 标签搜索、排行榜、关注与收藏、作品详情、约稿、动图与漫画浏览。
+- **优点：** 插画资源集中；标签体系完善；画师活跃；移动端体验成熟。
+- **网址：** [pixiv.net](https://www.pixiv.net/)
+
+> 部分作品含成人内容，需在设置中调整分级；转载和商用必须遵守作者授权。
 
 #### Z-Library（谨慎使用）
 

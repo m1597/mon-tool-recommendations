@@ -16,14 +16,14 @@ $zhGroups = @(
     @{
         Category = '软件'
         Subgroups = @(
-            @{ Heading = '影音播放'; Items = @('VLC','PotPlayer（64 位）','foobar2000','Honeyview','Spotify','Kazumi','AniCh','LX Music（洛雪音乐）'); Labels = @('平台','功能','优点'); Official = '(?m)^- \*\*(官网|官网/下载)[：:]\*\*' },
+            @{ Heading = '影音播放'; Items = @('VLC','PotPlayer（64 位）','foobar2000','Honeyview','Spotify','Kazumi','AniCh','LX Music（洛雪音乐）','VideoCaptioner'); Labels = @('平台','功能','优点'); Official = '(?m)^- \*\*(官网|官网/下载)[：:]\*\*' },
             @{ Heading = '录屏与直播'; Items = @('OBS Studio','Bandicam','Lossless Scaling'); Labels = @('平台','功能','优点'); Official = '(?m)^- \*\*(官网|官网/下载)[：:]\*\*' },
             @{ Heading = '创作与设计'; Items = @('Blender','DaVinci Resolve','Tripo AI','draw.io（diagrams.net）'); Labels = @('平台','功能','优点'); Official = '(?m)^- \*\*(官网|官网/下载)[：:]\*\*' },
             @{ Heading = '文档与效率'; Items = @('Typora','Obsidian','STranslate','Easy PDF','Snipaste','Wispr Flow'); Labels = @('平台','功能','优点'); Official = '(?m)^- \*\*(官网|官网/下载)[：:]\*\*' },
-            @{ Heading = '系统维护与清理'; Items = @('Everything','QuickLook','WizTree','PowerToys','图吧工具箱','清浊','火绒安全软件','Geek Uninstaller','HiBit Uninstaller'); Labels = @('平台','功能','优点'); Official = '(?m)^- \*\*(官网|官网/下载)[：:]\*\*' },
+            @{ Heading = '系统维护与清理'; Items = @('Everything','QuickLook','WizTree','PowerToys','图吧工具箱','清浊','火绒安全软件','Geek Uninstaller','HiBit Uninstaller','EarTrumpet'); Labels = @('平台','功能','优点'); Official = '(?m)^- \*\*(官网|官网/下载)[：:]\*\*' },
             @{ Heading = '设备与权限'; Items = @('Escrcpy','雹（Hail）','MT 管理器','Shizuku','GKD','Scene','F-Droid'); Labels = @('平台','功能','优点'); Official = '(?m)^- \*\*(官网|官网/下载)[：:]\*\*' },
-            @{ Heading = '桌面美化'; Items = @('Wallpaper Engine','TranslucentTB','DeskBox'); Labels = @('平台','功能','优点'); Official = '(?m)^- \*\*(官网|官网/下载)[：:]\*\*' },
-            @{ Heading = '网络与下载'; Items = @('Internet Download Manager','Neat Download Manager','qBittorrent','Clash Verge Rev','Watt Toolkit','SakuraFrp 启动器'); Labels = @('平台','功能','优点'); Official = '(?m)^- \*\*(官网|官网/下载)[：:]\*\*' },
+            @{ Heading = '桌面美化'; Items = @('Wallpaper Engine','TranslucentTB','DeskBox','ExplorerPatcher'); Labels = @('平台','功能','优点'); Official = '(?m)^- \*\*(官网|官网/下载)[：:]\*\*' },
+            @{ Heading = '网络与下载'; Items = @('Internet Download Manager','Neat Download Manager','qBittorrent','Clash Verge Rev','Watt Toolkit','SakuraFrp 启动器','Xshell 与 Xftp'); Labels = @('平台','功能','优点'); Official = '(?m)^- \*\*(官网|官网/下载)[：:]\*\*' },
             @{ Heading = '浏览与传输'; Items = @('Via 浏览器','LocalSend'); Labels = @('平台','功能','优点'); Official = '(?m)^- \*\*(官网|官网/下载)[：:]\*\*' },
             @{ Heading = 'AI 与开发'; Items = @('ChatGPT（Codex）','DeepSeek Harness','ZCode','CC Switch','Serpent','ComfyUI','n8n','VMware Workstation','Agents Anywhere'); Labels = @('平台','功能','优点'); Official = '(?m)^- \*\*(官网|官网/下载)[：:]\*\*' },
             @{ Heading = '协作与通讯'; Items = @('Slack','Telegram','Discord'); Labels = @('平台','功能','优点'); Official = '(?m)^- \*\*(官网|官网/下载)[：:]\*\*' }
@@ -39,9 +39,10 @@ $zhGroups = @(
     @{
         Category = '网站'
         Subgroups = @(
-            @{ Heading = 'AI 服务与技能'; Items = @('OpenRouter','Civitai（C 站）','skills.sh'); Labels = @('平台','用途','功能','优点'); Official = '(?m)^- \*\*网址[：:]\*\*' },
-            @{ Heading = '开发与游戏资源'; Items = @('GitHub','Nexus Mods','GameBanana'); Labels = @('平台','用途','功能','优点'); Official = '(?m)^- \*\*网址[：:]\*\*' },
-            @{ Heading = '社交与电子书'; Items = @('X（推特）','Z-Library（谨慎使用）'); Labels = @('平台','用途','功能','优点'); Official = '(?m)^- \*\*网址[：:]\*\*' }
+            @{ Heading = 'AI 服务与技能'; Items = @('OpenRouter','Civitai（C 站）','skills.sh','SiliconFlow（硅基流动）'); Labels = @('平台','用途','功能','优点'); Official = '(?m)^- \*\*网址[：:]\*\*' },
+            @{ Heading = '开发与游戏资源'; Items = @('GitHub','Nexus Mods','GameBanana','立创开源硬件平台'); Labels = @('平台','用途','功能','优点'); Official = '(?m)^- \*\*网址[：:]\*\*' },
+            @{ Heading = '智能家居'; Items = @('Home Assistant','Homebridge'); Labels = @('平台','用途','功能','优点'); Official = '(?m)^- \*\*网址[：:]\*\*' },
+            @{ Heading = '社交与内容'; Items = @('X（推特）','Pixiv','Z-Library（谨慎使用）'); Labels = @('平台','用途','功能','优点'); Official = '(?m)^- \*\*网址[：:]\*\*' }
         )
     }
 )
@@ -50,14 +51,14 @@ $enGroups = @(
     @{
         Category = 'Software'
         Subgroups = @(
-            @{ Heading = 'Media Playback'; Items = @('VLC','PotPlayer (64-bit)','foobar2000','Honeyview','Spotify','Kazumi','AniCh','LX Music'); Labels = @('Platforms','Features','Advantages'); Official = '(?m)^- \*\*(Website|Website/Download)[：:]\*\*' },
+            @{ Heading = 'Media Playback'; Items = @('VLC','PotPlayer (64-bit)','foobar2000','Honeyview','Spotify','Kazumi','AniCh','LX Music','VideoCaptioner'); Labels = @('Platforms','Features','Advantages'); Official = '(?m)^- \*\*(Website|Website/Download)[：:]\*\*' },
             @{ Heading = 'Screen Recording and Streaming'; Items = @('OBS Studio','Bandicam','Lossless Scaling'); Labels = @('Platforms','Features','Advantages'); Official = '(?m)^- \*\*(Website|Website/Download)[：:]\*\*' },
             @{ Heading = 'Creation and Design'; Items = @('Blender','DaVinci Resolve','Tripo AI','draw.io (diagrams.net)'); Labels = @('Platforms','Features','Advantages'); Official = '(?m)^- \*\*(Website|Website/Download)[：:]\*\*' },
             @{ Heading = 'Documents and Productivity'; Items = @('Typora','Obsidian','STranslate','Easy PDF','Snipaste','Wispr Flow'); Labels = @('Platforms','Features','Advantages'); Official = '(?m)^- \*\*(Website|Website/Download)[：:]\*\*' },
-            @{ Heading = 'System Maintenance and Cleanup'; Items = @('Everything','QuickLook','WizTree','PowerToys','Tuba Toolbox','Qingzhuo','Huorong Internet Security','Geek Uninstaller','HiBit Uninstaller'); Labels = @('Platforms','Features','Advantages'); Official = '(?m)^- \*\*(Website|Website/Download)[：:]\*\*' },
+            @{ Heading = 'System Maintenance and Cleanup'; Items = @('Everything','QuickLook','WizTree','PowerToys','Tuba Toolbox','Qingzhuo','Huorong Internet Security','Geek Uninstaller','HiBit Uninstaller','EarTrumpet'); Labels = @('Platforms','Features','Advantages'); Official = '(?m)^- \*\*(Website|Website/Download)[：:]\*\*' },
             @{ Heading = 'Devices and Permissions'; Items = @('Escrcpy','Hail','MT Manager','Shizuku','GKD','Scene','F-Droid'); Labels = @('Platforms','Features','Advantages'); Official = '(?m)^- \*\*(Website|Website/Download)[：:]\*\*' },
-            @{ Heading = 'Desktop Customization'; Items = @('Wallpaper Engine','TranslucentTB','DeskBox'); Labels = @('Platforms','Features','Advantages'); Official = '(?m)^- \*\*(Website|Website/Download)[：:]\*\*' },
-            @{ Heading = 'Network and Downloads'; Items = @('Internet Download Manager','Neat Download Manager','qBittorrent','Clash Verge Rev','Watt Toolkit','SakuraFrp Launcher'); Labels = @('Platforms','Features','Advantages'); Official = '(?m)^- \*\*(Website|Website/Download)[：:]\*\*' },
+            @{ Heading = 'Desktop Customization'; Items = @('Wallpaper Engine','TranslucentTB','DeskBox','ExplorerPatcher'); Labels = @('Platforms','Features','Advantages'); Official = '(?m)^- \*\*(Website|Website/Download)[：:]\*\*' },
+            @{ Heading = 'Network and Downloads'; Items = @('Internet Download Manager','Neat Download Manager','qBittorrent','Clash Verge Rev','Watt Toolkit','SakuraFrp Launcher','Xshell and Xftp'); Labels = @('Platforms','Features','Advantages'); Official = '(?m)^- \*\*(Website|Website/Download)[：:]\*\*' },
             @{ Heading = 'Browsing and Transfer'; Items = @('Via Browser','LocalSend'); Labels = @('Platforms','Features','Advantages'); Official = '(?m)^- \*\*(Website|Website/Download)[：:]\*\*' },
             @{ Heading = 'AI and Development'; Items = @('ChatGPT (Codex)','DeepSeek Harness','ZCode','CC Switch','Serpent','ComfyUI','n8n','VMware Workstation','Agents Anywhere'); Labels = @('Platforms','Features','Advantages'); Official = '(?m)^- \*\*(Website|Website/Download)[：:]\*\*' },
             @{ Heading = 'Collaboration and Communication'; Items = @('Slack','Telegram','Discord'); Labels = @('Platforms','Features','Advantages'); Official = '(?m)^- \*\*(Website|Website/Download)[：:]\*\*' }
@@ -73,9 +74,10 @@ $enGroups = @(
     @{
         Category = 'Websites'
         Subgroups = @(
-            @{ Heading = 'AI Services and Skills'; Items = @('OpenRouter','Civitai','skills.sh'); Labels = @('Platforms','Use','Features','Advantages'); Official = '(?m)^- \*\*Website[：:]\*\*' },
-            @{ Heading = 'Development and Game Resources'; Items = @('GitHub','Nexus Mods','GameBanana'); Labels = @('Platforms','Use','Features','Advantages'); Official = '(?m)^- \*\*Website[：:]\*\*' },
-            @{ Heading = 'Social and E-books'; Items = @('X (Twitter)','Z-Library (Use with Caution)'); Labels = @('Platforms','Use','Features','Advantages'); Official = '(?m)^- \*\*Website[：:]\*\*' }
+            @{ Heading = 'AI Services and Skills'; Items = @('OpenRouter','Civitai','skills.sh','SiliconFlow'); Labels = @('Platforms','Use','Features','Advantages'); Official = '(?m)^- \*\*Website[：:]\*\*' },
+            @{ Heading = 'Development and Game Resources'; Items = @('GitHub','Nexus Mods','GameBanana','OSHWHub'); Labels = @('Platforms','Use','Features','Advantages'); Official = '(?m)^- \*\*Website[：:]\*\*' },
+            @{ Heading = 'Smart Home'; Items = @('Home Assistant','Homebridge'); Labels = @('Platforms','Use','Features','Advantages'); Official = '(?m)^- \*\*Website[：:]\*\*' },
+            @{ Heading = 'Social and Content'; Items = @('X (Twitter)','Pixiv','Z-Library (Use with Caution)'); Labels = @('Platforms','Use','Features','Advantages'); Official = '(?m)^- \*\*Website[：:]\*\*' }
         )
     }
 )
@@ -133,7 +135,7 @@ function Test-Document {
     if ($total -ne $Total) { throw "$Name 应合计 $Total 个条目，实际为 $total 个。" }
 }
 
-Test-Document -Path (Join-Path $repoRoot 'README.md') -Name 'README.md' -LanguageLink '[English](README.en.md)' -Scope @('应用较为广泛','专门化','官方试用版','未授权破解版本') -Groups $zhGroups -Total 75 -CountText '75 个项目'
-Test-Document -Path (Join-Path $repoRoot 'README.en.md') -Name 'README.en.md' -LanguageLink '[简体中文](README.md)' -Scope @('broadly useful','specialized','authorized trial','unauthorized cracked copy') -Groups $enGroups -Total 75 -CountText '75 projects'
+Test-Document -Path (Join-Path $repoRoot 'README.md') -Name 'README.md' -LanguageLink '[English](README.en.md)' -Scope @('应用较为广泛','专门化','官方试用版','未授权破解版本') -Groups $zhGroups -Total 84 -CountText '84 个项目'
+Test-Document -Path (Join-Path $repoRoot 'README.en.md') -Name 'README.en.md' -LanguageLink '[简体中文](README.md)' -Scope @('broadly useful','specialized','authorized trial','unauthorized cracked copy') -Groups $enGroups -Total 84 -CountText '84 projects'
 
-Write-Host 'README 检查通过：中英文各 3 大部分、16 个分组、75 个条目、平台/图片/官方入口完整。'
+Write-Host 'README 检查通过：中英文各 3 大部分、17 个分组、84 个条目、平台/图片/官方入口完整。'

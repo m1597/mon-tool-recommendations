@@ -6,29 +6,30 @@
 
 > Images come from each project's official website, official app store, official account, GitHub page, or a neutral reference page and are included only to illustrate its interface and purpose.
 
-This guide collects 75 projects I use or recommend, organized into software, browser extensions, and websites across 16 thematic groups. Each entry lists supported platforms and includes an overview, key features, advantages, and an official link; open-source projects also include their repository.
+This guide collects 84 projects I use or recommend, organized into software, browser extensions, and websites across 17 thematic groups. Each entry lists supported platforms and includes an overview, key features, advantages, and an official link; open-source projects also include their repository.
 
 ## Contents
 
-- [Software](#software) (60 entries)
-  - [Media Playback](#media-playback) (8 entries)
+- [Software](#software) (64 entries)
+  - [Media Playback](#media-playback) (9 entries)
   - [Screen Recording and Streaming](#screen-recording-and-streaming) (3 entries)
   - [Creation and Design](#creation-and-design) (4 entries)
   - [Documents and Productivity](#documents-and-productivity) (6 entries)
-  - [System Maintenance and Cleanup](#system-maintenance-and-cleanup) (9 entries)
+  - [System Maintenance and Cleanup](#system-maintenance-and-cleanup) (10 entries)
   - [Devices and Permissions](#devices-and-permissions) (7 entries)
-  - [Desktop Customization](#desktop-customization) (3 entries)
-  - [Network and Downloads](#network-and-downloads) (6 entries)
+  - [Desktop Customization](#desktop-customization) (4 entries)
+  - [Network and Downloads](#network-and-downloads) (7 entries)
   - [Browsing and Transfer](#browsing-and-transfer) (2 entries)
   - [AI and Development](#ai-and-development) (9 entries)
   - [Collaboration and Communication](#collaboration-and-communication) (3 entries)
 - [Browser Extensions](#browser-extensions) (7 entries)
   - [Ad Blocking and Downloads](#ad-blocking-and-downloads) (3 entries)
   - [Page and Productivity](#page-and-productivity) (4 entries)
-- [Websites](#websites) (8 entries)
-  - [AI Services and Skills](#ai-services-and-skills) (3 entries)
-  - [Development and Game Resources](#development-and-game-resources) (3 entries)
-  - [Social and E-books](#social-and-e-books) (2 entries)
+- [Websites](#websites) (13 entries)
+  - [AI Services and Skills](#ai-services-and-skills) (4 entries)
+  - [Development and Game Resources](#development-and-game-resources) (4 entries)
+  - [Smart Home](#smart-home) (2 entries)
+  - [Social and Content](#social-and-content) (3 entries)
 
 > Selection principle: the author recommends only broadly useful software, browser extensions, Android apps, and websites that suit many users. Highly specialized tools and websites serving narrow scenarios are outside this list.
 
@@ -137,6 +138,20 @@ LX Music is a free, open-source, cross-platform music player and discovery tool 
 - **GitHub:** [Desktop](https://github.com/lyswhut/lx-music-desktop) · [Mobile](https://github.com/lyswhut/lx-music-mobile)
 
 > The project itself does not grant music rights. Connect only lawful sources and play or download content only when authorized.
+
+#### VideoCaptioner
+
+![VideoCaptioner interface](assets/software/videocaptioner.png)
+
+VideoCaptioner is an open-source AI subtitling tool that combines speech recognition, sentence splitting, correction, and translation in one workflow.
+
+- **Platforms:** Windows (cross-platform source)
+- **Features:** Batch transcription, smart sentence splitting and correction, LLM translation and bilingual subtitles, subtitle burning, subtitle export, and Whisper model selection.
+- **Advantages:** Open source and free; Chinese UI; works with local or online LLMs; suitable for courses, meetings, and video translation.
+- **Website/Download:** [GitHub Releases](https://github.com/WEIFENG2333/VideoCaptioner)
+- **GitHub:** [WEIFENG2333/VideoCaptioner](https://github.com/WEIFENG2333/VideoCaptioner)
+
+> Recognition and translation quality depend on the model and audio; make sure you have permission before processing other people's videos.
 
 ### Screen Recording and Streaming
 
@@ -410,6 +425,18 @@ HiBit Uninstaller is a Windows software removal and maintenance utility for unin
 - **Advantages:** Combines removal and maintenance tasks in one interface; portable option available; useful for difficult-to-remove applications.
 - **Website:** [HiBit official website](https://www.hibitsoft.ir/Uninstaller.html)
 
+#### EarTrumpet
+
+![EarTrumpet interface](assets/software/eartrumpet.png)
+
+EarTrumpet is an open-source Windows volume control app that adjusts each application's volume separately and switches output devices quickly.
+
+- **Platforms:** Windows 10/11
+- **Features:** Per-app volume and mute, default output switching, tray controls, dark theme, and keyboard shortcuts.
+- **Advantages:** Open source and free; clearer than the built-in volume mixer; convenient device switching; available from the Microsoft Store or GitHub.
+- **Website/Download:** [Microsoft Store](https://apps.microsoft.com/detail/9nblggh5162s)
+- **GitHub:** [File-New-Project/EarTrumpet](https://github.com/File-New-Project/EarTrumpet)
+
 ### Devices and Permissions
 
 #### Escrcpy
@@ -546,6 +573,20 @@ DeskBox is a free, open-source Windows desktop organizer that uses native-feelin
 - **Website:** [deskbox.fun](https://deskbox.fun/)
 - **GitHub:** [Tianyu199509/DeskBox](https://github.com/Tianyu199509/DeskBox)
 
+#### ExplorerPatcher
+
+![ExplorerPatcher settings](assets/software/explorerpatcher.png)
+
+ExplorerPatcher is an open-source Windows taskbar and shell customization tool that restores parts of the Windows 10 experience on Windows 11.
+
+- **Platforms:** Windows 10/11
+- **Features:** Taskbar style and position, Start menu style, Alt+Tab, File Explorer, system tray, and window behavior options.
+- **Advantages:** Open source and free; granular options; helpful for users who dislike Windows 11 changes; can be reverted to defaults.
+- **Website/Download:** [GitHub Releases](https://github.com/valinet/ExplorerPatcher)
+- **GitHub:** [valinet/ExplorerPatcher](https://github.com/valinet/ExplorerPatcher)
+
+> Windows feature updates may require reinstalling or waiting for compatibility; create a restore point before changing shell components.
+
 ### Network and Downloads
 
 #### Internet Download Manager
@@ -617,6 +658,19 @@ SakuraFrp Launcher is the client for the SakuraFrp tunneling service, exposing i
 - **Advantages:** Friendly Chinese panel and documentation; works without a public IP; centralizes relay selection and tunnel management.
 - **Website:** [natfrp.com](https://www.natfrp.com/)
 - **GitHub:** [natfrp](https://github.com/natfrp) (documentation and selected platform projects; Windows 2.x source is archived and the 3.x core is no longer open source)
+
+#### Xshell and Xftp
+
+![Xshell interface](assets/software/xshell.png)
+
+Xshell and Xftp are NetSarang's SSH terminal and SFTP file-transfer clients, commonly used to manage Linux servers and network devices.
+
+- **Platforms:** Windows
+- **Features:** SSH1/SSH2 and SFTP, tabbed sessions, session management, port forwarding, scripts, synchronized browsing, and resumable transfers.
+- **Advantages:** Mature interface with good Chinese support; Xshell and Xftp work well together; free for home and school use.
+- **Website:** [Xshell](https://www.netsarang.com/en/xshell/) · [Xftp](https://www.netsarang.com/en/xftp/)
+
+> The free license covers home and school use only; commercial use requires a license. Download only from the official site.
 
 ### Browsing and Transfer
 
@@ -898,7 +952,7 @@ Extension Manager provides one compact panel for controlling installed browser e
 
 ## Websites
 
-This section covers eight broadly useful websites: AI services and skills, development and game resources, social platforms, and digital literature.
+This section covers thirteen broadly useful websites: AI services and skills, development and game resources, social platforms, and digital literature.
 
 > Before using a site, verify its domain, account security, terms, and local law. Download mods, code, books, or papers only when the source is trustworthy and you have the right to access and use the content.
 
@@ -948,6 +1002,20 @@ skills.sh is a directory and leaderboard for Agent Skills, with a companion CLI 
 
 > A skill is executable instructions and scripts; read the source repository and permissions before installing, and only install from trusted sources.
 
+#### SiliconFlow
+
+![SiliconFlow interface](assets/websites/siliconflow.png)
+
+SiliconFlow is a Chinese AI model API platform that aggregates open and commercial models behind an OpenAI-compatible interface.
+
+- **Platforms:** Web, API
+- **Use:** Call multiple models through one API and compare price and quality per task.
+- **Features:** Model marketplace, text/image/speech/video models, OpenAI-compatible API, pay-as-you-go billing, free credits, and usage statistics.
+- **Advantages:** Convenient access from mainland China; transparent pricing; compatible with common SDKs; good for model comparison and product integration.
+- **Website:** [siliconflow.cn](https://www.siliconflow.cn/)
+
+> This is a third-party platform; model availability, pricing, and data policies follow the current official terms.
+
 ### Development and Game Resources
 
 #### GitHub
@@ -992,7 +1060,53 @@ GameBanana is a long-running game-modding community for player-made mods, skins,
 
 > Community uploads are not an official endorsement. Check the creator, update date, file notes, and license before downloading.
 
-### Social and E-books
+#### OSHWHub
+
+![OSHWHub interface](assets/websites/oshwhub.png)
+
+OSHWHub is a Chinese open-source hardware community sharing schematics, PCBs, BOMs, and reproducible electronics projects.
+
+- **Platforms:** Web
+- **Use:** Find open hardware projects, reference circuits, and PCB designs to reproduce or extend.
+- **Features:** Project browsing and search, schematic/PCB previews, BOMs, project files, comments and remixes, and integration with LCEDA.
+- **Advantages:** Active Chinese community; projects are directly usable for learning and DIY; suited to electronics, embedded, and IoT work.
+- **Website:** [oshwhub.com](https://oshwhub.com/)
+
+> Verify component models, power, and safety before reproducing a design; follow open-source licenses and author terms.
+
+### Smart Home
+
+#### Home Assistant
+
+![Home Assistant interface](assets/websites/home-assistant.png)
+
+Home Assistant is an open-source local smart-home platform that brings devices, sensors, and automations from different brands into one interface.
+
+- **Platforms:** Web (self-hosted)
+- **Use:** Manage smart-home devices, build automations, and keep data local.
+- **Features:** Thousands of integrations, dashboards, automations and scripts, scenes, voice assistants, mobile notifications, and a local API.
+- **Advantages:** Open source and local-first; strong cross-brand integration; highly flexible automation; runs on a Raspberry Pi, NAS, mini PC, or Docker.
+- **Website:** [home-assistant.io](https://www.home-assistant.io/)
+- **GitHub:** [home-assistant/core](https://github.com/home-assistant/core)
+
+> You maintain the server and backups; check account, privacy, and local-control support before connecting cloud devices.
+
+#### Homebridge
+
+![Homebridge interface](assets/websites/homebridge.png)
+
+Homebridge is a lightweight Node.js bridge that exposes non-HomeKit smart devices to Apple's Home app.
+
+- **Platforms:** Web (self-hosted)
+- **Use:** Make non-HomeKit devices appear in the Home app on iPhone, iPad, and Mac.
+- **Features:** Plug-in ecosystem, device bridging, pairing codes, a config UI, logs, and autostart.
+- **Advantages:** Open source and free; broad plug-in coverage; low resource use; well suited to existing Apple Home users.
+- **Website:** [homebridge.io](https://homebridge.io/)
+- **GitHub:** [homebridge/homebridge](https://github.com/homebridge/homebridge)
+
+> Plug-in quality varies; check maintenance status and permissions before installing. The bridge needs an always-on device.
+
+### Social and Content
 
 #### X (Twitter)
 
@@ -1007,6 +1121,20 @@ X (formerly Twitter) is a social platform built around short posts, reposts, and
 - **Website:** [x.com](https://x.com/)
 
 > Content quality varies; verify claims and account credibility. Access is restricted in some regions, so follow local regulations.
+
+#### Pixiv
+
+![Pixiv logo](assets/websites/pixiv.png)
+
+Pixiv is a large Japanese illustration and creator community with a huge base of artists, illustrations, manga, and short works.
+
+- **Platforms:** Web, Android, iOS
+- **Use:** Browse illustrations, follow artists, save works, and find drawing and design inspiration.
+- **Features:** Tag search, rankings, follows and bookmarks, work details, commissions, and animated/manga browsing.
+- **Advantages:** A central hub for illustration; mature tag system; active artists; polished mobile experience.
+- **Website:** [pixiv.net](https://www.pixiv.net/)
+
+> Some works contain adult content; adjust the content rating in settings. Reposting and commercial use require the artist's permission.
 
 #### Z-Library (Use with Caution)
 
